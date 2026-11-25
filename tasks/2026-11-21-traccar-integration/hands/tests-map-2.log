@@ -1,0 +1,39 @@
+
+   PASS  Tests\Map\Feature\TrackersLayerTest
+  ✓ trackers of all accessible parks each with own token                 4.18s  
+  ✓ unknown layer 404 and no map permission 403                          0.06s  
+
+   PASS  Tests\Trackers\Feature\AuditLogTest
+  ✓ actions are logged with user and without token                       0.16s  
+  ✓ failed attempts are logged                                           0.06s  
+  ✓ audit page shows only own park newest first                          0.07s  
+
+   PASS  Tests\Trackers\Feature\MapTest
+  ✓ map combines trackers vehicles and last positions                    0.06s  
+
+   PASS  Tests\Trackers\Feature\ParkTraccarTest
+  ✓ park connects any traccar and token is safe                          0.09s  
+  ✓ wrong token not traccar and unsafe urls are refused and nothing sav… 0.12s  
+  ✓ list add and commands                                                0.16s  
+  ✓ add tracker with vehicle in one step                                 0.07s  
+  ✓ add tracker validation and server refusals                           0.07s  
+  ✓ commands only to own trackers and printable                          0.06s  
+  ✓ parks are isolated                                                   0.09s  
+  ✓ disconnect removes address and token                                 0.21s  
+  ✓ access requires permission                                           0.18s  
+
+   PASS  Tests\Trackers\Feature\VehicleLinkTest
+  ✓ options list park vehicles only                                      0.08s  
+  ✓ link vehicle renames tracker and sets phone                          0.08s  
+  ✓ rename tracker in traccar                                            0.11s  
+  ✓ server refusal leaves no half change                                 0.08s  
+  ✓ empty attributes sent back as object                                 0.10s  
+  ✓ phone only and clear phone                                           0.08s  
+  ✓ unlink keeps tracker name                                            0.10s  
+  ✓ vehicle of other park or taken vehicle refused                       0.12s  
+  ✓ relink tracker to another vehicle                                    0.13s  
+  ✓ foreign tracker refused                                              0.07s  
+
+  Tests:    25 passed (164 assertions)
+  Duration: 6.73s
+

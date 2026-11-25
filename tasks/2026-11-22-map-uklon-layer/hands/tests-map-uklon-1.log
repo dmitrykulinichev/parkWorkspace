@@ -1,0 +1,32 @@
+
+   PASS  Tests\Map\Feature\TrackersLayerTest
+  ✓ trackers of all accessible parks each with own token                 4.15s  
+  ✓ unknown layer 404 and no map permission 403                          0.06s  
+
+   FAIL  Tests\Map\Feature\UklonLayerTest
+  ⨯ driver locations bound to park vehicles                              0.19s  
+  ✓ layer needs uklon permission and shows not connected                 0.08s  
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Map\Feature\UklonLayerTest > driver locations bound to park…   
+  Failed asserting that two strings are identical.
+  -'Петренко Олександр'
+  +''
+  
+
+  at tests/Map/Feature/UklonLayerTest.php:67
+     63▕         $this->assertTrue($rows[0]['connected']);
+     64▕         $this->assertCount(2, $items); // Inactive без координат — не на карту
+     65▕         $this->assertSame($v->id, $items["vehicle-{$v->id}"]['vehicle']['id']); // прив'язка до авто за номером (пробіли не заважають)
+     66▕         $this->assertSame('busy', $items["vehicle-{$v->id}"]['status']);
+  ➜  67▕         $this->assertSame('Петренко Олександр', $items["vehicle-{$v->id}"]['driver']);
+     68▕         $this->assertSame('online', $items['driver-u-2']['status']);
+     69▕         $this->assertNull($items['driver-u-2']['vehicle']);
+     70▕         Http::assertSent(fn ($r) => str_contains($r->url(), '/geolocation/f-1/drivers'));
+     71▕     }
+
+  1   tests/Map/Feature/UklonLayerTest.php:67
+
+
+  Tests:    1 failed, 3 passed (26 assertions)
+  Duration: 4.61s
+

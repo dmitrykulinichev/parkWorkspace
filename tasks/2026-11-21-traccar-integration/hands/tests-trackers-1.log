@@ -1,0 +1,14 @@
+
+   PASS  Tests\Trackers\Feature\ParkTraccarTest
+  ✓ park connects any traccar and token is safe                          3.20s  
+  ✓ wrong token not traccar and unsafe urls are refused and nothing sav… 0.08s  
+  ✓ list add and commands                                                0.08s  
+  ✓ add tracker validation and server refusals                           0.07s  
+  ✓ commands only to own trackers and printable                          0.05s  
+  ✓ parks are isolated                                                   0.06s  
+  ✓ disconnect removes address and token                                 0.06s  
+  ✓ access requires permission                                           0.11s  
+
+  Tests:    8 passed (57 assertions)
+  Duration: 3.80s
+

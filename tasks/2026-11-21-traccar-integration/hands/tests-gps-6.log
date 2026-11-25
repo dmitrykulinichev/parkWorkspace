@@ -1,0 +1,40 @@
+
+   PASS  Tests\Gps\Feature\AdminDevicesTest
+  ✓ list shows devices with their parks                                  3.29s  
+  ✓ move links new park and unlinks old                                  0.08s  
+  ✓ move to not connected park refused and unknown device 404            0.06s  
+  ✓ move to no park                                                      0.05s  
+  ✓ command sent or queued                                               0.07s  
+  ✓ command with control characters refused                              0.06s  
+  ✓ results newest first                                                 0.05s  
+  ✓ regular park staff has no access                                     0.05s  
+
+   PASS  Tests\Gps\Feature\AdminParksTest
+  ✓ list shows connected and not connected parks                         0.06s  
+  ✓ connect creates account and token without key in url                 0.09s  
+  ✓ repeated connect does not duplicate account                          0.06s  
+  ✓ connect existing account by login                                    0.06s  
+  ✓ connect unknown login or taken account is refused                    0.08s  
+  ✓ disconnect disables account and keeps record                         0.07s  
+  ✓ check marks broken token                                             0.07s  
+  ✓ server down gives readable error                                     0.04s  
+  ✓ regular park staff has no access                                     0.06s  
+
+   PASS  Tests\Gps\Feature\AdminServerTest
+  ✓ all healthy with keys                                                0.07s  
+  ✓ without keys reports not configured                                  0.05s  
+  ✓ open registration is a problem                                       0.06s  
+  ✓ rejected host key and invalid saas key                               0.05s  
+  ✓ stale host data is a problem                                         0.04s  
+  ✓ traccar down                                                         0.05s  
+  ✓ regular park staff has no access                                     0.04s  
+
+   PASS  Tests\Gps\Feature\ParkConnectionTest
+  ✓ not connected park                                                   0.06s  
+  ✓ connected park without token in response                             0.05s  
+  ✓ other park connection is not visible                                 0.05s  
+  ✓ without gps permission forbidden                                     0.05s  
+
+  Tests:    28 passed (107 assertions)
+  Duration: 4.99s
+

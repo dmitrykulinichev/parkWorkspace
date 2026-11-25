@@ -1,0 +1,49 @@
+
+   PASS  Tests\Trackers\Feature\AuditLogTest
+  ✓ actions are logged with user and without token                       4.65s  
+  ✓ failed attempts are logged                                           0.08s  
+  ✓ audit page shows only own park newest first                          0.08s  
+
+   PASS  Tests\Trackers\Feature\MapTest
+  ✓ map combines trackers vehicles and last positions                    0.07s  
+
+   PASS  Tests\Trackers\Feature\ParkTraccarTest
+  ✓ park connects any traccar and token is safe                          0.06s  
+  ✓ wrong token not traccar and unsafe urls are refused and nothing sav… 0.10s  
+  ✓ list add and commands                                                0.08s  
+  ✓ add tracker validation and server refusals                           0.08s  
+  ✓ commands only to own trackers and printable                          0.07s  
+  ✓ parks are isolated                                                   0.07s  
+  ✓ disconnect removes address and token                                 0.05s  
+  ✓ access requires permission                                           0.06s  
+
+   FAIL  Tests\Trackers\Feature\VehicleLinkTest
+  ✓ options list park vehicles only                                      0.12s  
+  ✓ link vehicle renames tracker and sets phone                          0.11s  
+  ⨯ server refusal leaves no half change                                 0.20s  
+  ✓ empty attributes sent back as object                                 0.21s  
+  ✓ phone only and clear phone                                           0.17s  
+  ✓ unlink keeps tracker name                                            0.08s  
+  ✓ vehicle of other park or taken vehicle refused                       0.09s  
+  ✓ relink tracker to another vehicle                                    0.07s  
+  ✓ foreign tracker refused                                              0.07s  
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Trackers\Feature\VehicleLinkTest > server refusal leaves no…   
+  Expected response status code [422] but received 200.
+Failed asserting that 200 is identical to 422.
+
+  at tests/Trackers/Feature/VehicleLinkTest.php:83
+     79▕     {
+     80▕         $v = $this->vehicle('КА1234АВ');
+     81▕         Http::fake(fn (Request $r) => $r->method() === 'PUT' ? Http::response('boom', 400) : $this->traccar($r));
+     82▕ 
+  ➜  83▕         $this->patchJson('/api/trackers/v1/trackers/7', ['vehicle_id' => $v->id], $this->h)->assertStatus(422);
+     84▕ 
+     85▕         $this->assertSame(0, VehicleLink::count()); // не прив'язано, бо перейменувати не вдалося
+     86▕     }
+     87▕
+
+
+  Tests:    1 failed, 20 passed (136 assertions)
+  Duration: 6.66s
+

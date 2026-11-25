@@ -1,0 +1,2 @@
+
+Fatal error: Access level to Tests\Gps\Feature\AdminServerTest::get() must be public (as in class Illuminate\Foundation\Testing\TestCase) in /var/www/html/tests/Gps/Feature/AdminServerTest.php on line 21

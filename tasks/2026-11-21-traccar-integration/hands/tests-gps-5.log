@@ -1,0 +1,30 @@
+
+   PASS  Tests\Gps\Feature\AdminParksTest
+  ✓ list shows connected and not connected parks                         3.77s  
+  ✓ connect creates account and token without key in url                 0.11s  
+  ✓ repeated connect does not duplicate account                          0.07s  
+  ✓ connect existing account by login                                    0.07s  
+  ✓ connect unknown login or taken account is refused                    0.06s  
+  ✓ disconnect disables account and keeps record                         0.06s  
+  ✓ check marks broken token                                             0.06s  
+  ✓ server down gives readable error                                     0.05s  
+  ✓ regular park staff has no access                                     0.05s  
+
+   PASS  Tests\Gps\Feature\AdminServerTest
+  ✓ all healthy with keys                                                0.06s  
+  ✓ without keys reports not configured                                  0.05s  
+  ✓ open registration is a problem                                       0.05s  
+  ✓ rejected host key and invalid saas key                               0.06s  
+  ✓ stale host data is a problem                                         0.07s  
+  ✓ traccar down                                                         0.07s  
+  ✓ regular park staff has no access                                     0.05s  
+
+   PASS  Tests\Gps\Feature\ParkConnectionTest
+  ✓ not connected park                                                   0.07s  
+  ✓ connected park without token in response                             0.05s  
+  ✓ other park connection is not visible                                 0.06s  
+  ✓ without gps permission forbidden                                     0.05s  
+
+  Tests:    20 passed (80 assertions)
+  Duration: 5.05s
+

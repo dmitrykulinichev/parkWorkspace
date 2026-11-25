@@ -1,0 +1,12 @@
+
+   PASS  Tests\Map\Feature\TrackersLayerTest
+  ✓ trackers of all accessible parks each with own token                 4.83s  
+  ✓ unknown layer 404 and no map permission 403                          0.07s  
+
+   PASS  Tests\Map\Feature\UklonLayerTest
+  ✓ driver locations bound to park vehicles                              0.18s  
+  ✓ layer needs uklon permission and shows not connected                 0.08s  
+
+  Tests:    4 passed (29 assertions)
+  Duration: 5.26s
+

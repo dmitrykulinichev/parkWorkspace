@@ -1,0 +1,19 @@
+
+   PASS  Tests\Gps\Feature\AdminServerTest
+  ✓ all healthy with keys                                                5.36s  
+  ✓ without key files reports not configured                             0.07s  
+  ✓ open registration is a problem                                       0.05s  
+  ✓ rejected host key and invalid saas key                               0.07s  
+  ✓ stale host data is a problem                                         0.06s  
+  ✓ traccar down                                                         0.05s  
+  ✓ regular park staff has no access                                     0.05s  
+
+   PASS  Tests\Gps\Feature\ParkConnectionTest
+  ✓ not connected park                                                   0.07s  
+  ✓ connected park without token in response                             0.07s  
+  ✓ other park connection is not visible                                 0.06s  
+  ✓ without gps permission forbidden                                     0.13s  
+
+  Tests:    11 passed (44 assertions)
+  Duration: 6.13s
+

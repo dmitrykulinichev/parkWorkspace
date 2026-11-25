@@ -1,0 +1,34 @@
+
+   PASS  Tests\Trackers\Feature\AuditLogTest
+  ✓ actions are logged with user and without token                       3.67s  
+  ✓ failed attempts are logged                                           0.05s  
+  ✓ audit page shows only own park newest first                          0.07s  
+
+   PASS  Tests\Trackers\Feature\MapTest
+  ✓ map combines trackers vehicles and last positions                    0.08s  
+
+   PASS  Tests\Trackers\Feature\ParkTraccarTest
+  ✓ park connects any traccar and token is safe                          0.05s  
+  ✓ wrong token not traccar and unsafe urls are refused and nothing sav… 0.08s  
+  ✓ list add and commands                                                0.07s  
+  ✓ add tracker validation and server refusals                           0.07s  
+  ✓ commands only to own trackers and printable                          0.09s  
+  ✓ parks are isolated                                                   0.07s  
+  ✓ disconnect removes address and token                                 0.06s  
+  ✓ access requires permission                                           0.05s  
+
+   PASS  Tests\Trackers\Feature\VehicleLinkTest
+  ✓ options list park vehicles only                                      0.06s  
+  ✓ link vehicle renames tracker and sets phone                          0.07s  
+  ✓ rename tracker in traccar                                            0.06s  
+  ✓ server refusal leaves no half change                                 0.05s  
+  ✓ empty attributes sent back as object                                 0.05s  
+  ✓ phone only and clear phone                                           0.06s  
+  ✓ unlink keeps tracker name                                            0.07s  
+  ✓ vehicle of other park or taken vehicle refused                       0.07s  
+  ✓ relink tracker to another vehicle                                    0.07s  
+  ✓ foreign tracker refused                                              0.07s  
+
+  Tests:    22 passed (145 assertions)
+  Duration: 5.12s
+

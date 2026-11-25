@@ -1,0 +1,63 @@
+
+   PASS  Tests\Trackers\Feature\ParkTraccarTest
+  ✓ park connects any traccar and token is safe                          3.27s  
+  ✓ wrong token not traccar and unsafe urls are refused and nothing sav… 0.10s  
+  ✓ list add and commands                                                0.08s  
+  ✓ add tracker validation and server refusals                           0.08s  
+  ✓ commands only to own trackers and printable                          0.06s  
+  ✓ parks are isolated                                                   0.06s  
+  ✓ disconnect removes address and token                                 0.06s  
+  ✓ access requires permission                                           0.05s  
+
+   FAIL  Tests\Trackers\Feature\VehicleLinkTest
+  ⨯ options list park vehicles only                                      0.11s  
+  ✓ link vehicle renames tracker and sets phone                          0.06s  
+  ✓ phone only and clear phone                                           0.08s  
+  ✓ unlink keeps tracker name                                            0.08s  
+  ⨯ vehicle of other park or taken vehicle refused                       0.05s  
+  ✓ relink tracker to another vehicle                                    0.07s  
+  ✓ foreign tracker refused                                              0.05s  
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Trackers\Feature\VehicleLinkTest > options list park vehicl…   
+  Failed asserting that two arrays are identical.
+   Array &0 [
+  -    0 => 1,
+  +    0 => 2,
+   ]
+  
+
+  at tests/Trackers/Feature/VehicleLinkTest.php:58
+     54▕         $this->vehicle('АА0000ХХ', $otherPark);
+     55▕ 
+     56▕         $vehicles = $this->getJson('/api/trackers/v1/trackers/options', $this->h)->assertOk()->json('vehicles');
+     57▕ 
+  ➜  58▕         $this->assertSame([$v->id], array_column($vehicles, 'value'));
+     59▕         $this->assertStringStartsWith('КА1234АВ', $vehicles[0]['label']);
+     60▕         $this->assertSame('active', $vehicles[0]['status']);
+     61▕     }
+     62▕
+
+  1   tests/Trackers/Feature/VehicleLinkTest.php:58
+
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Trackers\Feature\VehicleLinkTest > vehicle of other park or…   
+  Failed asserting that two strings are identical.
+  -'Авто не знайдено в парку'
+  +'Парк ще не підключено до сервера трекерів'
+  
+
+  at tests/Trackers/Feature/VehicleLinkTest.php:103
+     99▕         [, $otherPark] = $this->staff();
+    100▕         $foreign = $this->vehicle('АА0000ХХ', $otherPark);
+    101▕ 
+    102▕         $this->patchJson('/api/trackers/v1/trackers/7', ['vehicle_id' => $foreign->id], $this->h)->assertStatus(422)
+  ➜ 103▕             ->assertJsonPath('message', 'Авто не знайдено в парку');
+    104▕         $this->patchJson('/api/trackers/v1/trackers/7', ['vehicle_id' => $v->id], $this->h)->assertOk();
+    105▕         $this->patchJson('/api/trackers/v1/trackers/8', ['vehicle_id' => $v->id], $this->h)->assertStatus(422)
+    106▕             ->assertJsonPath('message', "До авто КА1234АВ уже прив'язано інший трекер — спершу відв'яжіть його");
+    107▕         $this->assertSame('КА1234АВ', $this->devices[7]['name']);
+
+
+  Tests:    2 failed, 13 passed (89 assertions)
+  Duration: 4.35s
+

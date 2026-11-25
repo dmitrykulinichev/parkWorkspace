@@ -1,0 +1,23 @@
+
+   PASS  Tests\Trackers\Feature\ParkTraccarTest
+  ✓ park connects any traccar and token is safe                          3.25s  
+  ✓ wrong token not traccar and unsafe urls are refused and nothing sav… 0.08s  
+  ✓ list add and commands                                                0.08s  
+  ✓ add tracker validation and server refusals                           0.06s  
+  ✓ commands only to own trackers and printable                          0.05s  
+  ✓ parks are isolated                                                   0.07s  
+  ✓ disconnect removes address and token                                 0.06s  
+  ✓ access requires permission                                           0.06s  
+
+   PASS  Tests\Trackers\Feature\VehicleLinkTest
+  ✓ options list park vehicles only                                      0.08s  
+  ✓ link vehicle renames tracker and sets phone                          0.06s  
+  ✓ phone only and clear phone                                           0.06s  
+  ✓ unlink keeps tracker name                                            0.07s  
+  ✓ vehicle of other park or taken vehicle refused                       0.07s  
+  ✓ relink tracker to another vehicle                                    0.07s  
+  ✓ foreign tracker refused                                              0.05s  
+
+  Tests:    15 passed (96 assertions)
+  Duration: 4.28s
+

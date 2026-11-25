@@ -1,0 +1,35 @@
+
+   PASS  Tests\Trackers\Feature\AuditLogTest
+  ✓ actions are logged with user and without token                       4.10s  
+  ✓ failed attempts are logged                                           0.08s  
+  ✓ audit page shows only own park newest first                          0.14s  
+
+   PASS  Tests\Trackers\Feature\MapTest
+  ✓ map combines trackers vehicles and last positions                    0.11s  
+
+   PASS  Tests\Trackers\Feature\ParkTraccarTest
+  ✓ park connects any traccar and token is safe                          0.05s  
+  ✓ wrong token not traccar and unsafe urls are refused and nothing sav… 0.09s  
+  ✓ list add and commands                                                0.08s  
+  ✓ add tracker with vehicle in one step                                 0.09s  
+  ✓ add tracker validation and server refusals                           0.07s  
+  ✓ commands only to own trackers and printable                          0.06s  
+  ✓ parks are isolated                                                   0.06s  
+  ✓ disconnect removes address and token                                 0.06s  
+  ✓ access requires permission                                           0.05s  
+
+   PASS  Tests\Trackers\Feature\VehicleLinkTest
+  ✓ options list park vehicles only                                      0.05s  
+  ✓ link vehicle renames tracker and sets phone                          0.06s  
+  ✓ rename tracker in traccar                                            0.07s  
+  ✓ server refusal leaves no half change                                 0.04s  
+  ✓ empty attributes sent back as object                                 0.05s  
+  ✓ phone only and clear phone                                           0.07s  
+  ✓ unlink keeps tracker name                                            0.07s  
+  ✓ vehicle of other park or taken vehicle refused                       0.08s  
+  ✓ relink tracker to another vehicle                                    0.07s  
+  ✓ foreign tracker refused                                              0.04s  
+
+  Tests:    23 passed (151 assertions)
+  Duration: 5.74s
+

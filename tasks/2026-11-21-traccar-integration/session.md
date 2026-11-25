@@ -1,0 +1,71 @@
+# Сесія
+
+### 2026-11-21
+- Старт. Користувач: розділ інтеграцій у кабінеті, перша функція — додати трекер (телефон + IMEI); «максимально ізольований вузол».
+- Огляд: Інтеграції кабінету — Settings/IntegrationsTab.jsx (Uklon, Telegram), маршрути settings/integrations/* у routes/api/system.php, налаштування Uklon у parks.uklon_settings. Ізоляцію беремо за зразком app/Taxi (свій провайдер, маршрути, таблиці, ParkGateway).
+- Схема на погодження — plan.md.
+- Користувач: у суперпарку — інфо про сервер, адреса, діагностика; продумати керування сервером і пристроями; «мабуть міні-API». Рішення (на погодження): Traccar API — акаунти/пристрої/команди через акаунт-менеджер saas (не адмін); стан Ubuntu/бази/бекапів — status.json від g24-health, віддає nginx з ключем (без нового процесу), лише читання; дій над сервером з SaaS не робимо.
+
+### 2026-11-21 (пізно)
+- Погоджено схему. Тестуємо на «Київ» (не DiDiDrive2).
+- На сервері: акаунт saas (менеджер, id 3), kyiv-test (id 4), dididrive2 під saas. Токени: keys/park/gps-server/traccar-saas-token.txt, traccar-kyiv-test-token.txt.
+- Перевірено (ADR gps-server/docs/adr/0002-saas-access.md): менеджер створює акаунт без лімітів у тілі (з лімітами — потрібен адмін), входить «як парк» і видає токен; токен парку НЕ може додати трекер (deviceLimit=0) → трекер додає saas і прив'язує через /permissions; зв'язок saas↔пристрій не знімати. /api/session з Bearer — 404, лише ?token=.
+- Міні-API зроблено модульним: gps-server/src/g24-api (collect.py — раннер, модулі collectors/*.py окремими процесами; install.sh — релізи /opt/g24-api/releases, прогін вхолосту, атомарне перемикання, --rollback). Деплой з Mac копіюванням архіву (сервер не тягне з git — безпечніше). Окремий репо — ні (залежить від кроків infra). Крок 12 — nginx з ключем, ліміт, fail2ban g24-api. Перевірено зсередини й ззовні. Ключ — keys/park/gps-server/g24-api-token.txt.
+- Користувач: код бота теж у src — так, наступним окремим кроком.
+
+### 2026-11-22 00:00
+- Наш код зібрано в пакет gps-server/src/g24 (lib, api, bot, backup; selftest.sh — прогін вхолосту всіх частин; install.sh — SHA-256, перевірка архіву, атомарне перемикання, --rollback). Деплой — infra/tools/deploy.sh (копіюванням з Mac; окремий репо — ні).
+- Кроки 07/09/11/12 — лише systemd/секрети, код — команди g24-* з пакета.
+- Знайдено й виправлено: console.sh --run ховав код кроку (tee) → pipefail; SIGPIPE від | grep -q / | head під pipefail (перевірка R2, list-timers, генерація ключа в кроці 12); R2 501 на HEAD ?versionId (rclone 1.60) → no_head; перевірка копії в R2 — MD5; бекап перевіряє дамп pg_restore --list.
+- Користувач: ключі не хардкодити → крок 00: /etc/g24/g24.conf (налаштування) + /etc/g24/secrets/ (усі секрети, root:600, перенесено з /root/.*); ID акаунта R2 прибрано з git-коду (keys: r2-account-id.txt).
+- Усе перевірено на сервері: selftest ✓, бекап з MD5 ✓, бот ✓, міні-API ✓ (зсередини).
+
+### 2026-11-22 00:15
+- Крок 4 (каркас app/Gps) зроблено: провайдер з вимикачем GPS_ENABLED, config/gps.php, ключі — файли в storage/app/private/gps (SecretStore; не .env), TraccarClient (health/server/saas-key), HostStatusClient (/g24/status), ServerStatusService, ParkGateway/LocalParkGateway, EnsureGpsAccess (gps.view), GpsConnection (token encrypted), міграції _gps_ (gps_connections, permission gps.view для Owner/Admin), маршрути /api/gps/v1/admin/server і /api/gps/v1/park/connection, тести tests/Gps (11 ✓, hands/tests-gps-3.log).
+- Живий прогін проти gps.g24.com.ua знайшов баг: /api/health з Accept JSON → 406; виправлено (accept text/plain) + тест.
+- Фронт: resources/js/gps/api.js, gps/admin/GpsServer.jsx (суперпарк → «GPS-сервер», /system/gps-server), i-doc індекси, меню системи. Локально: GPS_ENABLED=true, ключі скопійовано з keys.
+- Скрін: локальний кабінет просить вхід — чекаємо, поки користувач увійде у вікні browser.mjs.
+- 22.11: ключі модуля — у .env (GPS_TRACCAR_TOKEN, GPS_STATUS_TOKEN) за рішенням користувача, як у решті кабінету («потрібен консистентний код»); SecretStore і файли прибрано; тести 11 ✓, живий стан ok.
+- 22.11: токен saas потрапив у чат (користувач вставив вміст). Запропоновано замінити — користувач: «ні». Ризик лишається; при нагоді — ротація (новий токен saas, відкликати старий).
+- 22.11: на проді при вставці ключа в .env з'являвся перенос. Конфіг gps.php тепер прибирає з ключів будь-які пробіли/переноси; у .env — у подвійних лапках (перенос у лапках не ламає .env). Перевірено локально справжнім переносом посередині ключа: 186 символів, ключ дійсний. Помилка по дорозі: змінна $key у конфігу ламала завантаження конфігів Laravel (require у спільній області) — без змінних.
+- 22.11: користувач попросив перегенерувати токен saas (старий був у чаті) — gps-server/infra/tools/traccar-saas-rotate.sh: новий випущено старим, старий відкликано (204), старий → 401. Обхід з лапками/очищенням у config прибрано («не вигадуй велосипед») — просто env. Файли ключів у keys — без переносу в кінці (усі однорядкові).
+- 22.11 00:30: прод — сторінка «GPS-сервер» працює: усе гаразд, обидва ключі дійсні (новий saas), Traccar 28 мс, хост/бекап/R2/сертифікат ок. Трекерів 1 / на зв'язку 0 (трекер на стоянці відключається між відправками).
+
+### 2026-11-22 00:45
+- Крок 5а «Парки»: ParkConnections (connect — новий park-{id} або наявний за логіном, без дублів при повторі; disconnect — вимикає акаунт; check; list — трекери кожного парку його власним токеном), TraccarClient: accounts/createAccount/setAccountDisabled/issueAccountToken (вхід «як акаунт» Bearer-ом + cookie, ключ не в URL — перевірено на сервері)/devices. Маршрути admin/parks*. Тести: 20 ✓ (hands/tests-gps-5.log). Живо: локальний «Київ» (id 15) підключено до kyiv-test.
+- Фронт: сторінка GpsServer → вкладки Сервер (ServerTab) і Парки (ParksTab: таблиця, модалка підключення з необов'язковим логіном, підтвердження відключення). Vite компілює; знімок — потрібен вхід у локальний кабінет.
+- 22.11 01:00 «Пристрої»: менеджер saas бачить трекери парку через /devices?userId=, а переносити/слати команди може лише трекерам, прив'язаним до saas → нові трекери SaaS прив'язує до себе; наявний car1 передано скриптом gps-server/infra/tools/traccar-adopt-devices.sh (+рестарт Traccar). Відповіді на команди — події commandResult (/reports/events). DeviceDirectory (list/move/command з перевіркою символів/results), DeviceController, throttle gps-commands, тести 28 ✓ (hands/tests-gps-6.log), живий список і відповіді car1 ок. Фронт DevicesTab (перенести, команда з відповідями). Попередження в UI про setparam 2004/2005.
+
+### 2026-11-22 01:10
+- Користувач: головна мета — персонал парку сам керує інтеграцією трекерів; підключення до НАШОГО Traccar або до СВОГО (будь-якого) Traccar; у майбутньому — інші платформи. 1) до нашого сервера парк підключається сам; 2) розділ бачать усі. Записано ADR gps-server/docs/adr/0003-park-self-service.md.
+- Уточнення користувача: «лише стандартне API Traccar», «до нашого підключається так, як і до іншого», «робимо універсальну інтеграцію» → ADR 0003 переписано: без режимів managed/custom, парк вводить адресу + токен. Наслідок: акаунт парку на нашому сервері має мати deviceLimit≠0 (створює адмін, traccar-add-account.sh); акаунти від saas (суперпарк «Парки») — ліміт 0, переглянути.
+
+### 2026-11-22 01:40
+- Користувач: суперпарк зараз забути; інтеграція парку — окремий модуль; назва в інтерфейсі — «Traccar». Зроблено модуль app/Trackers (ізольований, як Taxi; від App\Gps не залежить): TrackersServiceProvider (TRACKERS_ENABLED), Platform/TrackerPlatform + Traccar/TraccarPlatform (лише стандартний REST API, токен парку в Bearer), UrlGuard (https, без внутрішніх IP, перевірка DNS; без переадресацій), PlatformFactory, TrackerConnection (trackers_connections, token encrypted), ParkTrackers (connect з перевіркою на сервері, check, disconnect, trackers, add, command лише своїм трекерам, results), контролери, маршрути /api/trackers/v1 з throttle-префіксами, IMEI — Луна, пермішен trackers.view усім ролям, крім Driver/Bot. Тести tests/Trackers 8 ✓ (hands/tests-trackers-1.log).
+- Живо проти gps.g24.com.ua з токеном kyiv-test: check ок (6.17.0), add → «не має права додавати трекери» (deviceLimit 0), зіпсований токен: справжній Traccar → 400 зі стеком TokenManager — оброблено як «токен не прийнято».
+- З app/Gps прибрано частину для кабінету парку (routes/park.php, ConnectionController, EnsureGpsAccess; міграція gps.view лишилась — уже застосована).
+- Фронт: меню «Інтеграція Traccar» → «Трекери» (/traccar-trackers, permission trackers), сторінка resources/js/trackers/TraccarPage.jsx: підключення (адреса + токен, як отримати токен), трекери, «Додати трекер» з SMS-підказкою під адресу сервера, команди й відповіді, відключення.
+- 22.11: прод — маршрути Trackers з'явились після .env/config/app.php/clear. Звичайний персонал не розумів, де взяти токен → на сторінці підключення блок «Де взяти токен» (вебі Traccar: Налаштування → Параметри → Токен → дата → генерувати; акаунт парку видає адмін сервера). Шлях перевірено по збірці вебу Traccar 6.17 на сервері (PreferencesPage містить userToken).
+- 22.11: прод — парк підключився, бачить car1. Знімок: статус офлайн уточнено («не на зв'язку · час»). Попереджено: перевірити, що в парку токен акаунта парку, а не адміна (адмін бачить усі трекери).
+
+### Коміт
+- park-react-spa: «Модуль app/Trackers — інтеграція парку з Traccar (адреса + токен, трекери, команди) і модуль app/Gps — стан GPS-сервера для суперпарку».
+- gps-server: «Пакет src/g24 з деплоєм і самоперевіркою, /etc/g24 для налаштувань і секретів, міні-API стану, ротація токенів Traccar, ADR 0002–0003».
+- 22.11: за аналогією з Telegram розділено на «Налаштування» (/traccar-settings, TraccarSettingsPage) і «Трекери» (/traccar-trackers, TraccarTrackersPage); спільне — trackers/format.js. Суперпарк не чіпаємо (користувач).
+- 22.11: зв'язок авто↔трекер за IMEI — бекенд зроблено (trackers_vehicle_links, updateTracker з перейменуванням на номер і телефоном SIM, PATCH /trackers/{id}, GET /vehicles). Відкрите рішення користувача: замінити GET /vehicles на /trackers/options (формат словників кабінету) і VehicleSelect з пошуком у UI — запропоновано, чекаю рішення. Фронт прив'язки ще не зроблено; тести на прив'язку ще не написано.
+- 22.11: прив'язка — словник /trackers/options (value/label/status), тести 15 ✓ (hands/tests-trackers-3.log). Користувач попросив журнал аудиту модуля інтеграції — крок 14 після фронту прив'язки.
+- 22.11: фронт прив'язки — вікно «Змінити трекер» (VehicleSelect, номер SIM), у рядку — авто й попередження «номер SIM не вказано». Далі крок 14 — журнал аудиту.
+- 22.11: журнал аудиту — trackers_audit_log, Audit/AuditLog (+AuditEntry), запис у всіх діях ParkTrackers (і невдалих), критичні — відключення й команди setparam/cpureset/defaultcfg/setdigout/flush/web_connect/deleterecords; GET /audit; сторінка «Журнал» (/traccar-audit). Тести 18 ✓ (hands/tests-trackers-5.log). Користувач питав про моб. застосунок Traccar — відповів: Traccar Manager (перегляд), Traccar Client (телефон як трекер).
+- Коміт (доповнення): «Інтеграція Traccar: авто ↔ трекер за IMEI, номер SIM, журнал аудиту; сторінки Налаштування / Трекери / Журнал».
+- 22.11 баг з проду: «Змінити трекер» → 422 «зміна трекера — HTTP 400». Причина: PUT /api/devices повертав порожні attributes як [] (PHP json_decode {} → []), Traccar чекає об'єкт. Виправлено (stdClass), регресійний тест, живо ок. Карта: /trackers/map (GET /api/positions), сторінка TraccarMapPage (MapLibre + OpenFreeMap liberty, як у Traccar), maplibre-gl 4.7.1, тести 20 ✓.
+- 22.11: Traccar Client для тестів — крок 13 OsmAnd 5055 (без шифрування). Пастка: у Traccar 6.17 протоколи вмикаються в tc_protocols (osmand був DISABLED), конфіг лише ініціалізує при першому запуску.
+- 22.11: на проді car1 прив'язано до BI9999IK, але не перейменовано (прив'язка зберігалась ДО PUT, а PUT тоді падав 400). Виправлено порядок: перевірки → зміна на сервері → лише потім прив'язка; тест «відмова сервера — без напівзміни». Повторне збереження з тим самим авто перейменує трекер. Рядок трекера — статус і кнопки не переносяться (md:flex-nowrap). Тести 21 ✓ (hands/tests-trackers-9.log). Телефон (Traccar Client) на зв'язку — carPhone додано прямо в Traccar.
+- 22.11: карта не показувала неактивний car1: остання точка valid=false (sat 0, у приміщенні) з реальними координатами. Тепер на карту йде будь-яка точка, крім 0,0; без фіксу — блідий пунктирний маркер і пояснення в вікні. Тест на цей випадок; 21 ✓.
+- 22.11: «Змінити» — поле «Назва» (перейменування в Traccar; вибір авто підставляє номер, явна назва важливіша), журнал «назва: було → стало». Тести 22 ✓.
+- 22.11: «в одному місці»: «Додати трекер» — авто (VehicleSelect, назва = номер), IMEI, SIM; авто перевіряється до створення на сервері; трекер створюється в Traccar і одразу прив'язується. Тести 23 ✓ (hands/tests-trackers-13.log).
+
+### 2026-11-22 (вечір)
+- Карта всіх парків (як /driver-schedule): бекенд ParkGateway::accessibleParks (персонал + trackers.view без deny по парку), ParkTrackers::mapAllParks (кожен парк своїм токеном, збій одного не ховає інших), GET /trackers/map/parks; тест MapAllParksTest; 24 ✓. Фронт: спільний TrackerMap.jsx, TraccarMapAllPage (ToggleButtonGroup парків як у графіку, кольори парків), меню «Карта всіх парків», i18n uk/ru/en.
+- Прод: «Карта всіх парків» є (меню, API 200, 3 парки). Користувач не бачив — ймовірно кеш браузера (Cmd+Shift+R). Знімок показав ваду: карта домальовувала лише початковий квадрат → ResizeObserver + map.resize() у TrackerMap.
+- Користувач: «Карта всіх парків» — це загальна «просто карта» (не в Traccar-меню), пізніше додамо дані з Uklon. Перенесено в головне меню під «Графік роботи»: /map, «Карта»; у docs — план винести сторінку з trackers у загальне місце з шарами й окремим пермішеном. Також виправлено: ResizeObserver (порожня карта), подвійне підсвічування меню (більше не актуально — нова адреса).
+- Карта — окремий модуль продукту app/Map (MapController, LayerRegistry, контракт MapLayer, map.view; /api/map/v1/layers[/{layer}]); шар «Трекери» — окремий сервіс app/Trackers/Map/TrackersMapLayer (бере з ParkTrackers::mapForParks); фронт resources/js/map (MapPage з перемикачами шарів і парків, MapView спільний), i18n/map.ts. Тести Map+Trackers 25 ✓ (hands/tests-map-2.log). docs/map.md. Uklon — окрема задача workspace/tasks/2026-11-22-map-uklon-layer.
