@@ -7,3 +7,15 @@
 - 2026-11-21 docker php artisan test --testsuite=Taxi → 138 passed (6 DemoDriversTest, +1 AdminClients) → hands/taxi-tests-2.log
 - 2026-11-21 park-vite npm run build → ok → hands/spa-build-2.log
 - 2026-11-21 artisan test Taxi → 141 passed (+3 SavedPlacesTest) → hands/taxi-tests-3.log
+- 2026-11-22 збірка debug з MapPick → ок → hands/build-mappick.log
+- 2026-11-22 емулятор (emulator.sh), вхід +380000000001, вибір на карті → працює → hands/mappick-*.jpg
+- 2026-11-22 release-android alpha 0.4.2 (13) → опубліковано → hands/release-android-0.4.2.log
+- 2026-11-22 release-ios 0.4.2 (13) → VALID → hands/release-ios-0.4.2.log
+- 2026-11-22 publish-ios --submit → 0.4.2 на рев'ю Apple → hands/publish-ios-0.4.2.log
+- 2026-11-22 Chrome: нове обговорення в groups.google.com/g/g24app → опубліковано 13:02
+- 2026-11-24 debug-збірка з imePadding → ок → hands/build-ime.log; емулятор → картка над клавіатурою → hands/ime-10.jpg
+- 2026-11-24 release-android alpha 0.4.3 (14) → опубліковано → hands/release-android-0.4.3.log
+- 2026-11-24 release-ios 0.4.3 (14) → VALID → hands/release-ios-0.4.3.log; publish-ios --submit → відхилено дозволом
+- 2026-11-24 publish-ios --submit 0.4.3 → на рев'ю → hands/publish-ios-0.4.3.log
+- 2026-11-24 Chrome: нове обговорення 0.4.3 у g24app → «Повідомлення опубліковано» 17:39
+- 2026-11-24 debug зі збіркою помилок входу (Android+iOS compile ок) → hands/build-auth-errors.log; емулятор: невірний код → текст uk → hands/auth-3.jpg

@@ -10754,3 +10754,40 @@ UPLOAD SUCCEEDED with no errors
 Delivery UUID: cd73015e-f037-4e81-a393-89006d800415
 Transferred 29702330 bytes in 15.679 seconds (1.9MB/s, 15.155Mbps)
 ==========================================
+
+=======================
+=                BUILD-STATUS: VALID
+=               DELIVERY-UUID: cd73015e-f037-4e81-a393-89006d800415
+=                    APPLE-ID: 6823612741
+= BUNDLE-SHORT-VERSION-STRING: 0.4.1
+=              BUNDLE-VERSION: 12
+=         BUILD-AUDIENCE-TYPE: APP_STORE_ELIGIBLE
+=             EXPIRATION-DATE: 19.02.2027, 19:48:20
+=               IMPORT-STATUS: VALID
+=     IS-ON-APP-STORE-CONNECT: true
+=               UPLOADED-DATE: 21.11.2026, 19:48:20
+=  USES-NON-EXEMPT-ENCRYPTION: false
+====================================
+======= APP-STORE-ATTRIBUTES =======
+	= VERSION: 12
+	= UPLOADEDDATE: uploadedDate
+	= ICONASSETTOKEN: {
+    height = 120;
+    templateUrl = "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/74/0d/b7740df4-ef69-7aed-53db-872fa6766b74/AppIcon60x60@2x.png/{w}x{h}bb.{f}";
+    width = 120;
+}
+	= PROCESSINGSTATE: VALID
+	= EXPIRATIONDATE: expirationDate
+	= EXPIRED: 0
+	= COMPUTEDMINMACOSVERSION: 12.0
+	= BUILDAUDIENCETYPE: APP_STORE_ELIGIBLE
+	= COMPUTEDMINVISIONOSVERSION: 1.0
+	= USESNONEXEMPTENCRYPTION: 0
+	= MINOSVERSION: 15.0
+=======================
+No errors uploading archive at '/Users/dmytro/Rep/park/taxiMobile/release/0.4.1-12/ios/App.ipa'.
+
+Підтверджено: 0.4.1 (12) у App Store Connect, processingState=VALID.
+"Що тестувати" для TestFlight:
+Ярлики «Додому» й «На роботу»: утримайте значок застосунку, і ціна поїздки одразу на екрані
+Поради раз на кілька днів про можливості застосунку; вимкнути можна в Налаштуваннях
