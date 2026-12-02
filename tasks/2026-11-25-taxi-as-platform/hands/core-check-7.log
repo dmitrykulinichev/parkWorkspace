@@ -1,0 +1,75 @@
+
+> check
+> npm run format:check && npm run lint && npm run typecheck -w apps/api && npm test -w apps/api && npm run build -w apps/api && npm run build -w apps/admin
+
+
+> format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> lint
+> eslint .
+
+
+> typecheck
+> prisma generate && tsc -p tsconfig.json --noEmit
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+
+✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 37ms
+
+
+> test
+> prisma generate && vitest run
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+
+✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 32ms
+
+
+ RUN  v5.1.0 /Users/dmytro/Rep/park/taxiRealtime/core/apps/api
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+Datasource "db": PostgreSQL database "taxi_test", schema "public" at "localhost:5432"
+
+1 migration found in prisma/migrations
+
+
+No pending migrations to apply.
+
+ Test Files  2 passed (2)
+      Tests  7 passed (7)
+   Start at  23:11:26
+   Duration  1.85s (import 62%, tests 29%, transform 8%, worker 1%)
+
+
+> build
+> prisma generate && nest build
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+
+✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 33ms
+
+
+> build
+> tsc -p tsconfig.json --noEmit && vite build
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 15 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.34 kB │ gzip:  0.26 kB
+dist/assets/index-DQ9daEkI.js  183.66 kB │ gzip: 58.41 kB
+
+✓ built in 68ms

@@ -1,0 +1,942 @@
+==> Auto-updating Homebrew...
+Adjust how often this is run with `$HOMEBREW_AUTO_UPDATE_SECS` or disable with
+`$HOMEBREW_NO_AUTO_UPDATE=1`. Hide these hints with `$HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Downloading https://ghcr.io/v2/homebrew/core/portable-ruby/blobs/sha256:832729e175b3c0864c8417ebc2bdcf1509e3856a08bd866c8bb0de806da6964e
+#=#=#                                                                          ##O#-#                                                                         ##O=#  #                                                                       #=#=-#  #                                                                      #                                                                          1.9%###                                                                        5.5%#####                                                                      8.3%########                                                                  11.1%#########                                                                 13.7%###########                                                               16.6%##############                                                            19.8%################                                                          23.0%##################                                                        26.2%#####################                                                     29.3%#######################                                                   32.1%#######################                                                   33.0%#########################                                                 35.9%############################                                              38.9%#############################                                             40.9%###############################                                           44.0%##################################                                        47.7%####################################                                      51.3%#######################################                                   55.0%##########################################                                59.0%#############################################                             62.6%################################################                          66.9%#################################################                         69.4%###################################################                       72.0%#####################################################                     74.8%########################################################                  78.7%###########################################################               82.1%#############################################################             86.1%###############################################################           87.8%###############################################################           88.7%################################################################          89.6%#####################################################################     95.9%######################################################################    97.9%######################################################################## 100.0%
+==> Pouring portable-ruby-4.0.10.arm64_big_sur.bottle.tar.gz
+==> Homebrew collects anonymous analytics.
+Read the analytics documentation (and how to opt-out) here:
+  https://docs.brew.sh/Analytics
+No analytics have been recorded yet (nor will be during this `brew` run).
+
+==> Homebrew is run entirely by unpaid volunteers. Please consider donating:
+  https://github.com/Homebrew/brew#-donations
+
+==> Auto-updated Homebrew!
+Updated 4 taps (cameroncooke/axe, mobile-dev-inc/tap, homebrew/core and homebrew/cask).
+==> New Formulae
+abtop: Terminal monitor for AI coding agent sessions
+ade: Graph construction, manipulation, and processing framework
+agent-desktop: Native desktop automation CLI for AI agents
+annotsv: Annotation and ranking of structural variations
+apicula: Open source tools for Gowin FPGAs
+arm-optimized-routines: Optimized implementations of various library functions for Arm processors
+ascelerate: Command-line tool for the App Store Connect API
+beszel: Lightweight server monitoring with historical data, Docker stats, and alerts
+beszel-agent: Agent for the Beszel lightweight server monitoring platform
+blint: Security linter and SBOM generator for binaries
+calcure: Modern TUI calendar and task manager
+cellpose: Generalist algorithm for cell and nucleus segmentation
+csound-plugins: Additional opcodes for Csound
+curl-impersonate: Curl build that makes HTTP requests look like they came from a real browser
+cx: CLI for querying and managing Coralogix observability data
+dep-scan: Security and risk audit tool for project dependencies and container images
+designcraft-cli: Headless DesignCraft CLI and MCP server to script, export and validate layouts
+dezoomify-cli: Download zoomable images from museum websites, image galleries, and map viewers
+dotnet@10: .NET Core
+drydock: Dashboard for a fleet of Git repositories
+emeraldian: Terminal UI for Obsidian vaults, with a graph and an assistant
+engram: Persistent memory system for AI coding agents
+entire-cli: Capture AI agent sessions in your Git workflow
+erpc: Fault-tolerant RPC proxy with re-org-aware permanent caching
+filmcraft-cli: Headless FilmCraft CLI and MCP server to edit, render and export video projects
+gam: Command-line management for Google Workspace
+gitea-cli: Official command-line tool for Gitea
+gitea-importer: CLI to migrate repositories from GitHub, GitLab and Gitea into Gitea
+globus-cli: Command-line interface to Globus
+goda: Go dependency analysis toolkit
+godu: Simple golang utility helping to discover large files/folders
+goose-lang: Systems programming language with flat, pointer-free data structures
+gridcraft-cli: Headless GridCraft CLI and MCP server to inspect, convert and script workbooks
+gtk4-layer-shell: GTK4 library to create desktop components using the Layer Shell Wayland protocol
+hoppr: Collects, processes and bundles components listed in CycloneDX SBOMs
+icu4c@79: C/C++ and Java libraries for Unicode and globalization
+jotter: Jupyter notebook TUI with Vim keys, inline plots and rendered LaTeX
+knife: Reverse engineering toolkit for PE, ELF, and Mach-O binaries
+kontext: Identity, credentials, and governance for AI agents
+krunkit: CLI tool to start VMs with libkrun
+lan-orangutan: Self-hosted network scanner and device inventory with a web dashboard
+libgovirt: GObject-based library to access oVirt REST API
+libkrun: Dynamic library providing KVM-based process isolation capabilities
+libkrunfw: Dynamic library bundling the guest payload consumed by libkrun
+libpkl: C library calling into Pkl's message passing API
+lightcraft-cli: Headless LightCraft CLI and MCP server to develop and export photos
+llamastash: Terminal-native local LLM orchestrator and proxy
+lovable-oj: Experimental next generation frontend tooling
+lsoff: List listening TCP and UDP ports
+mdspan: Reference implementation of mdspan targeting C++23
+muvm: Run programs from your system in a microVM
+nelm@1: Kubernetes deployment tool that manages and deploys Helm Charts
+netbird: Securely connects across any network with one identity-based platform
+nextpnr-himbaechel: Portable FPGA place and route tool for Gowin FPGAs
+ng-log: C++ library for application-level logging
+oscar64: C/C++ cross-compiler, assembler, and runtime for Commodore 64 and 6502
+otel-tui: Terminal OpenTelemetry viewer
+percona-xtrabackup@8.4: Open source hot backup tool for InnoDB and XtraDB databases
+php@8.5: General-purpose scripting language
+postgresql@19: Object-relational database system
+rea: Reverse engineering CLI and MCP server for agents
+roborev: Background code review with AI agents
+ryl: Fast YAML linter and formatter written in Rust
+safe-chain: Malware protection for npm, yarn, pnpm, pip, uv and other package managers
+sbom-tools: SBOM multi-tool: diff, quality, compliance, vulnerability tracking, VEXes, etc.
+sbomasm: Tool to assemble and edit SBOMs
+sbomqs: SBOM quality scorer and compliance checker
+slivar: Filter and annotate genetic variants with expressions, for trios and cohorts
+spidermonkey@140: JavaScript-C Engine
+sping: Real-time connectivity monitor with network diagnostics
+sqlmux: Terminal database client with tmux-style panes and Vim keybindings
+ssh-tpm-agent: SSH agent for Trusted Platform Module (TPM) key storage
+strobealign: Fast short-read aligner using dynamic seed size with strobemers
+svt-jpegxs: JPEG XS codec
+tennis: Print stylish CSV tables in your terminal
+tidemail: TUI email client, supports IMAP, Gmail & Outlook OAuth
+toit: High-level programming language and SDK
+upki: Implements platform-independent browser-grade certificate infrastructure
+upmd: Run tasks and dependency-aware workflows from Markdown
+uutils-grep: Cross-platform Rust rewrite of GNU grep
+uutils-sed: Cross-platform Rust rewrite of GNU sed
+vectorcraft-cli: Headless VectorCraft CLI and MCP server to convert, inspect and script artwork
+wordcraft-cli: Headless WordCraft CLI and MCP server to convert, inspect and script documents
+worldmonitor: Command-line client for the World Monitor global intelligence API
+xfr: Modern network bandwidth testing with TUI
+ziggy: Data serialization language for expressing clear API messages, config files, etc
+zmij: Fast floating-point-to-string conversion library for C and C++
+
+You have 22 outdated formulae installed.
+
+==> Downloading bottle manifests
+✔︎ Bottle Manifest postgresql@17 (17.12)
+✔︎ Bottle Manifest postgis (3.7.0_1)
+==> Would install 2 formulae:
+postgresql@17  17.12    (20.5MB)
+postgis        3.7.0_1  (8.6MB)
+==> Would install 3 dependencies for postgresql@17:
+icu4c@79  79.1
+krb5      1.22.3
+readline  8.3.6
+==> Would upgrade 4 dependencies for postgresql@17:
+ca-certificates  2026-10-20 -> 2026-11-05
+openssl@4        4.0.3      -> 4.1.0
+lz4              1.10.0     -> 1.11.1
+zstd             1.5.7_1    -> 1.6.0
+==> Would install 101 dependencies for postgis:
+abseil              20260817.0
+aws-c-common        1.0.6
+aws-c-cal           1.0.0_1
+aws-c-compression   1.0.0
+s2n                 1.7.14
+aws-c-io            1.1.2
+aws-c-http          1.3.1
+aws-c-sdkutils      1.0.1
+aws-c-auth          1.1.0
+aws-checksums       1.0.1
+aws-c-event-stream  1.0.0_1
+aws-c-mqtt          1.1.4
+aws-c-s3            1.5.2_3
+aws-crt-cpp         0.44.6
+aws-sdk-cpp         1.11.937
+c-ares              1.34.9
+protobuf            36.2
+re2                 2025-11-05_2
+grpc                1.85.4
+z3                  5.4.1
+llvm                23.1.6
+simdjson            5.3.0
+snappy              1.3.1
+thrift              0.25.0_1
+uriparser           1.0.3
+utf8proc            2.12.0
+apache-arrow        26.0.1_2
+c-blosc             1.21.7
+cfitsio             4.7.0
+popt                1.19
+epsilon             0.9.2
+minizip             1.4
+freexl              2.0.0
+geos                3.15.1
+gmp                 6.3.0
+isl                 0.28
+mpfr                4.2.2
+libmpc              1.4.1
+gcc                 16.2.0
+libaec              1.1.8
+pkgconf             3.0.11
+hdf5                2.2.0
+imath               3.2.3
+highway             1.4.0
+libdeflate          1.26
+openjph             0.33.0
+openexr             3.5.5
+jpeg-xl             0.13.0
+libb2               0.98.1
+libarchive          3.8.11
+proj                9.9.0
+libgeotiff          1.7.4
+aom                 3.15.3
+libde265            1.1.3
+libheif             1.23.7
+libkml              1.3.0_1
+liblerc             4.3.0
+icu4c@79            79.1
+krb5                1.22.3
+readline            8.3.6
+libpq               19.0
+librttopo           1.1.0
+libxml2             2.15.4
+sqlite              3.54.1
+libspatialite       5.1.0_4
+netcdf              4.10.1_1
+libomp              23.1.6
+openblas            0.3.34
+numpy               2.5.5
+openjpeg            2.5.4_1
+libidn2             2.3.8
+libtasn1            4.21.0
+nettle              4.0
+p11-kit             0.26.6
+gnutls              3.8.14
+libgpg-error        1.61
+libassuan           3.0.2
+libgcrypt           1.12.4
+libksba             1.9.1
+libusb              1.0.30
+npth                1.8
+pinentry            1.3.3
+gnupg               2.5.24_1
+gpgme               2.3.1
+gpgmepp             2.2.0
+nspr                4.41
+nss                 3.134
+poppler             26.11.0
+mpdecimal           4.0.1
+python@3.15         3.15.2
+qhull               2020.2
+boost               1.92.0_1
+eigen               5.0.1
+cgal                6.2.1
+sfcgal              2.3.0_1
+m4                  1.4.21
+libtool             2.6.2
+unixodbc            2.3.14
+xerces-c            3.3.0
+gdal                3.13.3_7
+protobuf-c          1.5.2_20
+==> Would upgrade 8 dependencies for postgis:
+ca-certificates  2026-10-20 -> 2026-11-05
+openssl@4        4.0.3      -> 4.1.0
+lz4              1.10.0     -> 1.11.1
+zstd             1.5.7_1    -> 1.6.0
+jpeg-turbo       3.2.0      -> 3.2.1
+little-cms2      2.19.1     -> 2.20
+fontconfig       2.18.3     -> 2.18.4
+harfbuzz         14.6.0     -> 15.2.0
+==> Fetching downloads for: postgresql@17 and postgis
+✔︎ Bottle Manifest icu4c@79 (79.1)
+✔︎ Bottle Manifest ca-certificates (2026-11-05)
+✔︎ Bottle ca-certificates (2026-11-05)
+✔︎ Bottle Manifest openssl@4 (4.1.0)
+✔︎ Bottle Manifest krb5 (1.22.3)
+✔︎ Bottle Manifest lz4 (1.11.1)
+✔︎ Bottle Manifest readline (8.3.6)
+✔︎ Bottle Manifest zstd (1.6.0)
+✔︎ Bottle Manifest aws-c-common (1.0.6)
+✔︎ Bottle Manifest abseil (20260817.0)
+✔︎ Bottle Manifest aws-c-compression (1.0.0)
+✔︎ Bottle Manifest aws-c-cal (1.0.0_1)
+✔︎ Bottle Manifest s2n (1.7.14)
+✔︎ Bottle aws-c-compression (1.0.0)
+✔︎ Bottle Manifest aws-c-http (1.3.1)
+✔︎ Bottle Manifest aws-c-sdkutils (1.0.1)
+✔︎ Bottle Manifest aws-c-auth (1.1.0)
+✔︎ Bottle Manifest aws-c-io (1.1.2)
+✔︎ Bottle lz4 (1.11.1)
+✔︎ Bottle aws-c-common (1.0.6)
+✔︎ Bottle Manifest aws-checksums (1.0.1)
+✔︎ Bottle aws-c-http (1.3.1)
+✔︎ Bottle aws-c-sdkutils (1.0.1)
+✔︎ Bottle s2n (1.7.14)
+✔︎ Bottle Manifest aws-c-mqtt (1.1.4)
+✔︎ Bottle Manifest aws-c-event-stream (1.0.0_1)
+✔︎ Bottle aws-c-auth (1.1.0)
+✔︎ Bottle Manifest aws-c-s3 (1.5.2_3)
+✔︎ Bottle Manifest aws-crt-cpp (0.44.6)
+✔︎ Bottle aws-c-event-stream (1.0.0_1)
+✔︎ Bottle aws-checksums (1.0.1)
+✔︎ Bottle Manifest aws-sdk-cpp (1.11.937)
+✔︎ Bottle Manifest c-ares (1.34.9)
+✔︎ Bottle aws-c-mqtt (1.1.4)
+✔︎ Bottle zstd (1.6.0)
+✔︎ Bottle aws-c-cal (1.0.0_1)
+✔︎ Bottle aws-c-s3 (1.5.2_3)
+✔︎ Bottle aws-c-io (1.1.2)
+✔︎ Bottle Manifest protobuf (36.2)
+✔︎ Bottle readline (8.3.6)
+✔︎ Bottle Manifest re2 (2025-11-05_2)
+✔︎ Bottle Manifest grpc (1.85.4)
+✔︎ Bottle Manifest z3 (5.4.1)
+✔︎ Bottle Manifest simdjson (5.3.0)
+✔︎ Bottle Manifest llvm (23.1.6)
+✔︎ Bottle aws-crt-cpp (0.44.6)
+✔︎ Bottle c-ares (1.34.9)
+✔︎ Bottle Manifest snappy (1.3.1)
+✔︎ Bottle Manifest thrift (0.25.0_1)
+✔︎ Bottle Manifest uriparser (1.0.3)
+✔︎ Bottle Manifest utf8proc (2.12.0)
+✔︎ Bottle Manifest apache-arrow (26.0.1_2)
+✔︎ Bottle Manifest c-blosc (1.21.7)
+✔︎ Bottle Manifest cfitsio (4.7.0)
+✔︎ Bottle snappy (1.3.1)
+✔︎ Bottle re2 (2025-11-05_2)
+✔︎ Bottle uriparser (1.0.3)
+✔︎ Bottle Manifest popt (1.19)
+✔︎ Bottle Manifest epsilon (0.9.2)
+✔︎ Bottle krb5 (1.22.3)
+✔︎ Bottle Manifest minizip (1.4)
+✔︎ Bottle Manifest freexl (2.0.0)
+✔︎ Bottle simdjson (5.3.0)
+✔︎ Bottle utf8proc (2.12.0)
+✔︎ Bottle c-blosc (1.21.7)
+✔︎ Bottle Manifest geos (3.15.1)
+✔︎ Bottle Manifest gmp (6.3.0)
+✔︎ Bottle Manifest isl (0.28)
+✔︎ Bottle Manifest mpfr (4.2.2)
+✔︎ Bottle popt (1.19)
+✔︎ Bottle cfitsio (4.7.0)
+✔︎ Bottle Manifest libmpc (1.4.1)
+✔︎ Bottle Manifest gcc (16.2.0)
+✔︎ Bottle Manifest libaec (1.1.8)
+✔︎ Bottle epsilon (0.9.2)
+✔︎ Bottle minizip (1.4)
+✔︎ Bottle Manifest pkgconf (3.0.11)
+✔︎ Bottle thrift (0.25.0_1)
+✔︎ Bottle Manifest hdf5 (2.2.0)
+✔︎ Bottle Manifest imath (3.2.3)
+✔︎ Bottle freexl (2.0.0)
+✔︎ Bottle gmp (6.3.0)
+✔︎ Bottle Manifest jpeg-turbo (3.2.1)
+✔︎ Bottle Manifest highway (1.4.0)
+✔︎ Bottle libaec (1.1.8)
+✔︎ Bottle libmpc (1.4.1)
+✔︎ Bottle Manifest openjph (0.33.0)
+✔︎ Bottle pkgconf (3.0.11)
+✔︎ Bottle Manifest little-cms2 (2.20)
+✔︎ Bottle abseil (20260817.0)
+✔︎ Bottle Manifest openexr (3.5.5)
+✔︎ Bottle isl (0.28)
+✔︎ Bottle Manifest libdeflate (1.26)
+✔︎ Bottle Manifest jpeg-xl (0.13.0)
+✔︎ Bottle Manifest libb2 (0.98.1)
+✔︎ Bottle Manifest libarchive (3.8.11)
+✔︎ Bottle Manifest proj (9.9.0)
+✔︎ Bottle Manifest libgeotiff (1.7.4)
+✔︎ Bottle imath (3.2.3)
+✔︎ Bottle mpfr (4.2.2)
+✔︎ Bottle Manifest aom (3.15.3)
+✔︎ Bottle Manifest libde265 (1.1.3)
+✔︎ Bottle Manifest libheif (1.23.7)
+✔︎ Bottle highway (1.4.0)
+✔︎ Bottle libdeflate (1.26)
+✔︎ Bottle Manifest libkml (1.3.0_1)
+✔︎ Bottle Manifest liblerc (4.3.0)
+✔︎ Bottle Manifest libpq (19.0)
+✔︎ Bottle little-cms2 (2.20)
+✔︎ Bottle Manifest librttopo (1.1.0)
+✔︎ Bottle Manifest libxml2 (2.15.4)
+✔︎ Bottle openjph (0.33.0)
+✔︎ Bottle Manifest sqlite (3.54.1)
+✔︎ Bottle jpeg-turbo (3.2.1)
+✔︎ Bottle libb2 (0.98.1)
+✔︎ Bottle Manifest libspatialite (5.1.0_4)
+✔︎ Bottle openexr (3.5.5)
+✔︎ Bottle libgeotiff (1.7.4)
+✔︎ Bottle protobuf (36.2)
+✔︎ Bottle Manifest netcdf (4.10.1_1)
+✔︎ Bottle libarchive (3.8.11)
+✔︎ Bottle Manifest libomp (23.1.6)
+✔︎ Bottle Manifest openblas (0.3.34)
+✔︎ Bottle Manifest numpy (2.5.5)
+✔︎ Bottle libde265 (1.1.3)
+✔︎ Bottle Manifest openjpeg (2.5.4_1)
+✔︎ Bottle Manifest fontconfig (2.18.4)
+✔︎ Bottle liblerc (4.3.0)
+✔︎ Bottle librttopo (1.1.0)
+✔︎ Bottle Manifest libidn2 (2.3.8)
+✔︎ Bottle libheif (1.23.7)
+✔︎ Bottle Manifest libtasn1 (4.21.0)
+✔︎ Bottle Manifest nettle (4.0)
+✔︎ Bottle libxml2 (2.15.4)
+✔︎ Bottle Manifest p11-kit (0.26.6)
+✔︎ Bottle sqlite (3.54.1)
+✔︎ Bottle libkml (1.3.0_1)
+✔︎ Bottle Manifest gnutls (3.8.14)
+✔︎ Bottle Manifest libgpg-error (1.61)
+✔︎ Bottle Manifest libassuan (3.0.2)
+✔︎ Bottle geos (3.15.1)
+✔︎ Bottle aom (3.15.3)
+✔︎ Bottle Manifest libgcrypt (1.12.4)
+✔︎ Bottle libomp (23.1.6)
+✔︎ Bottle postgis (3.7.0_1)
+✔︎ Bottle Manifest libksba (1.9.1)
+✔︎ Bottle Manifest libusb (1.0.30)
+✔︎ Bottle Manifest npth (1.8)
+✔︎ Bottle fontconfig (2.18.4)
+✔︎ Bottle openjpeg (2.5.4_1)
+✔︎ Bottle netcdf (4.10.1_1)
+✔︎ Bottle Manifest pinentry (1.3.3)
+✔︎ Bottle Manifest gnupg (2.5.24_1)
+✔︎ Bottle grpc (1.85.4)
+✔︎ Bottle Manifest gpgme (2.3.1)
+✔︎ Bottle Manifest gpgmepp (2.2.0)
+✔︎ Bottle libidn2 (2.3.8)
+✔︎ Bottle Manifest harfbuzz (15.2.0)
+✔︎ Bottle Manifest nspr (4.41)
+✔︎ Bottle Manifest nss (3.134)
+✔︎ Bottle Manifest poppler (26.11.0)
+✔︎ Bottle libtasn1 (4.21.0)
+✔︎ Bottle libgpg-error (1.61)
+✔︎ Bottle libassuan (3.0.2)
+✔︎ Bottle nettle (4.0)
+✔︎ Bottle p11-kit (0.26.6)
+✔︎ Bottle gnutls (3.8.14)
+✔︎ Bottle Manifest mpdecimal (4.0.1)
+✔︎ Bottle Manifest python@3.15 (3.15.2)
+✔︎ Bottle Manifest qhull (2020.2)
+✔︎ Bottle libksba (1.9.1)
+✔︎ Bottle Manifest boost (1.92.0_1)
+✔︎ Bottle Manifest eigen (5.0.1)
+✔︎ Bottle Manifest cgal (6.2.1)
+✔︎ Bottle libusb (1.0.30)
+✔︎ Bottle Manifest sfcgal (2.3.0_1)
+✔︎ Bottle Manifest m4 (1.4.21)
+✔︎ Bottle Manifest libtool (2.6.2)
+✔︎ Bottle npth (1.8)
+✔︎ Bottle Manifest unixodbc (2.3.14)
+✔︎ Bottle libgcrypt (1.12.4)
+✔︎ Bottle Manifest xerces-c (3.3.0)
+✔︎ Bottle pinentry (1.3.3)
+✔︎ Bottle gpgme (2.3.1)
+✔︎ Bottle gpgmepp (2.2.0)
+✔︎ Bottle Manifest gdal (3.13.3_7)
+✔︎ Bottle nspr (4.41)
+✔︎ Bottle Manifest protobuf-c (1.5.2_20)
+✔︎ Bottle jpeg-xl (0.13.0)
+✔︎ Bottle libspatialite (5.1.0_4)
+✔︎ Bottle hdf5 (2.2.0)
+✔︎ Bottle mpdecimal (4.0.1)
+✔︎ Bottle harfbuzz (15.2.0)
+✔︎ Bottle m4 (1.4.21)
+✔︎ Bottle eigen (5.0.1)
+✔︎ Bottle unixodbc (2.3.14)
+✔︎ Bottle gnupg (2.5.24_1)
+✔︎ Bottle libtool (2.6.2)
+✔︎ Bottle libpq (19.0)
+✔︎ Bottle protobuf-c (1.5.2_20)
+✔︎ Bottle qhull (2020.2)
+✔︎ Bottle sfcgal (2.3.0_1)
+✔︎ Bottle postgresql@17 (17.12)
+✔︎ Bottle openssl@4 (4.1.0)
+✔︎ Bottle openblas (0.3.34)
+✔︎ Bottle numpy (2.5.5)
+✔︎ Bottle z3 (5.4.1)
+✔︎ Bottle nss (3.134)
+✔︎ Bottle xerces-c (3.3.0)
+✔︎ Bottle poppler (26.11.0)
+✔︎ Bottle apache-arrow (26.0.1_2)
+✔︎ Bottle gdal (3.13.3_7)
+✔︎ Bottle icu4c@79 (79.1)
+✔︎ Bottle cgal (6.2.1)
+✔︎ Bottle python@3.15 (3.15.2)
+✔︎ Bottle boost (1.92.0_1)
+✔︎ Bottle aws-sdk-cpp (1.11.937)
+✔︎ Bottle gcc (16.2.0)
+✔︎ Bottle llvm (23.1.6)
+✔︎ Bottle proj (9.9.0)
+==> Installing dependencies for postgresql@17: icu4c@79, ca-certificates, openssl@4, krb5, lz4 and readline
+==> Installing postgresql@17 dependency: icu4c@79 (79.1)
+==> Pouring icu4c@79--79.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/icu4c@79/79.1: 279 files, 88.6MB
+==> Upgrading postgresql@17 dependency: ca-certificates (2026-10-20 -> 2026-11-05)
+==> Pouring ca-certificates--2026-11-05.all.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/ca-certificates/2026-11-05: 5 files, 196.1KB
+==> Upgrading postgresql@17 dependency: openssl@4 (4.0.3 -> 4.1.0)
+==> Pouring openssl@4--4.1.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openssl@4/4.1.0: 6,869 files, 24.6MB
+==> Installing postgresql@17 dependency: krb5 (1.22.3)
+==> Pouring krb5--1.22.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/krb5/1.22.3: 163 files, 5.2MB
+==> Upgrading postgresql@17 dependency: lz4 (1.10.0 -> 1.11.1)
+==> Pouring lz4--1.11.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/lz4/1.11.1: 28 files, 835.7KB
+==> Installing postgresql@17 dependency: readline (8.3.6)
+==> Pouring readline--8.3.6.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/readline/8.3.6: 56 files, 2.6MB
+==> Installing postgresql@17
+==> Pouring postgresql@17--17.12.arm64_tahoe.bottle.tar.gz
+The files belonging to this database system will be owned by user "dmytro".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.UTF-8".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+fixing permissions on existing directory /opt/homebrew/var/postgresql@17 ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default "max_connections" ... 100
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... Europe/Kiev
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+
+Success. You can now start the database server using:
+
+    '/opt/homebrew/Cellar/postgresql@17/17.12/bin/pg_ctl' -D '/opt/homebrew/var/postgresql@17' -l logfile start
+
+initdb: warning: enabling "trust" authentication for local connections
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+🍺  /opt/homebrew/Cellar/postgresql@17/17.12: 3,837 files, 76.7MB
+==> Installing dependencies for postgis: abseil, aws-c-common, aws-c-cal, aws-c-compression, s2n, aws-c-io, aws-c-http, aws-c-sdkutils, aws-c-auth, aws-checksums, aws-c-event-stream, aws-c-mqtt, aws-c-s3, aws-crt-cpp, aws-sdk-cpp, c-ares, protobuf, re2, grpc, z3, llvm, simdjson, snappy, thrift, uriparser, utf8proc, apache-arrow, c-blosc, cfitsio, popt, epsilon, minizip, freexl, geos, gmp, isl, mpfr, libmpc, gcc, libaec, pkgconf, hdf5, imath, jpeg-turbo, highway, little-cms2, libdeflate, openjph, openexr, jpeg-xl, libb2, libarchive, proj, libgeotiff, aom, libde265, libheif, libkml, liblerc, libpq, librttopo, libxml2, sqlite, libspatialite, netcdf, libomp, openblas, numpy, openjpeg, fontconfig, libidn2, libtasn1, nettle, p11-kit, gnutls, libgpg-error, libassuan, libgcrypt, libksba, libusb, npth, pinentry, gnupg, gpgme, gpgmepp, harfbuzz, nspr, nss, poppler, mpdecimal, python@3.15, qhull, boost, eigen, cgal, sfcgal, m4, libtool, unixodbc, xerces-c, gdal and protobuf-c
+==> Installing postgis dependency: abseil (20260817.0)
+==> Pouring abseil--20260817.0.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/abseil/20260817.0: 832 files, 11.8MB
+==> Installing postgis dependency: aws-c-common (1.0.6)
+==> Pouring aws-c-common--1.0.6.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-c-common/1.0.6: 111 files, 1.1MB
+==> Installing postgis dependency: aws-c-cal (1.0.0_1)
+==> Pouring aws-c-cal--1.0.0_1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-c-cal/1.0.0_1: 23 files, 187.8KB
+==> Installing postgis dependency: aws-c-compression (1.0.0)
+==> Pouring aws-c-compression--1.0.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-c-compression/1.0.0: 16 files, 92.2KB
+==> Installing postgis dependency: s2n (1.7.14)
+==> Pouring s2n--1.7.14.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/s2n/1.7.14: 28 files, 3MB
+==> Installing postgis dependency: aws-c-io (1.1.2)
+==> Pouring aws-c-io--1.1.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-c-io/1.1.2: 43 files, 861.7KB
+==> Installing postgis dependency: aws-c-http (1.3.1)
+==> Pouring aws-c-http--1.3.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-c-http/1.3.1: 24 files, 579.6KB
+==> Installing postgis dependency: aws-c-sdkutils (1.0.1)
+==> Pouring aws-c-sdkutils--1.0.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-c-sdkutils/1.0.1: 21 files, 195.2KB
+==> Installing postgis dependency: aws-c-auth (1.1.0)
+==> Pouring aws-c-auth--1.1.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-c-auth/1.1.0: 21 files, 420.4KB
+==> Installing postgis dependency: aws-checksums (1.0.1)
+==> Pouring aws-checksums--1.0.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-checksums/1.0.1: 16 files, 157.3KB
+==> Installing postgis dependency: aws-c-event-stream (1.0.0_1)
+==> Pouring aws-c-event-stream--1.0.0_1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-c-event-stream/1.0.0_1: 19 files, 206.6KB
+==> Installing postgis dependency: aws-c-mqtt (1.1.4)
+==> Pouring aws-c-mqtt--1.1.4.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-c-mqtt/1.1.4: 22 files, 518.6KB
+==> Installing postgis dependency: aws-c-s3 (1.5.2_3)
+==> Pouring aws-c-s3--1.5.2_3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-c-s3/1.5.2_3: 19 files, 483.2KB
+==> Installing postgis dependency: aws-crt-cpp (0.44.6)
+==> Pouring aws-crt-cpp--0.44.6.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-crt-cpp/0.44.6: 73 files, 1.8MB
+==> Installing postgis dependency: aws-sdk-cpp (1.11.937)
+==> Pouring aws-sdk-cpp--1.11.937.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aws-sdk-cpp/1.11.937: 92,048 files, 703.2MB
+==> Installing postgis dependency: c-ares (1.34.9)
+==> Pouring c-ares--1.34.9.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/c-ares/1.34.9: 176 files, 1.1MB
+==> Installing postgis dependency: protobuf (36.2)
+==> Pouring protobuf--36.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/protobuf/36.2: 387 files, 17.8MB
+==> Installing postgis dependency: re2 (2025-11-05_2)
+==> Pouring re2--2025-11-05_2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/re2/2025-11-05_2: 18 files, 1.2MB
+==> Installing postgis dependency: grpc (1.85.4)
+==> Pouring grpc--1.85.4.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/grpc/1.85.4: 404 files, 35.7MB
+==> Installing postgis dependency: z3 (5.4.1)
+==> Pouring z3--5.4.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/z3/5.4.1: 156 files, 45.5MB
+==> Installing postgis dependency: llvm (23.1.6)
+==> Pouring llvm--23.1.6.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/llvm/23.1.6: 9,338 files, 1.9GB
+==> Installing postgis dependency: simdjson (5.3.0)
+==> Pouring simdjson--5.3.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/simdjson/5.3.0: 19 files, 11.4MB
+==> Installing postgis dependency: snappy (1.3.1)
+==> Pouring snappy--1.3.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/snappy/1.3.1: 20 files, 172.4KB
+==> Installing postgis dependency: thrift (0.25.0_1)
+==> Pouring thrift--0.25.0_1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/thrift/0.25.0_1: 107 files, 7.4MB
+==> Installing postgis dependency: uriparser (1.0.3)
+==> Pouring uriparser--1.0.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/uriparser/1.0.3: 25 files, 376.1KB
+==> Installing postgis dependency: utf8proc (2.12.0)
+==> Pouring utf8proc--2.12.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/utf8proc/2.12.0: 15 files, 461.5KB
+==> Installing postgis dependency: apache-arrow (26.0.1_2)
+==> Pouring apache-arrow--26.0.1_2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/apache-arrow/26.0.1_2: 600 files, 128.1MB
+==> Installing postgis dependency: c-blosc (1.21.7)
+==> Pouring c-blosc--1.21.7.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/c-blosc/1.21.7: 12 files, 1.5MB
+==> Installing postgis dependency: cfitsio (4.7.0)
+==> Pouring cfitsio--4.7.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/cfitsio/4.7.0: 28 files, 2.3MB
+==> Installing postgis dependency: popt (1.19)
+==> Pouring popt--1.19.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/popt/1.19: 11 files, 179.4KB
+==> Installing postgis dependency: epsilon (0.9.2)
+==> Pouring epsilon--0.9.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/epsilon/0.9.2: 18 files, 403.8KB
+==> Installing postgis dependency: minizip (1.4)
+==> Pouring minizip--1.4.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/minizip/1.4: 16 files, 267.1KB
+==> Installing postgis dependency: freexl (2.0.0)
+==> Pouring freexl--2.0.0.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/freexl/2.0.0: 11 files, 206.6KB
+==> Installing postgis dependency: geos (3.15.1)
+==> Pouring geos--3.15.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/geos/3.15.1: 571 files, 18.6MB
+==> Installing postgis dependency: gmp (6.3.0)
+==> Pouring gmp--6.3.0.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/gmp/6.3.0: 22 files, 3.4MB
+==> Installing postgis dependency: isl (0.28)
+==> Pouring isl--0.28.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/isl/0.28: 80 files, 8MB
+==> Installing postgis dependency: mpfr (4.2.2)
+==> Pouring mpfr--4.2.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/mpfr/4.2.2: 31 files, 3.3MB
+==> Installing postgis dependency: libmpc (1.4.1)
+==> Pouring libmpc--1.4.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libmpc/1.4.1: 14 files, 523.6KB
+==> Installing postgis dependency: gcc (16.2.0)
+==> Pouring gcc--16.2.0.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/gcc/16.2.0: 1,705 files, 500.6MB
+==> Installing postgis dependency: libaec (1.1.8)
+==> Pouring libaec--1.1.8.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libaec/1.1.8: 23 files, 225.2KB
+==> Installing postgis dependency: pkgconf (3.0.11)
+==> Pouring pkgconf--3.0.11.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/pkgconf/3.0.11: 35 files, 754.8KB
+==> Installing postgis dependency: hdf5 (2.2.0)
+==> Pouring hdf5--2.2.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/hdf5/2.2.0: 272 files, 23.2MB
+==> Installing postgis dependency: imath (3.2.3)
+==> Pouring imath--3.2.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/imath/3.2.3: 50 files, 977.1KB
+==> Upgrading postgis dependency: jpeg-turbo (3.2.0 -> 3.2.1)
+==> Pouring jpeg-turbo--3.2.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/jpeg-turbo/3.2.1: 47 files, 4.1MB
+==> Installing postgis dependency: highway (1.4.0)
+==> Pouring highway--1.4.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/highway/1.4.0: 87 files, 5.7MB
+==> Upgrading postgis dependency: little-cms2 (2.19.1 -> 2.20)
+==> Pouring little-cms2--2.20.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/little-cms2/2.20: 23 files, 1.4MB
+==> Installing postgis dependency: libdeflate (1.26)
+==> Pouring libdeflate--1.26.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libdeflate/1.26: 17 files, 303.1KB
+==> Installing postgis dependency: openjph (0.33.0)
+==> Pouring openjph--0.33.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openjph/0.33.0: 25 files, 635.2KB
+==> Installing postgis dependency: openexr (3.5.5)
+==> Pouring openexr--3.5.5.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openexr/3.5.5: 214 files, 4.7MB
+==> Installing postgis dependency: jpeg-xl (0.13.0)
+==> Pouring jpeg-xl--0.13.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/jpeg-xl/0.13.0: 65 files, 36.4MB
+==> Installing postgis dependency: libb2 (0.98.1)
+==> Pouring libb2--0.98.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libb2/0.98.1: 9 files, 112.7KB
+==> Installing postgis dependency: libarchive (3.8.11)
+==> Pouring libarchive--3.8.11.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/libarchive/3.8.11: 65 files, 4.1MB
+==> Installing postgis dependency: proj (9.9.0)
+==> Pouring proj--9.9.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/proj/9.9.0: 530 files, 835.7MB
+==> Installing postgis dependency: libgeotiff (1.7.4)
+==> Pouring libgeotiff--1.7.4.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libgeotiff/1.7.4: 41 files, 775.7KB
+==> Installing postgis dependency: aom (3.15.3)
+==> Pouring aom--3.15.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/aom/3.15.3: 30 files, 11.3MB
+==> Installing postgis dependency: libde265 (1.1.3)
+==> Pouring libde265--1.1.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libde265/1.1.3: 18 files, 435.2KB
+==> Installing postgis dependency: libheif (1.23.7)
+==> Pouring libheif--1.23.7.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libheif/1.23.7: 53 files, 9MB
+==> Installing postgis dependency: libkml (1.3.0_1)
+==> Pouring libkml--1.3.0_1.arm64_tahoe.bottle.3.tar.gz
+🍺  /opt/homebrew/Cellar/libkml/1.3.0_1: 168 files, 1.9MB
+==> Installing postgis dependency: liblerc (4.3.0)
+==> Pouring liblerc--4.3.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/liblerc/4.3.0: 12 files, 501.1KB
+==> Installing postgis dependency: libpq (19.0)
+==> Pouring libpq--19.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libpq/19.0: 2,463 files, 36.1MB
+==> Installing postgis dependency: librttopo (1.1.0)
+==> Pouring librttopo--1.1.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/librttopo/1.1.0: 13 files, 1.1MB
+==> Installing postgis dependency: libxml2 (2.15.4)
+==> Pouring libxml2--2.15.4.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libxml2/2.15.4: 59 files, 1.8MB
+==> Installing postgis dependency: sqlite (3.54.1)
+==> Pouring sqlite--3.54.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/sqlite/3.54.1: 13 files, 5.4MB
+==> Installing postgis dependency: libspatialite (5.1.0_4)
+==> Pouring libspatialite--5.1.0_4.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libspatialite/5.1.0_4: 41 files, 31MB
+==> Installing postgis dependency: netcdf (4.10.1_1)
+==> Pouring netcdf--4.10.1_1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/netcdf/4.10.1_1: 42 files, 4.5MB
+==> Installing postgis dependency: libomp (23.1.6)
+==> Pouring libomp--23.1.6.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libomp/23.1.6: 11 files, 1.8MB
+==> Installing postgis dependency: openblas (0.3.34)
+==> Pouring openblas--0.3.34.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openblas/0.3.34: 30 files, 40.4MB
+==> Installing postgis dependency: numpy (2.5.5)
+==> Pouring numpy--2.5.5.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/numpy/2.5.5: 1,855 files, 39.7MB
+==> Installing postgis dependency: openjpeg (2.5.4_1)
+==> Pouring openjpeg--2.5.4_1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openjpeg/2.5.4_1: 518 files, 14.9MB
+==> Upgrading postgis dependency: fontconfig (2.18.3 -> 2.18.4)
+==> Pouring fontconfig--2.18.4.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/fontconfig/2.18.4: 102 files, 1.9MB
+==> Installing postgis dependency: libidn2 (2.3.8)
+==> Pouring libidn2--2.3.8.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libidn2/2.3.8: 80 files, 908.6KB
+==> Installing postgis dependency: libtasn1 (4.21.0)
+==> Pouring libtasn1--4.21.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libtasn1/4.21.0: 64 files, 651.7KB
+==> Installing postgis dependency: nettle (4.0)
+==> Pouring nettle--4.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/nettle/4.0: 93 files, 2.7MB
+==> Installing postgis dependency: p11-kit (0.26.6)
+==> Pouring p11-kit--0.26.6.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/p11-kit/0.26.6: 33 files, 4.9MB
+==> Installing postgis dependency: gnutls (3.8.14)
+==> Pouring gnutls--3.8.14.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/gnutls/3.8.14: 1,293 files, 11.2MB
+==> Installing postgis dependency: libgpg-error (1.61)
+==> Pouring libgpg-error--1.61.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libgpg-error/1.61: 50 files, 1.8MB
+==> Installing postgis dependency: libassuan (3.0.2)
+==> Pouring libassuan--3.0.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libassuan/3.0.2: 18 files, 557.6KB
+==> Installing postgis dependency: libgcrypt (1.12.4)
+==> Pouring libgcrypt--1.12.4.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libgcrypt/1.12.4: 24 files, 4.1MB
+==> Installing postgis dependency: libksba (1.9.1)
+==> Pouring libksba--1.9.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libksba/1.9.1: 19 files, 572KB
+==> Installing postgis dependency: libusb (1.0.30)
+==> Pouring libusb--1.0.30.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libusb/1.0.30: 23 files, 622.3KB
+==> Installing postgis dependency: npth (1.8)
+==> Pouring npth--1.8.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/npth/1.8: 13 files, 153.4KB
+==> Installing postgis dependency: pinentry (1.3.3)
+==> Pouring pinentry--1.3.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/pinentry/1.3.3: 13 files, 439.5KB
+==> Installing postgis dependency: gnupg (2.5.24_1)
+==> Pouring gnupg--2.5.24_1.arm64_tahoe.bottle.tar.gz
+No matching processes belonging to you were found
+🍺  /opt/homebrew/Cellar/gnupg/2.5.24_1: 149 files, 16MB
+==> Installing postgis dependency: gpgme (2.3.1)
+==> Pouring gpgme--2.3.1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/gpgme/2.3.1: 29 files, 2.7MB
+==> Installing postgis dependency: gpgmepp (2.2.0)
+==> Pouring gpgmepp--2.2.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/gpgmepp/2.2.0: 73 files, 850.8KB
+==> Upgrading postgis dependency: harfbuzz (14.6.0 -> 15.2.0)
+==> Pouring harfbuzz--15.2.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/harfbuzz/15.2.0: 96 files, 16.7MB
+==> Installing postgis dependency: nspr (4.41)
+==> Pouring nspr--4.41.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/nspr/4.41: 80 files, 1.2MB
+==> Installing postgis dependency: nss (3.134)
+==> Pouring nss--3.134.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/nss/3.134: 217 files, 19MB
+==> Installing postgis dependency: poppler (26.11.0)
+==> Pouring poppler--26.11.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/poppler/26.11.0: 447 files, 34.6MB
+==> Installing postgis dependency: mpdecimal (4.0.1)
+==> Pouring mpdecimal--4.0.1.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/mpdecimal/4.0.1: 22 files, 627.9KB
+==> Installing postgis dependency: python@3.15 (3.15.2)
+==> Pouring python@3.15--3.15.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/python@3.15/3.15.2: 3,995 files, 79.7MB
+==> Installing postgis dependency: qhull (2020.2)
+==> Pouring qhull--2020.2.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/qhull/2020.2: 117 files, 5.7MB
+==> Installing postgis dependency: boost (1.92.0_1)
+==> Pouring boost--1.92.0_1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/boost/1.92.0_1: 16,678 files, 358.5MB
+==> Installing postgis dependency: eigen (5.0.1)
+==> Pouring eigen--5.0.1.all.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/eigen/5.0.1: 615 files, 10.2MB
+==> Installing postgis dependency: cgal (6.2.1)
+==> Pouring cgal--6.2.1.all.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/cgal/6.2.1: 3,930 files, 44.5MB
+==> Installing postgis dependency: sfcgal (2.3.0_1)
+==> Pouring sfcgal--2.3.0_1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/sfcgal/2.3.0_1: 170 files, 20.8MB
+==> Installing postgis dependency: m4 (1.4.21)
+==> Pouring m4--1.4.21.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/m4/1.4.21: 14 files, 815.7KB
+==> Installing postgis dependency: libtool (2.6.2)
+==> Pouring libtool--2.6.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libtool/2.6.2: 78 files, 4.2MB
+==> Installing postgis dependency: unixodbc (2.3.14)
+==> Pouring unixodbc--2.3.14.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/unixodbc/2.3.14: 48 files, 2.2MB
+==> Installing postgis dependency: xerces-c (3.3.0)
+==> Pouring xerces-c--3.3.0.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/xerces-c/3.3.0: 1,715 files, 40.8MB
+==> Installing postgis dependency: gdal (3.13.3_7)
+==> Pouring gdal--3.13.3_7.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/gdal/3.13.3_7: 659 files, 46.2MB
+==> Installing postgis dependency: protobuf-c (1.5.2_20)
+==> Pouring protobuf-c--1.5.2_20.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/protobuf-c/1.5.2_20: 16 files, 551.1KB
+==> Installing postgis
+==> Pouring postgis--3.7.0_1.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/postgis/3.7.0_1: 1,216 files, 78MB
+==> `brew cleanup` has not been run in the last 30 days, running now...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+Removing: /opt/homebrew/Cellar/ca-certificates/2026-10-20... (5 files, 196.1KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/ca-certificates--2026-10-20... (109.6KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/ca-certificates_bottle_manifest--2026-10-20... (8.1KB)
+Removing: /opt/homebrew/Cellar/cairo/1.18.4... (58 files, 4.6MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/cairo--1.18.4... (1.6MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/cairo_bottle_manifest--1.18.4-2... (50.2KB)
+Removing: /opt/homebrew/Cellar/fontconfig/2.18.3... (102 files, 1.9MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/fontconfig--2.18.3... (451.6KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/fontconfig_bottle_manifest--2.18.3... (56.3KB)
+Removing: /opt/homebrew/Cellar/freetype/2.14.3... (68 files, 2.7MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/freetype--2.14.3... (996.4KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/freetype_bottle_manifest--2.14.3... (12.8KB)
+Removing: /opt/homebrew/Cellar/glib/2.90.0... (501 files, 39.7MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/glib--2.90.0... (9.3MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/glib_bottle_manifest--2.90.0... (72.5KB)
+Removing: /opt/homebrew/Cellar/harfbuzz/14.4.0... (96 files, 13.5MB)
+Removing: /opt/homebrew/Cellar/harfbuzz/14.6.0... (96 files, 14.3MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/harfbuzz--14.4.0... (3.7MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/harfbuzz--14.6.0... (3.9MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/harfbuzz_bottle_manifest--14.4.0... (197.3KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/harfbuzz_bottle_manifest--14.6.0... (152.6KB)
+Removing: /opt/homebrew/Cellar/jpeg-turbo/3.2.0... (47 files, 4.1MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/jpeg-turbo--3.2.0... (1.3MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/jpeg-turbo_bottle_manifest--3.2.0-1... (16.8KB)
+Removing: /opt/homebrew/Cellar/libpng/1.6.58... (28 files, 1.4MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/libpng--1.6.58... (459.8KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/libpng_bottle_manifest--1.6.58... (11.1KB)
+Removing: /opt/homebrew/Cellar/libunistring/1.4.2... (59 files, 5.7MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/libunistring--1.4.2... (1.9MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/libunistring_bottle_manifest--1.4.2... (9.8KB)
+Removing: /opt/homebrew/Cellar/libx11/1.8.13... (1,043 files, 7.3MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/libx11--1.8.13... (2.3MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/libx11_bottle_manifest--1.8.13... (21.7KB)
+Removing: /opt/homebrew/Cellar/libxrender/0.9.12... (13 files, 206.5KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/libxrender--0.9.12... (54.6KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/libxrender_bottle_manifest--0.9.12... (21.7KB)
+Removing: /opt/homebrew/Cellar/little-cms2/2.19.1... (23 files, 1.4MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/little-cms2--2.19.1... (432.8KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/little-cms2_bottle_manifest--2.19.1-1... (67.1KB)
+Removing: /opt/homebrew/Cellar/lz4/1.10.0... (28 files, 774.1KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/lz4--1.10.0... (286.9KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/lz4_bottle_manifest--1.10.0-3... (13.1KB)
+Removing: /opt/homebrew/Cellar/openssl@4/4.0.3... (6,820 files, 23.8MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/openssl@4--4.0.3... (11.2MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/openssl@4_bottle_manifest--4.0.3... (19.5KB)
+Removing: /opt/homebrew/Cellar/pcre2/10.48... (245 files, 7.3MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/pcre2--10.48... (2.5MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/pcre2_bottle_manifest--10.48... (21.2KB)
+Removing: /opt/homebrew/Cellar/xorgproto/2025.1... (268 files, 4.1MB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/xorgproto--2025.1... (720.1KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/xorgproto_bottle_manifest--2025.1... (16.5KB)
+Removing: /Users/dmytro/Library/Caches/Homebrew/bootsnap/d643bfa061b34d2638ecbdbc8018f88ea8423f686460396aa2c28f155589680f... (1,132 files, 11.4MB)
+Removing: /Users/dmytro/Library/Logs/Homebrew/maestro... (122B)
+Removing: /Users/dmytro/Library/Logs/Homebrew/glib... (64B)
+Removing: /Users/dmytro/Library/Logs/Homebrew/openssl@4... (64B)
+Removing: /Users/dmytro/Library/Logs/Homebrew/axe... (6 files, 1.5KB)
+Removing: /opt/homebrew/var/homebrew/tmp/.cellar/zstd... (34 files, 2.7MB)
+Pruned 0 symbolic links and 3 directories from /opt/homebrew
+==> Caveats
+==> postgresql@17
+This formula has created a default database cluster with:
+  initdb --locale=en_US.UTF-8 -E UTF-8 /opt/homebrew/var/postgresql@17
+
+When uninstalling, some dead symlinks are left behind so you may want to run:
+  brew cleanup --prune-prefix
+
+To start postgresql@17 now and restart at login:
+  brew services start postgresql@17
+Or, if you don't want/need a background service you can just run:
+  LC_ALL="en_US.UTF-8" /opt/homebrew/opt/postgresql@17/bin/postgres -D /opt/homebrew/var/postgresql@17
+Uninstalling /opt/homebrew/Cellar/postgresql@17/17.12... (3,837 files, 76.7MB)
+==> Downloading Homebrew API data
+✔︎ JSON API packages.arm64_tahoe.jws.json
+==> Downloading bottle manifests
+✔︎ Bottle Manifest postgresql@18 (18.7)
+==> Would install 1 formula:
+postgresql@18 18.7 (21.3MB)
+==> Would upgrade 1 dependency for postgresql@18:
+zstd 1.5.7_1 -> 1.6.0
+==> Fetching downloads for: postgresql@18
+✔︎ Bottle zstd (1.6.0)
+✔︎ Bottle postgresql@18 (18.7)
+==> Pouring postgresql@18--18.7.arm64_tahoe.bottle.tar.gz
+The files belonging to this database system will be owned by user "dmytro".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.UTF-8".
+The default text search configuration will be set to "english".
+
+Data page checksums are enabled.
+
+fixing permissions on existing directory /opt/homebrew/var/postgresql@18 ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default "max_connections" ... 100
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... Europe/Kiev
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+
+Success. You can now start the database server using:
+
+    '/opt/homebrew/Cellar/postgresql@18/18.7/bin/pg_ctl' -D '/opt/homebrew/var/postgresql@18' -l logfile start
+
+initdb: warning: enabling "trust" authentication for local connections
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+🍺  /opt/homebrew/Cellar/postgresql@18/18.7: 3,883 files, 79.4MB
+==> Caveats
+==> postgresql@18
+This formula has created a default database cluster with:
+  initdb --locale=en_US.UTF-8 -E UTF-8 /opt/homebrew/var/postgresql@18
+
+When uninstalling, some dead symlinks are left behind so you may want to run:
+  brew cleanup --prune-prefix
+
+If the service fails to start with a "postmaster.pid" lock file error after
+an unclean shutdown, and no postgres is running, remove the stale file:
+  rm /opt/homebrew/var/postgresql@18/postmaster.pid
+
+To start postgresql@18 now and restart at login:
+  brew services start postgresql@18
+Or, if you don't want/need a background service you can just run:
+  LC_ALL="en_US.UTF-8" /opt/homebrew/opt/postgresql@18/bin/postgres -D /opt/homebrew/var/postgresql@18

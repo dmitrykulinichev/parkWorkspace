@@ -1,0 +1,1 @@
+- 2026-11-27 phpunit tests/Integrations/Traccar → 35 OK; vite build OK; повний SaaS — `workspace/tasks/2026-11-25-taxi-as-platform/hands/saas-full-tests-3.log`

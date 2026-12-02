@@ -1,0 +1,43 @@
+
+ RUN  v5.1.0 /Users/dmytro/Rep/park/taxiRealtime/core/apps/api
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+Datasource "db": PostgreSQL database "taxi_test", schema "public" at "localhost:5432"
+
+1 migration found in prisma/migrations
+
+
+No pending migrations to apply.
+ ❯ test/api-basics.test.ts (6 tests | 1 failed) 71ms
+   ❯ спільне API (5)
+     × префікс /api/taxi/v1; /health — без нього 16ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/api-basics.test.ts > спільне API > префікс /api/taxi/v1; /health — без нього
+AssertionError: expected 404 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 404
+
+ ❯ test/api-basics.test.ts:46:78
+     44|   test('префікс /api/taxi/v1; /health — без нього', async () => {
+     45|     expect((await app.inject({ method: 'GET', url: '/api/taxi/v1/probe…
+     46|     expect((await app.inject({ method: 'GET', url: '/health' })).statu…
+       |                                                                              ^
+     47|   });
+     48|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  1 failed | 6 passed (7)
+   Start at  23:10:55
+   Duration  1.76s (import 65%, tests 28%, transform 6%, worker 1%)
+

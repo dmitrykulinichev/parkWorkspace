@@ -1,0 +1,17 @@
+{"lat":"abc"} => {"lat":["Поле lat має бути числом."]}
+{"lat":"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz"} => {"lat":["Поле lat має бути числом.","Поле lat має бути від -90 до 90."]}
+{"lat":true} => {"lat":["Поле lat має бути числом."]}
+{"lat":[1]} => {"lat":["Поле lat має бути числом."]}
+{"lat":"50.4"} => []
+{"lat":"1e1"} => []
+{"lat":".5"} => []
+{"lat":91} => {"lat":["Поле lat має бути від -90 до 90."]}
+{"lat":-90} => []
+{"lat":"0x1A"} => {"lat":["Поле lat має бути числом."]}
+{"lat":null} => {"lat":["Поле lat є обов'язковим."]}
+{"address":123} => {"address":["Поле address має бути рядком."]}
+{"address":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"} => {"address":["Поле address не повинно містити більше 255 символів."]}
+{"place_id":123} => {"place_id":["Поле place id має бути рядком."]}
+{"place_id":""} => []
+{"lat":"91"} => {"lat":["Поле lat має бути від -90 до 90."]}
+{"lat":" 5 "} => []

@@ -1,0 +1,20 @@
+
+   PASS  Tests\Feature\Access\CabinetOwnershipTest
+  ✓ notification to any park only from system park                       4.95s  
+  ✓ park images only of own park                                         0.27s  
+  ✓ vehicle model images only from system park                           0.12s  
+  ✓ telegram connection only for own account                             0.20s  
+
+   PASS  Tests\Feature\Access\CabinetRoutesDeclareSectionTest
+  ✓ every cabinet route declares who can use it                          0.06s  
+
+   PASS  Tests\Feature\Access\SectionAccessTest
+  ✓ without section permission is forbidden                              0.07s  
+  ✓ with section permission passes                                       0.07s  
+  ✓ deny permission wins over role                                       0.05s  
+  ✓ shared route accepts any listed section                              0.06s  
+  ✓ observed section passes and reports once                             0.06s  
+
+  Tests:    10 passed (25 assertions)
+  Duration: 6.01s
+

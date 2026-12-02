@@ -1,0 +1,8 @@
+[] => {"from":["Поле from є обов'язковим."],"from.lat":["Поле from.lat є обов'язковим."],"from.lng":["Поле from.lng є обов'язковим."],"to":["Поле to є обов'язковим."],"to.lat":["Поле to.lat є обов'язковим."],"to.lng":["Поле to.lng є обов'язковим."]} | 
+{"from":{"lat":"x"},"to":{"lat":50.44,"lng":30.52}} => {"from.lat":["Поле from.lat має бути числом."],"from.lng":["Поле from.lng є обов'язковим."]} | 
+{"from":"abc","to":{"lat":50.44,"lng":30.52}} => {"from":["Поле from має бути масивом."],"from.lat":["Поле from.lat є обов'язковим."],"from.lng":["Поле from.lng є обов'язковим."]} | 
+{"from":[],"to":{"lat":50.44,"lng":30.52}} => {"from":["Поле from є обов'язковим."],"from.lat":["Поле from.lat є обов'язковим."],"from.lng":["Поле from.lng є обов'язковим."]} | 
+{"from":[1,2],"to":{"lat":50.44,"lng":30.52}} => {"from.lat":["Поле from.lat є обов'язковим."],"from.lng":["Поле from.lng є обов'язковим."]} | 
+{"from":{"lat":50.44,"lng":30.52,"address":5,"place_id":[]},"to":{"lat":50.44,"lng":30.52}} => {"from.address":["Поле from.address має бути рядком."],"from.place_id":["Поле from.place id має бути рядком."]} | 
+{"from":null,"to":{"lat":50.44,"lng":30.52}} => {"from":["Поле from є обов'язковим."],"from.lat":["Поле from.lat є обов'язковим."],"from.lng":["Поле from.lng є обов'язковим."]} | 
+{"from":{"lat":50.44,"lng":30.52},"to":{"lat":50.44,"lng":30.52,"extra":1}} => [] | {"from":{"lat":50.44,"lng":30.52},"to":{"lat":50.44,"lng":30.52}}

@@ -1,0 +1,54 @@
+
+> check
+> prettier --check . && npm run typecheck && npm test && npm run build
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> typecheck
+> prisma generate && tsc -p tsconfig.json --noEmit
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+
+✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 32ms
+
+
+> test
+> prisma generate && vitest run
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+
+✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 34ms
+
+
+ RUN  v5.1.0 /Users/dmytro/Rep/park/support-desk
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+Datasource "db": PostgreSQL database "support_desk_test", schema "public" at "localhost:5432"
+
+2 migrations found in prisma/migrations
+
+
+No pending migrations to apply.
+
+ Test Files  2 passed (2)
+      Tests  12 passed (12)
+   Start at  17:43:47
+   Duration  2.52s (tests 54%, import 41%, transform 4%)
+
+
+> build
+> prisma generate && nest build
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+
+✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 33ms
+

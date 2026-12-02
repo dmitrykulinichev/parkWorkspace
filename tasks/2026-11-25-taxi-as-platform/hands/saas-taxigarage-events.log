@@ -1,0 +1,31 @@
+
+   PASS  Tests\Integrations\TaxiGarage\Feature\DriverAppTest
+  ✓ enabled driver gets taxi address and own token                       4.98s  
+  ✓ not enabled or disabled driver works as before                       0.16s  
+  ✓ only own token and only signed in drivers                            0.10s  
+
+   PASS  Tests\Integrations\TaxiGarage\Feature\DriversTest
+  ✓ enable sends person vehicle driver and gets a token once             0.25s  
+  ✓ disable makes driver inactive and revokes the token                  0.15s  
+  ✓ changes in saas reach taxi on their own                              0.12s  
+  ✓ failures keep the parks decision and sync finishes later             0.14s  
+  ✓ broken photo does not block the driver                               0.10s  
+  ✓ park must be connected and other parks drivers are not reachable     0.10s  
+
+   PASS  Tests\Integrations\TaxiGarage\Feature\EventsTest
+  ✓ signed push goes to the driver device                                0.12s  
+  ✓ bad or missing signature is rejected                                 0.05s  
+  ✓ person not passed to taxi by this park gets nothing                  0.06s  
+
+   PASS  Tests\Integrations\TaxiGarage\Feature\ParkConnectionTest
+  ✓ park connects with its own key and works on behalf of its taxi park  0.10s  
+  ✓ only a park key connects and wrong or missing key changes nothing    0.10s  
+  ✓ taxi failures are clear and do not break the page                    0.11s  
+  ✓ refresh notices when taxi forgot the park                            0.10s  
+  ✓ only staff with the section                                          0.09s  
+  ✓ accepting needs a connected park                                     0.07s  
+  ✓ key of a separate system creates the park there                      0.06s  
+
+  Tests:    19 passed (112 assertions)
+  Duration: 7.10s
+

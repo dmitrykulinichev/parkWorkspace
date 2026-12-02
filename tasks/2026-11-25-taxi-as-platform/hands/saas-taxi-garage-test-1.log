@@ -1,0 +1,11 @@
+
+   PASS  Tests\Integrations\TaxiGarage\Feature\ParkConnectionTest
+  ✓ park connects to taxi once and repeat changes nothing                7.54s  
+  ✓ taxi failures are clear and do not break the page                    0.14s  
+  ✓ refresh notices when taxi forgot the park                            0.25s  
+  ✓ not configured module says so without calling taxi                   0.10s  
+  ✓ only staff with the section                                          0.07s  
+
+  Tests:    5 passed (28 assertions)
+  Duration: 8.34s
+

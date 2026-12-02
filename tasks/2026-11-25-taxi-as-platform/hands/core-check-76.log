@@ -1,0 +1,11 @@
+
+> check
+> npm run format:check && npm run lint && npm run typecheck -w apps/api && npm test -w apps/api && npm run build -w apps/api && npm run build -w apps/admin
+
+
+> format:check
+> prettier --check .
+
+Checking formatting...
+[warn] apps/admin/src/pages/Providers.tsx
+[warn] Code style issues found in the above file. Run Prettier with --write to fix.

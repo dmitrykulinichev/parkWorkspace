@@ -1,0 +1,15 @@
+
+ RUN  v3.2.4 /Users/dmytro/Rep/park/taxiRealtime
+
+ ✓ test/signature.test.ts (3 tests) 2ms
+ ✓ test/timers.test.ts (2 tests) 3ms
+ ✓ test/server.test.ts (8 tests) 384ms
+   ✓ server > forgets a connection that closed while its token was being checked  305ms
+ ✓ test/location.test.ts (7 tests) 918ms
+   ✓ GET /location > closes a viewer when its ticket expires  716ms
+
+ Test Files  4 passed (4)
+      Tests  20 passed (20)
+   Start at  18:02:10
+   Duration  1.47s (transform 134ms, setup 0ms, collect 660ms, tests 1.31s, environment 1ms, prepare 310ms)
+

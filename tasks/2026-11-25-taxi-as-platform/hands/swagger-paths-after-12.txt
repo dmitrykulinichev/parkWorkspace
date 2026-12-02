@@ -1,0 +1,48 @@
+POST /api/taxi/v1/admin/auth/login
+POST /api/taxi/v1/admin/auth/logout
+GET /api/taxi/v1/admin/me
+GET POST /api/taxi/v1/admin/parks
+GET PATCH /api/taxi/v1/admin/parks/{id}
+POST /api/taxi/v1/admin/parks/{id}/cities
+DELETE PATCH /api/taxi/v1/admin/parks/{id}/cities/{city}
+POST /api/taxi/v1/admin/parks/{id}/tokens
+DELETE /api/taxi/v1/admin/parks/{id}/tokens/{token}
+GET POST /api/taxi/v1/admin/providers
+GET PATCH /api/taxi/v1/admin/providers/{id}
+GET POST /api/taxi/v1/admin/providers/{id}/keys
+DELETE /api/taxi/v1/admin/providers/{id}/keys/{key}
+POST /api/taxi/v1/admin/providers/{id}/webhook-secret
+POST /api/taxi/v1/client/auth/logout
+POST /api/taxi/v1/client/auth/phone
+POST /api/taxi/v1/client/feedback
+DELETE GET PATCH /api/taxi/v1/client/me
+GET POST /api/taxi/v1/client/orders
+GET /api/taxi/v1/client/orders/active
+GET /api/taxi/v1/client/orders/{order}
+POST /api/taxi/v1/client/orders/{order}/cancel
+POST /api/taxi/v1/client/orders/{order}/rating
+GET /api/taxi/v1/client/places/autocomplete
+GET /api/taxi/v1/client/places/reverse
+GET /api/taxi/v1/client/places/{placeId}
+PUT /api/taxi/v1/client/push-token
+POST /api/taxi/v1/client/quote
+GET /api/taxi/v1/client/saved-places
+DELETE PUT /api/taxi/v1/client/saved-places/home
+DELETE PUT /api/taxi/v1/client/saved-places/work
+GET /api/taxi/v1/driver/offers
+POST /api/taxi/v1/driver/offers/{offer}/accept
+POST /api/taxi/v1/driver/offers/{offer}/decline
+GET /api/taxi/v1/driver/orders
+GET /api/taxi/v1/driver/orders/active
+GET /api/taxi/v1/driver/orders/options
+GET /api/taxi/v1/driver/orders/summary
+GET /api/taxi/v1/driver/orders/{order}
+POST /api/taxi/v1/driver/orders/{order}/arrived
+POST /api/taxi/v1/driver/orders/{order}/cancel
+POST /api/taxi/v1/driver/orders/{order}/complete
+POST /api/taxi/v1/driver/orders/{order}/payment
+POST /api/taxi/v1/driver/orders/{order}/rating
+POST /api/taxi/v1/driver/orders/{order}/start
+GET PUT /api/taxi/v1/driver/presence
+GET /api/taxi/v1/driver/state
+GET /health

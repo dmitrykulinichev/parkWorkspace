@@ -1,0 +1,110 @@
+OK   GET me без токена [uk]
+OK   GET me чужий токен [uk]
+OK   PATCH me без токена [uk]
+OK   PUT push-token без токена [uk]
+OK   logout без токена [uk]
+OK   phone порожнє тіло [uk]
+OK   phone пробіли [uk]
+OK   phone число [uk]
+OK   phone сміття [uk]
+OK   phone не JWT [uk]
+OK   GET me без токена [ru]
+OK   GET me чужий токен [ru]
+OK   PATCH me без токена [ru]
+OK   PUT push-token без токена [ru]
+OK   logout без токена [ru]
+OK   phone порожнє тіло [ru]
+OK   phone пробіли [ru]
+OK   phone число [ru]
+OK   phone сміття [ru]
+OK   phone не JWT [ru]
+OK   GET me без токена [en]
+OK   GET me чужий токен [en]
+OK   PATCH me без токена [en]
+OK   PUT push-token без токена [en]
+OK   logout без токена [en]
+OK   phone порожнє тіло [en]
+OK   phone пробіли [en]
+OK   phone число [en]
+OK   phone сміття [en]
+OK   phone не JWT [en]
+OK   GET me без токена [-]
+OK   GET me чужий токен [-]
+OK   PATCH me без токена [-]
+OK   PUT push-token без токена [-]
+OK   logout без токена [-]
+OK   phone порожнє тіло [-]
+OK   phone пробіли [-]
+OK   phone число [-]
+OK   phone сміття [-]
+OK   phone не JWT [-]
+OK   GET me
+OK   PATCH me імʼя
+OK   PATCH me без name
+OK   PATCH me null
+OK   PUT push-token погано
+OK   GET saved-places порожньо
+OK   PUT home
+OK   PUT work рядки-числа
+OK   GET saved-places обидві
+OK   PUT home погано
+OK   PUT home порожньо ru
+OK   PUT home межі
+OK   PUT gym
+OK   DELETE gym без токена
+OK   PUT home без токена
+OK   DELETE work
+OK   DELETE work ще раз
+OK   GET saved-places після
+OK   autocomplete порожньо
+OK   autocomplete коротко + lat
+OK   autocomplete lng без lat ru
+OK   autocomplete погані числа en
+OK   autocomplete session не uuid
+OK   autocomplete довге q
+OK   autocomplete у Google (503)
+OK   reverse порожньо
+OK   reverse межі
+OK   reverse поза зоною
+OK   reverse поза зоною en
+OK   reverse у Google (503)
+OK   place без session
+OK   place у Google (503)
+OK   place не за шаблоном
+OK   place не за шаблоном без токена
+OK   reverse без токена
+OK   quote порожньо
+OK   quote from.lat не число
+OK   quote from рядок
+OK   quote from список
+OK   quote from {} en
+OK   quote адреса не рядок ru
+OK   quote межі
+OK   quote Львів from
+OK   quote Львів обидва
+OK   quote у Google (503)
+OK   quote без токена
+OK   orders active порожньо
+OK   orders історія порожньо
+OK   orders історія page=abc
+OK   orders створити порожньо
+OK   orders невідомий розрахунок
+OK   orders не uuid + довгий коментар en
+OK   orders чуже/немає
+OK   orders не число
+OK   orders скасувати немає
+OK   orders скасувати погана причина
+OK   orders скасувати без причини ru
+OK   orders без токена
+OK   driver state без токена [uk]
+OK   driver state чужий токен [uk]
+OK   driver presence без токена [uk]
+OK   driver state без токена [en]
+OK   driver state чужий токен [en]
+OK   driver presence без токена [en]
+OK   driver offers не число
+OK   driver orders не число
+OK   driver orders summary без токена
+OK   driver orders options без токена
+
+збіг 108, різниця 0

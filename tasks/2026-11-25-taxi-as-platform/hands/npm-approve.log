@@ -1,0 +1,7 @@
+Approved @swc/core:
+  added @swc/core@1.16.22
+Approved prisma:
+  added prisma@7.10.1
+Approved @prisma/engines:
+  added @prisma/engines@7.10.1
+rebuilt dependencies successfully

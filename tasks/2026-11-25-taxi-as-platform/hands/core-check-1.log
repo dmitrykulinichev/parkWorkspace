@@ -1,0 +1,11 @@
+
+> check
+> npm run db:up && npm run typecheck -w apps/api && npm test -w apps/api && npm run build -w apps/api
+
+
+> db:up
+> docker compose up -d --wait
+
+ Image postgis/postgis:17-3.5 Pulling 
+ Image postgis/postgis:17-3.5 Error no matching manifest for linux/arm64/v8 in the manifest list entries: no match for platform in manifest: not found
+Error response from daemon: no matching manifest for linux/arm64/v8 in the manifest list entries: no match for platform in manifest: not found

@@ -1,0 +1,11 @@
+[] => {"stars":["Поле stars є обов'язковим."]} | 
+{"stars":"5"} => [] | {"stars":"5"}
+{"stars":6} => {"stars":["Поле stars має бути від 1 до 5."]} | 
+{"stars":"x"} => {"stars":["Поле stars має бути цілим числом."]} | 
+{"stars":2.5} => {"stars":["Поле stars має бути цілим числом."]} | 
+{"stars":true} => [] | {"stars":true}
+{"stars":2,"reasons":"rude"} => {"reasons":["Поле reasons має бути масивом."]} | 
+{"stars":2,"reasons":["late_to_car",5]} => {"reasons.0":["Обране значення reasons.0 недійсне."],"reasons.1":["Поле reasons.1 має бути рядком.","Обране значення reasons.1 недійсне."]} | 
+{"stars":2,"reasons":[]} => [] | {"stars":2,"reasons":[]}
+{"stars":2,"reasons":{"a":"rude"}} => [] | {"stars":2,"reasons":{"a":"rude"}}
+{"stars":2,"comment":5} => {"comment":["Поле comment має бути рядком."]} | 

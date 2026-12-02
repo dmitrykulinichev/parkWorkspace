@@ -1,0 +1,39 @@
+PHPUnit 10.5.60 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.2.34
+Configuration: /var/www/html/phpunit.xml
+
+...............................................................  63 / 652 (  9%)
+............................................................... 126 / 652 ( 19%)
+............................................................... 189 / 652 ( 28%)
+............................................................... 252 / 652 ( 38%)
+............................................................... 315 / 652 ( 48%)
+............................................................... 378 / 652 ( 57%)
+............................................................... 441 / 652 ( 67%)
+............................................................... 504 / 652 ( 77%)
+............................................................... 567 / 652 ( 86%)
+............................................................... 630 / 652 ( 96%)
+F.....................                                          652 / 652 (100%)
+
+Time: 01:13.758, Memory: 125.00 MB
+
+There was 1 failure:
+
+1) Tests\Integrations\TaxiGarage\Feature\DriverAppTest::test_enabled_driver_gets_taxi_address_and_own_token
+Failed asserting that two strings are equal.
+--- Expected
++++ Actual
+@@ @@
+ '{\n
+     "enabled": true,\n
+     "token": "tgd_own",\n
+-    "url": "https://taxi.test"\n
++    "url": "http://10.0.2.2:3100"\n
+ }'
+
+/var/www/html/vendor/laravel/framework/src/Illuminate/Testing/AssertableJsonString.php:100
+/var/www/html/vendor/laravel/framework/src/Illuminate/Testing/TestResponse.php:724
+/var/www/html/tests/Integrations/TaxiGarage/Feature/DriverAppTest.php:48
+
+FAILURES!
+Tests: 652, Assertions: 4872, Failures: 1.

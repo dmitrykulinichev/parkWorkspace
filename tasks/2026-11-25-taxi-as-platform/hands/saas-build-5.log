@@ -1,0 +1,125 @@
+vite v4.5.14 building for production...
+transforming...
+Browserslist: browsers data (caniuse-lite) is 16 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+✓ 21838 modules transformed.
+rendering chunks...
+computing gzip size...
+public/build/manifest.json                                                                                                 35.20 kB │ gzip:   3.35 kB
+public/build/assets/vendor-b9e2e652.css                                                                                    65.49 kB │ gzip:   9.23 kB
+public/build/assets/landing-eadce383.css                                                                                  108.83 kB │ gzip:  16.00 kB
+public/build/assets/app-23f63029.css                                                                                      109.11 kB │ gzip:  16.10 kB
+public/build/assets/VehicleConditionReports/VehicleConditionReportsList/ReportMediaBadge-b86dc181.js                        0.78 kB │ gzip:   0.45 kB
+public/build/assets/Statistics-d142ad32.js                                                                                  0.82 kB │ gzip:   0.50 kB
+public/build/assets/Settings-1aded8ce.js                                                                                    0.85 kB │ gzip:   0.51 kB
+public/build/assets/DriverSchedule/ScheduleViews/DriverScheduleMobile-db6d7f7b.js                                           0.95 kB │ gzip:   0.49 kB
+public/build/assets/MobileSettings-e0428b05.js                                                                              0.96 kB │ gzip:   0.63 kB
+public/build/assets/FleetSettings-d24b86be.js                                                                               1.56 kB │ gzip:   0.81 kB
+public/build/assets/Reports-e120f791.js                                                                                     1.80 kB │ gzip:   1.08 kB
+public/build/assets/ActivityLogs/ActivityLogList/ActivityLogListMobile-d223a202.js                                          1.86 kB │ gzip:   0.81 kB
+public/build/assets/Transactions/TransactionsList/TransactionsListMobile-d8bec243.js                                        2.07 kB │ gzip:   0.87 kB
+public/build/assets/Profile/PasswordTab-1fcf598d.js                                                                         2.11 kB │ gzip:   0.98 kB
+public/build/assets/Debug/EmailTester-0e52c492.js                                                                           2.16 kB │ gzip:   1.14 kB
+public/build/assets/VehicleConditionReports/VehicleConditionReportsList/VehicleConditionReportsListMobile-bddaad28.js       2.18 kB │ gzip:   1.01 kB
+public/build/assets/Profile/GeneralTab-e0a6f6a7.js                                                                          2.44 kB │ gzip:   1.08 kB
+public/build/assets/Profile/AccessTab-55cb02be.js                                                                           2.58 kB │ gzip:   1.14 kB
+public/build/assets/InsurancePolicies/InsurancePolicyList/InsurancePolicyListMobile-34c565a7.js                             2.61 kB │ gzip:   1.05 kB
+public/build/assets/Transactions/TransactionsList/TransactionsListDesktop-855b08cd.js                                       2.70 kB │ gzip:   1.13 kB
+public/build/assets/ParkDocuments/ParkDocumentsList/ParkDocumentsListDesktop-bbaf87b8.js                                    2.86 kB │ gzip:   1.19 kB
+public/build/assets/TelegramLogs/TelegramLogsTable-0b3fe2e7.js                                                              2.95 kB │ gzip:   1.17 kB
+public/build/assets/Profile/TelegramTab-53ef8985.js                                                                         2.95 kB │ gzip:   1.47 kB
+public/build/assets/UklonLogs/UklonLogsTable-7f7a49fc.js                                                                    3.00 kB │ gzip:   1.17 kB
+public/build/assets/UklonReports/Tab/DriversTab-0ac6e202.js                                                                 3.06 kB │ gzip:   1.09 kB
+public/build/assets/Vehicles/DisposedVehiclesList-080de6ef.js                                                               3.20 kB │ gzip:   1.14 kB
+public/build/assets/Profile/Profile-9d291c60.js                                                                             3.23 kB │ gzip:   1.47 kB
+public/build/assets/Documents/DocumentsList/DocumentsListMobile-21054884.js                                                 3.24 kB │ gzip:   1.31 kB
+public/build/assets/Debug/XataStorageTab-00371da6.js                                                                        3.28 kB │ gzip:   1.51 kB
+public/build/assets/UklonReports/Tab/DashboardTab-4045c33d.js                                                               3.31 kB │ gzip:   1.38 kB
+public/build/assets/UklonReports/Tab/VehiclesTab-65eab7e2.js                                                                3.33 kB │ gzip:   1.16 kB
+public/build/assets/VehicleConditionReports/VehicleConditionReportsList/VehicleConditionReportsListDesktop-69e08e1b.js      3.46 kB │ gzip:   1.33 kB
+public/build/assets/Tasks/TaskList/TaskListMobile-21805b07.js                                                               3.56 kB │ gzip:   1.44 kB
+public/build/assets/InsurancePolicies/InsurancePolicyList/InsurancePolicyListDesktop-a283ebbe.js                            3.61 kB │ gzip:   1.54 kB
+public/build/assets/DriverDeposits/BalancesTab-13d6cf06.js                                                                  3.67 kB │ gzip:   1.53 kB
+public/build/assets/UklonDrivers-fd34a18e.js                                                                                3.71 kB │ gzip:   1.94 kB
+public/build/assets/UklonVehicles-ce05fbfa.js                                                                               3.74 kB │ gzip:   1.95 kB
+public/build/assets/UklonVehicles/UklonVehiclesList-5385a143.js                                                             3.97 kB │ gzip:   1.29 kB
+public/build/assets/Materials-eed49f05.js                                                                                   4.00 kB │ gzip:   1.86 kB
+public/build/assets/Billing-e64695a7.js                                                                                     4.25 kB │ gzip:   1.83 kB
+public/build/assets/UklonDrivers/UklonDriversList-4558037a.js                                                               4.46 kB │ gzip:   1.35 kB
+public/build/assets/Vehicles/VehicleList/VehicleListMobile-1382c325.js                                                      4.64 kB │ gzip:   1.75 kB
+public/build/assets/LandingSettings/tabs/ContactsTab-6823543d.js                                                            4.69 kB │ gzip:   1.85 kB
+public/build/assets/ParkUsers/ParkUserList/ParkUserListMobile-7c3e5c85.js                                                   4.79 kB │ gzip:   1.69 kB
+public/build/assets/Documents/DocumentsList/DocumentsListDesktop-5098203b.js                                                4.79 kB │ gzip:   1.69 kB
+public/build/assets/Drivers/DriverList/DriverListMobile-b71c5ea6.js                                                         4.83 kB │ gzip:   1.81 kB
+public/build/assets/ParkUsers/ParkUserList/ParkUserListDesktop-2dfffa9b.js                                                  5.05 kB │ gzip:   1.95 kB
+public/build/assets/Settings/AppearanceTab-0b135b78.js                                                                      5.17 kB │ gzip:   1.34 kB
+public/build/assets/Tasks/TaskList/TaskListDesktop-72b393a1.js                                                              5.32 kB │ gzip:   2.13 kB
+public/build/assets/UklonReports-ee4ebb53.js                                                                                5.74 kB │ gzip:   2.28 kB
+public/build/assets/UklonLogs-ac6a4e80.js                                                                                   5.95 kB │ gzip:   2.28 kB
+public/build/assets/Documents-04777674.js                                                                                   6.06 kB │ gzip:   2.85 kB
+public/build/assets/UklonBrandingBonuses-9e2c3530.js                                                                        6.14 kB │ gzip:   2.75 kB
+public/build/assets/TelegramGroupMessage-52907b7a.js                                                                        6.39 kB │ gzip:   2.36 kB
+public/build/assets/Debug/DevicesTab-ee0cd1d0.js                                                                            7.02 kB │ gzip:   2.53 kB
+public/build/assets/TelegramLogs-c5e01e1c.js                                                                                7.11 kB │ gzip:   2.75 kB
+public/build/assets/ActivityLogs/ActivityLogList/ActivityLogListDesktop-808f5a96.js                                         7.48 kB │ gzip:   3.03 kB
+public/build/assets/MobileSettings/tabs/InfoSectionsTab-4f39c194.js                                                         7.53 kB │ gzip:   2.80 kB
+public/build/assets/LandingSettings/tabs/NewsAndPromotionsTab-3b81930c.js                                                   7.92 kB │ gzip:   3.38 kB
+public/build/assets/Tasks-4ce75323.js                                                                                       8.57 kB │ gzip:   3.60 kB
+public/build/assets/ParkDocuments-0867bd76.js                                                                               8.60 kB │ gzip:   3.87 kB
+public/build/assets/VehicleMileage-e22318e8.js                                                                              8.99 kB │ gzip:   3.60 kB
+public/build/assets/Profile/NotificationsTab-4e091147.js                                                                    9.15 kB │ gzip:   3.27 kB
+public/build/assets/Transactions-9b3b631a.js                                                                                9.80 kB │ gzip:   4.17 kB
+public/build/assets/InsurancePolicies-4ea08991.js                                                                          10.68 kB │ gzip:   4.46 kB
+public/build/assets/Reports/PerformanceReportTab-e4f3c681.js                                                               11.51 kB │ gzip:   3.27 kB
+public/build/assets/LandingSettings-85e83013.js                                                                            11.94 kB │ gzip:   4.22 kB
+public/build/assets/FinanceSettings-62350292.js                                                                            11.97 kB │ gzip:   3.71 kB
+public/build/assets/ParkStatistics-da85b937.js                                                                             12.14 kB │ gzip:   3.10 kB
+public/build/assets/VehicleConditionReports-195e7da7.js                                                                    13.18 kB │ gzip:   5.37 kB
+public/build/assets/VehicleUnavailabilities-2b87c14e.js                                                                    13.93 kB │ gzip:   5.18 kB
+public/build/assets/ManualTrips-a2219ac2.js                                                                                14.36 kB │ gzip:   5.36 kB
+public/build/assets/DriverExpenses-de77065a.js                                                                             15.22 kB │ gzip:   5.50 kB
+public/build/assets/StaffPayments-4c759135.js                                                                              15.31 kB │ gzip:   6.11 kB
+public/build/assets/Vehicles/VehicleList/VehicleListDesktop-00161dd0.js                                                    15.58 kB │ gzip:   4.82 kB
+public/build/assets/ActivityLogs/SystemLogsTab-b3d5ca40.js                                                                 15.67 kB │ gzip:   5.42 kB
+public/build/assets/Reports/OperationalReportTab-b4bdd517.js                                                               15.97 kB │ gzip:   4.42 kB
+public/build/assets/UklonOrders/OrdersList-1a63c742.js                                                                     16.25 kB │ gzip:   3.27 kB
+public/build/assets/UklonOrders-183c1265.js                                                                                16.75 kB │ gzip:   4.79 kB
+public/build/assets/UklonSettings-e02864ad.js                                                                              17.06 kB │ gzip:   5.50 kB
+public/build/assets/DriverDeposits-58569b43.js                                                                             17.43 kB │ gzip:   5.92 kB
+public/build/assets/LandingSettings/tabs/GeneralSettingsTab-1093b251.js                                                    18.52 kB │ gzip:   4.12 kB
+public/build/assets/Reports/MaintenanceReportTab-901385bb.js                                                               18.67 kB │ gzip:   5.14 kB
+public/build/assets/VehicleEconomics2-2db3bb41.js                                                                          18.96 kB │ gzip:   6.25 kB
+public/build/assets/DriverPayouts-32128886.js                                                                              18.97 kB │ gzip:   5.49 kB
+public/build/assets/IssueReports-74ede969.js                                                                               19.34 kB │ gzip:   6.76 kB
+public/build/assets/BonusesPenalties-2381b151.js                                                                           19.72 kB │ gzip:   6.76 kB
+public/build/assets/VehicleAssignments-4cf8e6b7.js                                                                         20.01 kB │ gzip:   7.23 kB
+public/build/assets/Drivers/DriverList/DriverListDesktop-3d6b3a67.js                                                       20.29 kB │ gzip:   6.66 kB
+public/build/assets/ParkUsers-d9eaed90.js                                                                                  20.48 kB │ gzip:   7.65 kB
+public/build/assets/DriverDebtPlans-b2984115.js                                                                            21.10 kB │ gzip:   6.43 kB
+public/build/assets/VehicleMaintenanceRecords-d937536d.js                                                                  22.49 kB │ gzip:   7.60 kB
+public/build/assets/MaintenanceSchedules-d074552a.js                                                                       22.54 kB │ gzip:   6.98 kB
+public/build/assets/VehicleEconomics-e05cc357.js                                                                           23.23 kB │ gzip:   6.37 kB
+public/build/assets/ParkEconomics-394a0583.js                                                                              23.25 kB │ gzip:   6.77 kB
+public/build/assets/Debug-1188d2b5.js                                                                                      26.39 kB │ gzip:   6.98 kB
+public/build/assets/VehicleEarnings-eed2900e.js                                                                            28.02 kB │ gzip:   8.79 kB
+public/build/assets/DriverSchedule/ScheduleViews/DriverScheduleDesktop-5fc32b4c.js                                         29.27 kB │ gzip:   9.84 kB
+public/build/assets/Vehicles-9f124cd8.js                                                                                   30.00 kB │ gzip:   8.84 kB
+public/build/assets/TelegramSettings-28029cc5.js                                                                           32.90 kB │ gzip:   9.14 kB
+public/build/assets/DriverSchedule-f8878288.js                                                                             34.14 kB │ gzip:  11.52 kB
+public/build/assets/DriverEarningsNew-c813413f.js                                                                          40.39 kB │ gzip:   9.98 kB
+public/build/assets/Drivers-a0b7b568.js                                                                                    50.16 kB │ gzip:  14.31 kB
+public/build/assets/ActivityLogs/SubscriptionLogsTab-6117dae9.js                                                          109.39 kB │ gzip:  27.67 kB
+public/build/assets/recharts-cccbabe8.js                                                                                  242.40 kB │ gzip:  63.45 kB
+public/build/assets/ActivityLogs-0e3de131.js                                                                              263.01 kB │ gzip:  84.42 kB
+public/build/assets/Dashboard-ee8453cf.js                                                                                 280.80 kB │ gzip:  72.76 kB
+public/build/assets/xlsx-f5126985.js                                                                                      284.67 kB │ gzip:  95.50 kB
+public/build/assets/mui-a8b7a853.js                                                                                       348.83 kB │ gzip: 101.96 kB
+public/build/assets/app-1ee34d07.js                                                                                       357.07 kB │ gzip:  88.55 kB
+public/build/assets/vendor-2b365b6b.js                                                                                  1,466.60 kB │ gzip: 439.80 kB
+
+(!) Some chunks are larger than 500 kBs after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 19.40s

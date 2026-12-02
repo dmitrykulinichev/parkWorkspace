@@ -1,0 +1,56 @@
+
+> check
+> npm run typecheck -w apps/api && npm test -w apps/api && npm run build -w apps/api && npm run build -w apps/admin
+
+
+> typecheck
+> prisma generate && tsc -p tsconfig.json --noEmit
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+
+✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 14ms
+
+
+> test
+> prisma generate && vitest run
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+
+✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 12ms
+
+
+ RUN  v5.1.0 /Users/dmytro/Rep/park/taxiRealtime/core/apps/api
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  22:58:30
+   Duration  524ms (import 59%, tests 27%, transform 13%, worker 1%)
+
+
+> build
+> prisma generate && nest build
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+
+✔ Generated Prisma Client (7.10.1) to ./src/generated/prisma in 13ms
+
+
+> build
+> tsc -p tsconfig.json --noEmit && vite build
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 15 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.34 kB │ gzip:  0.26 kB
+dist/assets/index-DQ9daEkI.js  183.66 kB │ gzip: 58.41 kB
+
+✓ built in 79ms

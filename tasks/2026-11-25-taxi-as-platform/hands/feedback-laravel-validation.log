@@ -1,0 +1,12 @@
+[] => {"uuid":["Поле uuid є обов'язковим."],"kind":["Поле kind є обов'язковим."],"text":["Поле text є обов'язковим."]}
+{"uuid":"5f0c2b8e-3f6a-4d2b-9c1e-7a8b9c0d1e2f","kind":"x","text":5} => {"kind":["Обране значення kind недійсне."],"text":["Поле text має бути рядком."]}
+{"uuid":"5f0c2b8e-3f6a-4d2b-9c1e-7a8b9c0d1e2f","kind":"bug","text":"a","written_at":"nope"} => {"written_at":["Поле written at має бути дійсною датою."]}
+{"uuid":"5f0c2b8e-3f6a-4d2b-9c1e-7a8b9c0d1e2f","kind":"bug","text":"a","written_at":"2026-11-26T10:00:00+02:00"} => []
+{"uuid":"5f0c2b8e-3f6a-4d2b-9c1e-7a8b9c0d1e2f","kind":"bug","text":"a","written_at":"2026-11-26 10:00"} => []
+{"uuid":"5f0c2b8e-3f6a-4d2b-9c1e-7a8b9c0d1e2f","kind":"bug","text":"a","written_at":1764150000} => {"written_at":["Поле written at має бути дійсною датою."]}
+{"uuid":"5f0c2b8e-3f6a-4d2b-9c1e-7a8b9c0d1e2f","kind":"bug","text":"a","order_id":"12"} => []
+{"uuid":"5f0c2b8e-3f6a-4d2b-9c1e-7a8b9c0d1e2f","kind":"bug","text":"a","order_id":"x"} => {"order_id":["Поле order id має бути цілим числом."]}
+{"uuid":"5f0c2b8e-3f6a-4d2b-9c1e-7a8b9c0d1e2f","kind":"bug","text":"a","context":{"net":5,"b":"xxxxxxxxxxxxxxxxxxxxxxxxx => {"context.net":["Поле context.net має бути рядком."],"context.b":["Поле context.b не повинно містити більше 200 символів."]}
+{"uuid":"5f0c2b8e-3f6a-4d2b-9c1e-7a8b9c0d1e2f","kind":"bug","text":"a","context":{"1":"v","2":"v","3":"v","4":"v","5":"v => {"context":["Поле context не повинно містити більше 40 елементів."]}
+{"uuid":"5f0c2b8e-3f6a-4d2b-9c1e-7a8b9c0d1e2f","kind":"bug","text":"a","context":"x"} => {"context":["Поле context має бути масивом."]}
+{"uuid":"5f0c2b8e-3f6a-4d2b-9c1e-7a8b9c0d1e2f","kind":"bug","text":"a","context":{"a":{"b":1}}} => {"context.a":["Поле context.a має бути рядком."]}
