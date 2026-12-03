@@ -1,0 +1,6 @@
+Прод (Mac, видимо): title/H1/H2/опис/canonical/посилання на /docs/uklon-settings — ок; консоль браузера чиста.
+Search Console живий тест: HTTP 200; 1 з 14 ресурсів заблоковано robots.txt (XHR /api/config) → помилка консолі JS у Googlebot
+«Failed to load config» → robots.txt: Allow: /api/config (чекає FTP).
+PageSpeed моб.: 85 · 100 · 100 · 100; FCP 0.9 с, LCP 4.3 с, TBT 0, CLS 0.061, SI 1.1 с.
+https://pagespeed.web.dev/analysis/https-g24-com-ua-blog-uklon-integration/chn970z0w0btx57qdohyk7?form_factor=mobile
+Індексація: пропущено (денна квота).

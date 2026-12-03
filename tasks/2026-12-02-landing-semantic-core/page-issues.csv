@@ -1,0 +1,35 @@
+сторінка,дата,джерело,проблема,деталі,задача
+/,2026-12-02,PageSpeed моб.,кеш статики,"свої CSS/картинки без Cache-Control (TTL None)",П1
+/,2026-12-02,PageSpeed моб.,доставка картинок,"скріни 110–155 КБ, ~500 КБ економії",П2
+/,2026-12-02,PageSpeed моб.,блокуючий CSS,"style.css 52 КБ у критичному ланцюгу",П4
+/,2026-12-02,PageSpeed моб.,зайвий JS,"~75 КБ (Alpine з CDN)",П4
+/,2026-12-02,PageSpeed моб.,Speed Index 5.0 с,"Performance 88",П1–П4
+/features,2026-12-02,PageSpeed моб.,кеш статики,"те саме",П1
+/features,2026-12-02,PageSpeed моб.,доставка картинок,"~10 скрінів 110–155 КБ, ~500 КБ економії",П2
+/features,2026-12-02,PageSpeed моб.,блокуючий CSS,"style.css",П4
+/features,2026-12-02,PageSpeed моб.,зайвий JS,"~75 КБ",П4
+/features,2026-12-02,PageSpeed моб.,Speed Index 4.7 с,"Performance 89",П1–П4
+/features,2026-12-02,перевірка фраз,фрази відсутні,"облік оренди автомобілів; программа для учета автопарка",П5
+/target,2026-12-03,PageSpeed моб.,кеш статики,"style.css, logo-80.webp, grid.svg — TTL None",П1
+/target,2026-12-03,PageSpeed моб.,блокуючий CSS,"ланцюг /target → style.css 353 мс",П4
+/target,2026-12-03,PageSpeed моб.,зайвий JS,"Reduce unused JavaScript",П4
+/target,2026-12-03,PageSpeed моб.,немініфікований JS,"Minify JavaScript",П4
+/pricing,2026-12-03,PageSpeed моб.,кеш статики,"Use efficient cache lifetimes 11 КБ",П1
+/pricing,2026-12-03,PageSpeed моб.,блокуючий CSS,"Render-blocking requests",П4
+/pricing,2026-12-03,PageSpeed моб.,зайвий JS,"Reduce unused JavaScript 75 КБ; Minify JavaScript 2 КБ; TBT 190 мс",П4
+/pricing,2026-12-03,PageSpeed моб. Accessibility 90,перемикач без підпису,"input#toggle (місяць/рік) без label → aria-label додано 03.12",виправлено
+/pricing,2026-12-03,PageSpeed моб. Accessibility 90,низький контраст,"text-slate-400 на світлому: «БАЗА», «грн», підписи карток → slate-500 03.12",виправлено
+/pricing,2026-12-03,PageSpeed моб. Accessibility 90,дерево доступності,"Accessibility tree is not well-formed — розібрати",П7
+/pricing,2026-12-03,консоль браузера,—,"uk/ru/en: помилок немає",—
+/,2026-12-03,консоль браузера,—,"помилок немає",—
+/features,2026-12-03,консоль браузера,—,"помилок немає",—
+/target,2026-12-03,консоль браузера,—,"помилок немає",—
+усі сторінки (форма заявки),2026-12-03,перевірка полів форми,поля без id/name і без підпису,"partials/modal-form: текстові поля й згода без id/name, label без for → додано id/name/for 03.12; локально й на проді ок",виправлено 03.12
+/blog/uklon-integration,2026-12-03,Search Console живий тест,ресурс заблоковано robots.txt,"XHR /api/config (форма заявки) — Disallow: /api/ → Allow: /api/config 03.12; повторний живий тест: усі ресурси завантажено",виправлено 03.12
+/blog/uklon-integration,2026-12-03,Search Console живий тест,помилка консолі JS у Googlebot,"Failed to load config: Network response was not ok — наслідок блокування /api/config; повторний тест: консоль порожня",виправлено 03.12
+/blog/uklon-integration,2026-12-03,консоль браузера,—,"помилок немає",—
+/blog/uklon-integration,2026-12-03,PageSpeed моб.,LCP 4.3 с (червоний),"головна картинка статті (uklon_settings.png) — велика PNG, без width/height, не пріоритетна",П8
+/blog/uklon-integration,2026-12-03,PageSpeed моб.,картинки без width/height,"Image elements do not have explicit width and height; CLS 0.061",П8
+/blog/uklon-integration,2026-12-03,PageSpeed моб.,доставка картинок,"~250 КБ економії (PNG → webp, розмір)",П8
+/blog/uklon-integration,2026-12-03,PageSpeed моб.,кеш статики,"167 КБ",П1
+/blog/uklon-integration,2026-12-03,PageSpeed моб.,блокуючий CSS / зайвий JS,"170 мс; 74 КБ; Minify 2 КБ",П4

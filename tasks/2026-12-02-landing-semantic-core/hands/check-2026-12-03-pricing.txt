@@ -1,0 +1,1 @@
+PageSpeed /pricing моб.: 86 · Accessibility 90 · 100 · 100; FCP/LCP 2.8 с, TBT 190 мс, Speed Index 4.5 с. https://pagespeed.web.dev/analysis/https-g24-com-ua-pricing/niw6h1n7v7vmlc45awynvo?form_factor=mobile

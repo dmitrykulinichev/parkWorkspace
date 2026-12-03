@@ -1,0 +1,9 @@
+/target, /ru/target, /en/target (прод, у браузері після «Перевірки безпеки»): title нові, H1×1, description 150/156/148, canonical свій,
+noindex немає, картинки з alt, «гараж» немає. Карта сайту: / і /features = 2026-12-02 ✓; /target ще 2025-10-01 (оновиться о 01:00).
+PageSpeed моб. /target: 92 · 100 · 100 · 100; FCP/LCP 2.7 с, TBT 0, CLS 0, Speed Index 3.1 с.
+Підказки: кеш статики (П1), блокуючий CSS, зайвий JS (П4), нове — «Minify JavaScript» (до П4).
+/features на проді: 10 з 11 картинок loading="lazy" → П3 хибна тривога (curl отримував заглушку антибота).
+Search Console: запит на індексування /target, /ru/target, /en/target — надіслано.
+Звіт PageSpeed /target: https://pagespeed.web.dev/analysis/https-g24-com-ua-target/clzi4c8qt0ihoydeaf0dx0?form_factor=mobile
+Розбір підказок PSI (у вкладці, власник бачив): кеш — свої style.css, logo-80.webp, grid.svg з Cache TTL «None» (П1);
+ланцюг /target → style.css 353 мс (П4); preconnect до fonts.googleapis.com є. Нових проблем, крім «Minify JavaScript», немає.

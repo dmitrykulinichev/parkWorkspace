@@ -37,3 +37,14 @@
 - 02.12 /features uk/ru/en: features.meta + H1/subtitle; SitemapController /features lastmod 2026-12-02. Локально title/H1 ок.
 - 02.12 /features на проді: seo_check ✓ (hands/check-2026-12-02-features.txt); lastmod ще старий (cron 01:00). Запит на індексацію /features, /ru/features, /en/features — надіслано.
 - 02.12 /features PageSpeed моб.: 89/100/100/100, LCP 2.7 с, Speed Index 4.7 с (спершу пропустив — власник нагадав; швидкість обовʼязкова в кожній перевірці).
+- 03.12 g24.com.ua (/, /features, /sitemap.xml) віддає скриптам 429 «Перевірка безпеки» (антибот хостингу, nginx, cache-control no-store); app.g24.com.ua — 200. seo_check не працює. Браузерне розширення відключене. Перевірити: чи Googlebot проходить (GSC «Перевірити опубліковану URL-адресу»).
+- 03.12 Search Console, живий тест https://g24.com.ua/: «Google має доступ», HTTP 200, повний HTML (1819 рядків, не заглушка). Антибот хостингу блокує лише curl/скрипти. Нова група Chrome (власник дозволив), вкладка 2147005309.
+- 03.12 adm.tools (акаунт ID 927686, danutakiev@): є лише VPS-62480; хостинг-акаунтів немає → g24.com.ua (x-ray wnp190 — хостинг ukraine.com.ua) у іншому акаунті. П1 (кеш статики) налаштовується там.
+- 03.12 /target uk/ru/en: meta, H1, subtitle, operator.title без «гаража», 404 без «гаража»; lastmod /target 2026-12-03. Локально ок.
+- 03.12 /pricing uk/ru/en (meta, бейдж, підзаголовок), /ru/features підзаголовок з «программа для учёта автопарка»; lastmod /pricing 2026-12-03. Опис: «передплата не обовʼязкова» (є річна передплата -50%). Локально у вкладці ок.
+- 03.12 Рядок 5 (blog/uklon-integration): пропозиція в page-blog-uklon-integration.md. Стаття живе в суперпарку → правка в адмінці у браузері. Група вкладок знову зникла — потрібен дозвіл на нове вікно.
+- 03.12 /pricing: правки a11y на проді (aria-label, slate-500). Search Console: «Ви перевищили квоту» — запит на індексацію /pricing ×3 перенесено на 04.12.
+- 03.12 Mac-браузер (5e53ecc0), вкладка 2147005309. Форма заявки локально: усі поля з id/name і підписом.
+- 03.12 Форма заявки на проді (Mac): усі поля з id/name і підписом (крім службового g-recaptcha-response від Google); консоль чиста.
+- 03.12 (Mac) Консоль /pricing, /ru/pricing, /en/pricing: повідомлень немає; відстеження перевірено тестовим console.warn — ловиться.
+- 03.12 robots.txt на проді з Allow: /api/config; повторний живий тест статті: HTTP 200, усі ресурси завантажено, консоль JS порожня. Коментарі robots.txt переведено в ASCII (кракозябри без charset) — чекає FTP.
