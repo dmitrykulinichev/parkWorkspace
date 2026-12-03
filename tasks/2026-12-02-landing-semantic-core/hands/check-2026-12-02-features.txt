@@ -1,0 +1,35 @@
+
+== https://g24.com.ua/features
+✓ 200 · 0.09 с · 114 КБ HTML · 673 слів
+✓ title (54): Система управління автопарком і таксопарком | Garage24
+✓ description (135): Можливості Garage24 для управління автопарком таксі: облік авто й водіїв, графік змін, виплати, ТО, пробіг, звіти й інтеграція з Uklon.
+✓ H1 ×1: Система управління автопарком
+✓ noindex: ні · canonical: https://g24.com.ua/features · hreflang: en, ru, uk, x-default
+✓ картинки: 11, без alt: 0
+· карта сайту lastmod: 2025-10-01
+   ✗ облік оренди автомобілів: немає на сторінці
+✓ шкідливі слова: немає
+
+== https://g24.com.ua/ru/features
+✓ 200 · 0.06 с · 114 КБ HTML · 662 слів
+✓ title (54): Система управления автопарком и таксопарком | Garage24
+✓ description (139): Возможности Garage24 для управления автопарком такси: учёт авто и водителей, график смен, выплаты, ТО, пробег, отчёты и интеграция с Uklon.
+✓ H1 ×1: Система управления автопарком
+✓ noindex: ні · canonical: https://g24.com.ua/ru/features · hreflang: en, ru, uk, x-default
+✓ картинки: 11, без alt: 0
+· карта сайту lastmod: 2025-10-01
+   ✗ программа для учета автопарка: немає на сторінці
+✓ шкідливі слова: немає
+
+== https://g24.com.ua/en/features
+✓ 200 · 0.05 с · 109 КБ HTML · 733 слів
+✓ title (50): Fleet management system for taxi fleets | Garage24
+✓ description (158): Garage24 fleet management features for taxi fleets: vehicle and driver records, shift schedules, payouts, maintenance, mileage, reports and Uklon integration.
+✓ H1 ×1: Fleet management system
+✓ noindex: ні · canonical: https://g24.com.ua/en/features · hreflang: en, ru, uk, x-default
+✓ картинки: 11, без alt: 0
+· карта сайту lastmod: 2025-10-01
+✓ шкідливі слова: немає
+
+PageSpeed (pagespeed.web.dev, mobile, /features): Performance 89 · Accessibility 100 · Best Practices 100 · SEO 100.
+FCP 2.7 с · LCP 2.7 с · TBT 20 мс · CLS 0 · Speed Index 4.7 с. Підказки ті самі, що на головній (кеш статики, картинки, блокуючі CSS/JS, зайвий JS) → рядок 13а.

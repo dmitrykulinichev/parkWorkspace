@@ -1,0 +1,52 @@
+
+== https://g24.com.ua/
+✓ 200 · 0.09 с · 125 КБ HTML · 1070 слів
+✓ title (56): Програма для таксопарку: водії, авто, виплати | Garage24
+✓ description (152): CRM для таксопарку й автопарку: графік водіїв, виплати за поїздками Uklon, облік авто, ТО й пального. Безкоштовний старт, платите лише за працюючі авто.
+✓ H1 ×1: Програма для таксопарку без Excel і хаосу
+✓ noindex: ні · canonical: https://g24.com.ua/ · hreflang: en, ru, uk, x-default
+✓ картинки: 6, без alt: 0
+· карта сайту lastmod: 2026-11-01
+· фрази з реєстру (T=title, H=H1, D=description, B=текст):
+   ✓ програма для таксопарку: THB
+   ✗ crm для таксопарку: D
+   ✗ облік таксопарку: DB
+   ✗ програма для автопарку: B
+   ✗ облік автопарку: DB
+✓ шкідливі слова: немає
+· PSI: не вдалось (HTTP Error 429: Too Many Requests)
+
+== https://g24.com.ua/ru
+✓ 200 · 0.06 с · 126 КБ HTML · 1065 слів
+✓ title (60): Программа для таксопарка: водители, авто, выплаты | Garage24
+✓ description (154): CRM для таксопарка и автопарка: график водителей, выплаты по поездкам Uklon, учёт авто, ТО и топлива. Бесплатный старт, платите только за работающие авто.
+✓ H1 ×1: Программа для таксопарка без Excel и хаоса
+✓ noindex: ні · canonical: https://g24.com.ua/ru · hreflang: en, ru, uk, x-default
+✓ картинки: 6, без alt: 0
+· карта сайту lastmod: 2026-11-01
+· фрази з реєстру (T=title, H=H1, D=description, B=текст):
+   ✓ программа для таксопарка: THB
+   ✗ crm для таксопарка: D
+   ✗ учет таксопарка: немає на сторінці
+   ✗ программа для автопарка: B
+   ✗ учет автопарка: немає на сторінці
+✓ шкідливі слова: немає
+· PSI: не вдалось (HTTP Error 429: Too Many Requests)
+
+== https://g24.com.ua/en
+✓ 200 · 0.06 с · 119 КБ HTML · 1218 слів
+✓ title (65): Taxi fleet management software: drivers, cars, payouts | Garage24
+✓ description (153): Taxi fleet management software: driver schedules, payouts from Uklon trips, vehicle, maintenance and fuel tracking. Free start, pay only for active cars.
+✓ H1 ×1: Taxi fleet management software without Excel and chaos
+✓ noindex: ні · canonical: https://g24.com.ua/en · hreflang: en, ru, uk, x-default
+✓ картинки: 6, без alt: 0
+· карта сайту lastmod: 2026-11-01
+· фрази з реєстру (T=title, H=H1, D=description, B=текст):
+   ✓ taxi fleet management software: THDB
+   ✓ fleet management software: THDB
+✓ шкідливі слова: немає
+· PSI: не вдалось (HTTP Error 429: Too Many Requests)
+
+PageSpeed (pagespeed.web.dev, mobile, /): Performance 88 · Accessibility 100 · Best Practices 100 · SEO 100.
+FCP 2.7 с · LCP 2.7 с · TBT 40 мс · CLS 0 · Speed Index 5.0 с. Підказки: кеш статики (cache lifetimes), доставка картинок,
+блокуючі рендер запити (CSS/JS), зайвий JS.
