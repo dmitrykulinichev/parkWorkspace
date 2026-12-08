@@ -1,0 +1,7 @@
+driver-payouts: прод ок (title/H1×1/H2/опис/canonical), консоль чиста, SC живий тест чистий. PSI 86/100/100/100, LCP 2.8 с, TBT 160 мс.
+https://pagespeed.web.dev/analysis/https-g24-com-ua-blog-driver-payouts/t2t3xzrg5p8sbart9ydkqu?form_factor=mobile
+driver-deposits: прод ок (H1 тепер один), консоль чиста, SC живий тест чистий. PSI 92/100/100/100, LCP 2.7 с.
+https://pagespeed.web.dev/analysis/https-g24-com-ua-blog-driver-deposits/04n08nh10ggt79mt1vfmng?form_factor=mobile
+Індексація: пропущено (квота).
+Увага: є ще стаття driver-deposits-balances «Застава водіїв без Excel» — та сама тема «застава», ризик, що статті конкурують.
+driver-deposits-balances (головна під «застава водія таксі»): прод ок, консоль чиста, SC живий тест чистий, PSI 91/100/100/100. https://pagespeed.web.dev/analysis/https-g24-com-ua-blog-driver-deposits-balances/j88yv40y8oey69rfx0mz95?form_factor=mobile

@@ -1,0 +1,161 @@
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiagnosticsModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBotsDispatchModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCacheModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPushModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRealtimeSignalsModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLocationModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mQueueModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mFirebaseModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mGoogleModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mParkGatewayModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDriversModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOpsModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLoggingModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mFeedbackModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAdminsModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mProvidersModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mParksModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRouterModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mGeoModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPricingModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mClientsModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOrdersModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mBotsModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRealtimeApiModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAdminApiModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mIntegrationApiModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mClientApiModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDriverApiModule dependencies initialized[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHealthController {/api/taxi/v1/health}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/health, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mClientAuthController {/api/taxi/v1/client}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/auth/phone, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/auth/logout, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/me, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/me, PATCH} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/push-token, PUT} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAccountController {/api/taxi/v1/client}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/me, DELETE} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSavedPlacesController {/api/taxi/v1/client}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/saved-places, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/saved-places/home, PUT} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/saved-places/work, PUT} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/saved-places/home, DELETE} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/saved-places/work, DELETE} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPlacesController {/api/taxi/v1/client/places}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/places/autocomplete, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/places/reverse, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/places/:placeId(^[A-Za-z0-9_-]{1,300}$), GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mQuoteController {/api/taxi/v1/client}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/quote, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOrdersController {/api/taxi/v1/client/orders}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/orders, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/orders/active, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/orders, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/orders/:order(^\d+$), GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/orders/:order(^\d+$)/cancel, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/orders/:order(^\d+$)/rating, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mFeedbackController {/api/taxi/v1/client}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/feedback, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCitiesController {/api/taxi/v1/client}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/cities, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/client/city-requests, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDriverController {/api/taxi/v1/driver}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/state, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/presence, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/presence, PUT} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/offers, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/offers/:offer(^\d+$)/accept, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/offers/:offer(^\d+$)/decline, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/orders/active, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/orders, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/orders/summary, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/orders/options, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/orders/:order(^\d+$), GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/orders/:order(^\d+$)/arrived, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/orders/:order(^\d+$)/start, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/orders/:order(^\d+$)/complete, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/orders/:order(^\d+$)/cancel, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/orders/:order(^\d+$)/payment, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/driver/orders/:order(^\d+$)/rating, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminAuthController {/api/taxi/v1/admin}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/auth/login, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/auth/logout, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/me, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminProvidersController {/api/taxi/v1/admin/providers}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/providers, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/providers, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/providers/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$), GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/providers/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$), PATCH} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/providers/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/webhook-secret, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/providers/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/keys, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/providers/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/keys, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/providers/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/keys/:key(^\d+$), DELETE} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminParksController {/api/taxi/v1/admin/parks}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$), GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$), PATCH} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$), DELETE} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/cities, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/cities/:city(^\d+$), PATCH} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/cities/:city(^\d+$), DELETE} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/tokens, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/tokens/:token(^\d+$), DELETE} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminBotsController {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/bots}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/bots, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/bots, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/parks/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$)/bots/:bot(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$), PATCH} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminBotsActivityController {/api/taxi/v1/admin/bots}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/bots/activity, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminOrdersController {/api/taxi/v1/admin/orders}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/orders, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/orders/:id(^\d+$), GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminClientsController {/api/taxi/v1/admin/clients}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/clients, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/clients/:id(^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$), PATCH} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminCityRequestsController {/api/taxi/v1/admin/city-requests}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/city-requests, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdminLineController {/api/taxi/v1/admin/line}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/admin/line, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mIntegrationParksController {/api/taxi/v1/integration}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/events, PUT} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/me, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/parks, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/parks/:externalId(^[A-Za-z0-9._-]{1,64}$), PUT} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/parks/:externalId(^[A-Za-z0-9._-]{1,64}$)/accepting, PUT} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/parks/:externalId(^[A-Za-z0-9._-]{1,64}$), GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/parks/:externalId(^[A-Za-z0-9._-]{1,64}$)/tokens, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/parks/:externalId(^[A-Za-z0-9._-]{1,64}$)/tokens/:token(^\d+$), DELETE} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mIntegrationDriversController {/api/taxi/v1/integration}:[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/drivers/:person(^[A-Za-z0-9._-]{1,64}$), PUT} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/drivers/:person(^[A-Za-z0-9._-]{1,64}$), GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/drivers/:person(^[A-Za-z0-9._-]{1,64}$)/tokens, POST} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/drivers/:person(^[A-Za-z0-9._-]{1,64}$)/tokens/:token(^\d+$), DELETE} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/parks/:park(^[A-Za-z0-9._-]{1,64}$)/vehicles/:record(^[A-Za-z0-9._-]{1,64}$), PUT} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/parks/:park(^[A-Za-z0-9._-]{1,64}$)/vehicles, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/parks/:park(^[A-Za-z0-9._-]{1,64}$)/vehicles/:record(^[A-Za-z0-9._-]{1,64}$), GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/parks/:park(^[A-Za-z0-9._-]{1,64}$)/drivers/:record(^[A-Za-z0-9._-]{1,64}$), PUT} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/taxi/v1/integration/parks/:park(^[A-Za-z0-9._-]{1,64}$)/drivers, GET} route[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[config] [39m[32m✓ database — 80 мс, міграцій 21, остання 20261205100000_city_requests[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[config] [39m[32m✓ push — ключ FCM читається[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[config] [39m[32m✓ location — позиція авто увімкнена[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[config] [39m[32m✓ firebase — проєкт Firebase задано[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[config] [39m[32m✓ maps — ключ Google задано[39m
+[33m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [33m   WARN[39m [38;5;3m[config] [39m[33m– alerts — TAXI_TELEGRAM_BOT_TOKEN / TAXI_TELEGRAM_CHAT_ID не задано — лише журнал[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[config] [39m[32m✓ client_min_build — без обмеження (TAXI_CLIENT_MIN_BUILD не задано)[39m
+[33m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [33m   WARN[39m [38;5;3m[config] [39m[33m– logs — BETTERSTACK_TOKEN не задано — журнал лише в Railway[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[config] [39m[32m✓ realtime — увімкнено[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[config] [39m[32m✓ queue — увімкнено[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[config] [39m[32m✓ bots — увімкнено[39m
+[32m[Nest] 921  - [39m12/05/2026, 10:52:49 AM [32m    LOG[39m [38;5;3m[ops] [39m[32mstartup: 🚕 txCore запущено
+Версія: локальна збірка
+База: ✓ 80 мс, міграцій 21, остання 20261205100000_city_requests
+✓ push  ✓ позиція авто  ✓ вхід Firebase  ✓ адреси  – Telegram  ✓ мінімальна збірка клієнта  – журнал
+✓ реальний час  ✓ черга  ✓ боти
+Node 24.21.0[39m
+[32m[Nest] 921  - [39m12/05/2026, 11:09:20 AM [32m    LOG[39m [38;5;3m[taxi] [39m[32mclient login client_id=13 is_new=false[39m

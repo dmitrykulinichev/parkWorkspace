@@ -1,0 +1,4 @@
+- 2026-12-04 taxi-site-deploy.sh → current 20261204-193538, 200; перевірено тексти en/uk → hands/site-deploy-1.log
+- 2026-12-04 taxi-site-deploy.sh → 20261204-195114; «Danuta Novikova» на privacy/terms uk/en/ru → hands/site-deploy-2.log
+- 2026-12-04 store-listing.mjs --confirm --only=play → оновлено (uk, en-US, ru-RU) → hands/store-listing-play.log
+- 2026-12-05 release-android alpha 0.5.4 → hands/release-android-0.5.4.log; release-ios 0.5.4 → hands/release-ios-0.5.4.log

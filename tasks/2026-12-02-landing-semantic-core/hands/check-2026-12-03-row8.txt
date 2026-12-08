@@ -1,0 +1,3 @@
+staff-vehicle-maintenance (головна під «облік ремонту автомобіля», «ТО автопарку»): прод ок, консоль чиста, SC живий тест чистий.
+PSI моб. 100/100/100/100. https://pagespeed.web.dev/analysis/https-g24-com-ua-blog-staff-vehicle-maintenance/t2qutqfwa8zxkc99ettm4d?form_factor=mobile
+maintenance-control (стара): «Контроль ремонтів…», посилання на нову, консоль чиста. Індексація: пропущено (квота).

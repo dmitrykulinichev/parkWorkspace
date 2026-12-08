@@ -1,0 +1,99 @@
+[
+  {
+    "id": 83,
+    "title": "Ваші авто на карті: підключаємо GPS-трекери самі",
+    "slug": "traccar-gps-trackers",
+    "excerpt": "GPS-трекери тепер підключаються просто в кабінеті. Вводите адресу сервера Traccar і токен, прив'язуєте трекер до авто, і всі машини парку видно на карті.",
+    "seo_keywords": null,
+    "content": "Де зараз Camry? Щоб відповісти, менеджер відкривав окремий застосунок трекерів, шукав там пристрій за якимось «car1» і згадував, на якій він машині. Номер SIM трекера жив у когось у нотатках, а хто міняв налаштування, ніхто не знав.\n\nМи зібрали це в одному місці. У меню кабінету з'явився розділ **Інтеграція Traccar**, і парк налаштовує його сам, без нашої участі.\n\n## Чому Traccar\n\nTraccar - відкритий сервер для GPS-трекерів, з ним працюють сотні моделей, від Teltonika до звичайного телефона. У вас уже є свій Traccar? Підключайте його. Немає - є наш, gps.g24.com.ua, і він підключається точно так само, як будь-який інший.\n\n![Налаштування: сервер Traccar підключено](https://app.g24.com.ua/api/v1/files/87ENttE3D2WKok2A73F6qgTYXEQeXEbY5gFAvCrLa2wjDqNJPNveQsGQ7H7RFRqt)\n\nПідключення займає дві хвилини. Вводите адресу сервера і токен акаунта парку. Токен генерується у вебі Traccar, у «Параметрах», підказка покроково є просто на сторінці. Пароль вводити не треба. Кабінет спершу перевіряє, що сервер відповідає і токен дійсний, і лише тоді зберігає його в зашифрованому вигляді.\n\n## Трекер, авто і SIM в одному вікні\n\nНа сторінці «Трекери» видно всі трекери парку: до якого авто прив'язаний, номер SIM, чи на зв'язку зараз.\n\n![Трекери парку з прив'язаними авто](https://app.g24.com.ua/api/v1/files/PU5OULlJnO7U3gLiFMb0hJi9TWT47u5JRxaD8eqpLrKYuutUrGyAoqw00e2igX0t)\n\nНовий трекер додається одним вікном. Обираєте авто, назва сама стає держномером, вписуєте IMEI з наклейки і номер SIM. Трекер одразу з'являється на сервері Traccar і прив'язується до машини. Помилитися в IMEI складно: кабінет перевіряє контрольну цифру ще до відправки.\n\n![Додати трекер: авто, IMEI і номер SIM](https://app.g24.com.ua/api/v1/files/cPcoSP0zA1nmSsn8tYfrPDAchIfSEYK8lw9TSxaf42daSm8e2BR1dKNDPqOUo82F)\n\nНомер SIM ми зробили окремим полем навмисно. По ньому поповнюють рахунок, а коли трекер втратив інтернет, тільки SMS на цей номер і допоможе його повернути. Після додавання кабінет показує готову SMS-команду, вже з адресою вашого сервера, лишається скопіювати.\n\n## Карта\n\nНайприємніше - сторінка «Карта». Усі трекери парку з держномерами, зелені на зв'язку, сірі ні. Клік по машині показує швидкість, запалювання, кількість супутників і час останньої точки.\n\n![Карта трекерів парку у Києві](https://app.g24.com.ua/api/v1/files/XL70wtINzJoHY8PPXRHophblEh2EDcgJy0M79spzY5bMkDKuUEhqHiir0CGlEohq)\n\nЯкщо машина в підземному паркінгу і не бачить супутників, вона не зникає з карти. Її видно на останній відомій точці окремим маркером, з поясненням у вікні. Карта оновлюється сама кожні 30 секунд, приблизно з такою частотою трекер у русі й надсилає точки.\n\n## Команди і журнал\n\nТрекеру можна надіслати команду просто з кабінету: getstatus покаже зв'язок і сигнал, getgps - супутники і координати. Відповідь з'являється у тому ж вікні. Якщо трекер саме не на зв'язку, команда чекає в черзі і піде, щойно він підключиться.\n\nУсе, що робиться з інтеграцією, пишеться в «Журнал»: хто підключив сервер, хто додав трекер, хто поміняв SIM або надіслав команду. Невдалі спроби теж, з причиною. Команди, що змінюють налаштування трекера чи перезапускають його, позначені окремо.\n\n![Журнал дій з інтеграцією](https://app.g24.com.ua/api/v1/files/mcHpEaIaVuPj6Db4zLMFoeojS7y8lYj4N33z6bXnU6ngb41ELu0huFXEQXcIrwQQ)\n\nРозділ бачить увесь персонал парку. Поки що підтримується Traccar, а як з'являться інші платформи трекерів, вони стануть поряд у тому ж розділі.",
+    "cover_image": "https://app.g24.com.ua/api/v1/files/7RRSVzDyzHz0Yw1dCUFBuYxuqa5VfLR6nyHllcMHpoM8E4qCsWYgmi63ftyXEwUx",
+    "status": "published",
+    "published_at": "2026-11-24T00:00:00.000000Z",
+    "created_by": 1,
+    "created_at": "2026-11-22T09:33:08.000000Z",
+    "updated_at": "2026-12-03T21:47:25.000000Z",
+    "tags": [
+      {
+        "id": 29,
+        "name": "трекери",
+        "slug": "trekeri",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 83,
+          "blog_tag_id": 29
+        }
+      },
+      {
+        "id": 30,
+        "name": "GPS",
+        "slug": "gps",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 83,
+          "blog_tag_id": 30
+        }
+      },
+      {
+        "id": 31,
+        "name": "Traccar",
+        "slug": "traccar",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 83,
+          "blog_tag_id": 31
+        }
+      },
+      {
+        "id": 32,
+        "name": "карта",
+        "slug": "karta",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 83,
+          "blog_tag_id": 32
+        }
+      },
+      {
+        "id": 33,
+        "name": "інтеграції",
+        "slug": "integraciyi",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 83,
+          "blog_tag_id": 33
+        }
+      }
+    ],
+    "translations": [
+      {
+        "id": 9,
+        "blog_post_id": 83,
+        "locale": "en",
+        "title": "Your cars on the map: connect GPS trackers yourself",
+        "excerpt": "GPS trackers now connect right in the cabinet. Enter the Traccar server address and a token, link a tracker to a vehicle, and see every car of the park on the map.",
+        "seo_keywords": [],
+        "content": "Where is the Camry right now? To answer that, a manager used to open a separate tracker app, look for a device called something like \"car1\" and try to remember which car it was on. The tracker's SIM number lived in someone's notes, and nobody knew who had changed the settings.\n\nWe brought it all into one place. The cabinet menu now has a **Traccar integration** section, and the park sets it up on its own, without us.\n\n## Why Traccar\n\nTraccar is an open server for GPS trackers. It works with hundreds of models, from Teltonika to an ordinary phone. Already have your own Traccar? Connect it. Don't have one? Use ours, gps.g24.com.ua. It connects exactly like any other server.\n\n![Settings: the Traccar server is connected](https://app.g24.com.ua/api/v1/files/p1IugdoSpDqo0uYRgGiFJcMgRbumVj4RX72aJnbrotSTuiUDFERrFzAcjjgMHdaw)\n\nConnecting takes two minutes. You enter the server address and the park account token. The token is generated in the Traccar web app under \"Preferences\", and the step-by-step hint is right on the page. No password needed. The cabinet first checks that the server responds and the token is valid, and only then saves it, encrypted.\n\n## Tracker, vehicle and SIM in one window\n\nThe \"Trackers\" page shows every tracker of the park: which vehicle it is linked to, its SIM number, and whether it is online right now.\n\n![Park trackers with linked vehicles](https://app.g24.com.ua/api/v1/files/uwCfQLv5AOIXaNBgcjYt83pqU5lhzS6lqwIn6giJuBPfGqbcHtRVexEZUmFvIPH2)\n\nA new tracker is added in a single window. Pick the vehicle and the name becomes its plate number, then type the IMEI from the label and the SIM number. The tracker appears on the Traccar server straight away and is linked to the car. A typo in the IMEI is unlikely to slip through: the cabinet checks the check digit before sending anything.\n\n![Add tracker: vehicle, IMEI and SIM number](https://app.g24.com.ua/api/v1/files/Nls0aHV2zJEXW4t0ZgynUKn1DkSJ735zyi8IiUA0GYOjc9cMSyNQ6m8pPcz9NIFW)\n\nWe made the SIM number a separate field on purpose. You top up the balance by it, and when a tracker loses internet, an SMS to this number is the only way to bring it back. After adding, the cabinet shows a ready SMS command with your server address already in it, so you only need to copy it.\n\n## The map\n\nThe nicest part is the \"Map\" page. Every tracker of the park with its plate number, green when online, grey when not. Click a car to see speed, ignition, satellites and the time of the last point.\n\n![The park tracker map in Kyiv](https://app.g24.com.ua/api/v1/files/BIb0wEgSiNNDTmRQ3U39DdjZHs69MJN4lfKFSzgUiLaj7Bql6HUBTr3X37UpnZ5H)\n\nIf a car is in an underground garage and cannot see satellites, it does not disappear from the map. It stays at its last known point with a separate marker and an explanation in the popup. The map refreshes itself every 30 seconds, about as often as a moving tracker sends points.\n\n## Commands and the log\n\nYou can send a command to a tracker right from the cabinet: getstatus shows the connection and signal, getgps shows satellites and coordinates. The reply appears in the same window. If the tracker is offline, the command waits in a queue and goes out as soon as it connects.\n\nEverything done with the integration goes into the \"Log\": who connected the server, who added a tracker, who changed a SIM or sent a command. Failed attempts too, with the reason. Commands that change tracker settings or restart it are marked separately.\n\n![Log of integration actions](https://app.g24.com.ua/api/v1/files/kh6mloIS8CAzTqHnB523qAqBxWxjBScOVvw6NEoFBAIiZmRsUA5sieI0T7Kk6nta)\n\nThe whole park staff can see the section. Traccar is supported for now, and when other tracking platforms appear, they will sit next to it in the same section.",
+        "cover_image": "https://app.g24.com.ua/api/v1/files/CCRVWoghOgk6HKmfRXcrbaALzsHqtRdPUf3ArV0quYz15tvkfBG8b6EnNTZgsIFL",
+        "created_at": "2026-11-22T09:33:12.000000Z",
+        "updated_at": "2026-12-03T21:47:38.000000Z"
+      },
+      {
+        "id": 10,
+        "blog_post_id": 83,
+        "locale": "ru",
+        "title": "Ваши авто на карте: подключаем GPS-трекеры сами",
+        "excerpt": "GPS-трекеры теперь подключаются прямо в кабинете. Вводите адрес сервера Traccar и токен, привязываете трекер к авто, и все машины парка видно на карте.",
+        "seo_keywords": [],
+        "content": "Где сейчас Camry? Чтобы ответить, менеджер открывал отдельное приложение трекеров, искал там устройство с названием вроде «car1» и вспоминал, на какой оно машине. Номер SIM трекера жил у кого-то в заметках, а кто менял настройки, никто не знал.\n\nМы собрали это в одном месте. В меню кабинета появился раздел **Интеграция Traccar**, и парк настраивает его сам, без нашего участия.\n\n## Почему Traccar\n\nTraccar - открытый сервер для GPS-трекеров, с ним работают сотни моделей, от Teltonika до обычного телефона. У вас уже есть свой Traccar? Подключайте его. Нет - есть наш, gps.g24.com.ua, и он подключается точно так же, как любой другой.\n\n![Настройки: сервер Traccar подключён](https://app.g24.com.ua/api/v1/files/2m1DqhddAQsJFbYdLV0fkEKNSOk7sj2dNAqO7EHkImvCGpFX2bcmwqDHlGxvKYR3)\n\nПодключение занимает две минуты. Вводите адрес сервера и токен аккаунта парка. Токен генерируется в веб-версии Traccar, в «Параметрах», пошаговая подсказка есть прямо на странице. Пароль вводить не нужно. Кабинет сначала проверяет, что сервер отвечает и токен действителен, и только тогда сохраняет его в зашифрованном виде.\n\n## Трекер, авто и SIM в одном окне\n\nНа странице «Трекеры» видны все трекеры парка: к какому авто привязан, номер SIM, на связи ли сейчас.\n\n![Трекеры парка с привязанными авто](https://app.g24.com.ua/api/v1/files/yyQ6dcTBZkKTUJ8mYWu8tZVypURqnzahwKZyLkTJTtF1u20LsR6pnPfX9mPfigr6)\n\nНовый трекер добавляется одним окном. Выбираете авто, название само становится госномером, вписываете IMEI с наклейки и номер SIM. Трекер сразу появляется на сервере Traccar и привязывается к машине. Ошибиться в IMEI сложно: кабинет проверяет контрольную цифру ещё до отправки.\n\n![Добавить трекер: авто, IMEI и номер SIM](https://app.g24.com.ua/api/v1/files/mqOBIuB91ySa6GiTr5v5hBWej3sLP2uuQ5MhCypSZFS8APr62d6AvfkWGnqKB4ZX)\n\nНомер SIM мы сделали отдельным полем намеренно. По нему пополняют счёт, а когда трекер потерял интернет, только SMS на этот номер и поможет его вернуть. После добавления кабинет показывает готовую SMS-команду, уже с адресом вашего сервера, остаётся скопировать.\n\n## Карта\n\nСамое приятное - страница «Карта». Все трекеры парка с госномерами, зелёные на связи, серые нет. Клик по машине показывает скорость, зажигание, количество спутников и время последней точки.\n\n![Карта трекеров парка в Киеве](https://app.g24.com.ua/api/v1/files/9khNX97IuPzb1fl3UjIZr9VcrGgOvcDl5KTaHMmjs9DpuHNiww4WwOF5AaN94jFO)\n\nЕсли машина в подземном паркинге и не видит спутников, она не пропадает с карты. Её видно на последней известной точке отдельным маркером, с пояснением в окне. Карта обновляется сама каждые 30 секунд, примерно с такой частотой трекер в движении и присылает точки.\n\n## Команды и журнал\n\nТрекеру можно отправить команду прямо из кабинета: getstatus покажет связь и сигнал, getgps - спутники и координаты. Ответ появляется в том же окне. Если трекер сейчас не на связи, команда ждёт в очереди и уйдёт, как только он подключится.\n\nВсё, что делается с интеграцией, пишется в «Журнал»: кто подключил сервер, кто добавил трекер, кто поменял SIM или отправил команду. Неудачные попытки тоже, с причиной. Команды, которые меняют настройки трекера или перезапускают его, отмечены отдельно.\n\n![Журнал действий с интеграцией](https://app.g24.com.ua/api/v1/files/G1aenV7vK5ShCOsjckBuUtbjecXd9pQBTMlfJIkLLGdJxvpVe6MwlhBegD7R5JYB)\n\nРаздел видит весь персонал парка. Пока поддерживается Traccar, а когда появятся другие платформы трекеров, они встанут рядом в том же разделе.",
+        "cover_image": "https://app.g24.com.ua/api/v1/files/KFDsGcCJbHholb4HgUkrBbyvX9hIjK9ks1sWG1t44VxD3MncOmiayBkOKa4z4CdC",
+        "created_at": "2026-11-22T09:33:16.000000Z",
+        "updated_at": "2026-12-03T21:47:51.000000Z"
+      }
+    ]
+  }
+]

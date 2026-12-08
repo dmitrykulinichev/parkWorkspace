@@ -1,0 +1,77 @@
+[
+  {
+    "id": 82,
+    "title": "«Топ каси»: рейтинг, який хочеться переслати в групу",
+    "slug": "top-kasy-nominations",
+    "excerpt": "Щоденний рейтинг водіїв «Топ каси» тепер можна одразу пересилати в групу парку. Нагорі дата, у рейтингу вся каса й усі поїздки, а внизу п'ять номінацій дня без цифр, щоб нікого не образити.",
+    "seo_keywords": null,
+    "content": "Вранці менеджер парку відкриває Telegram, а там уже чекає вчорашній рейтинг водіїв. Ще у вересні ми зробили «Топ каси» для персоналу, і парки швидко знайшли йому друге життя: почали пересилати рейтинг у групу водіїв. Тільки текст для цього доводилось правити вручну. Тепер звіт одразу приходить у тому вигляді, в якому його не соромно показати водіям.\n\n![Рейтинг «Топ каси» з номінаціями дня в Telegram](https://app.g24.com.ua/api/v1/files/ww9aOdJWGkYbSJnK42xPV4oQpCvBxsRuL6xKHyEPjLDIiBbf7mcDaN3n4TT75ZOK)\n\n## Що змінилось\n\nПерший рядок тепер дата, за яку рахується рейтинг. Пересланий у групу, він не плутає: всім видно, що це вчорашній день, а не сьогоднішній.\n\nКожен рядок рейтингу виглядає так: місце, ім'я, каса й кількість поїздок. Перші три місця з медалями. У касу й поїздки входить усе, що водій зробив за добу, і замовлення Uklon, і поїздки «на руку». Каса Uklon рахується після комісії, так само як у звіті «Заробіток водіїв», тож цифри не розходяться з рештою звітів парку.\n\n## Номінації дня\n\nПід рейтингом тепер п'ять номінацій: найбільше поїздок, найкраща ціна кілометра, найбільший середній чек, найбільше ручних поїздок і найбільше чайових. Так у групі відзначають не лише лідера каси. Хтось сьогодні не перший за грошима, зате взяв найвигідніші замовлення або отримав найбільше чайових від пасажирів.\n\nУ номінаціях свідомо немає цифр, лише імена. Ми вирішили, що так нікому не буде прикро: переможця видно, а як далеко від нього решта, обговорювати в групі не обов'язково. Ціна кілометра й середній чек рахуються лише серед водіїв, які зробили хоча б 10 поїздок, щоб номінацію не забирала одна випадкова дорога поїздка. Якщо результат однаковий у кількох водіїв, у номінації будуть усі.\n\n## Як отримувати\n\nРейтинг приходить щодня о 10:00 від бота вашого парку в особисті повідомлення. Щоб його отримувати:\n\n1. У кабінеті відкрийте Профіль → Telegram і підключіть Telegram за посиланням або QR-кодом.\n2. На вкладці «Розсилки» біля «Топ каси» увімкніть Telegram.\n3. Натисніть «Надіслати зараз», щоб одразу побачити рейтинг за вчора.\n\nЯкщо ваш Telegram уже був прив'язаний до іншого акаунта, наприклад тестового, бот запропонує перенести його на цей акаунт однією кнопкою. Далі лишається переглянути рейтинг і переслати його в групу водіїв.",
+    "cover_image": "https://app.g24.com.ua/api/v1/files/iMqkyevWfOJpkN07OiEmkTTAyCDFwW4rGb7hInwNVBnhGKTARVEt4O5NSuLfxRgc",
+    "status": "published",
+    "published_at": "2026-11-28T00:00:00.000000Z",
+    "created_by": 1,
+    "created_at": "2026-11-18T21:15:05.000000Z",
+    "updated_at": "2026-12-03T21:46:43.000000Z",
+    "tags": [
+      {
+        "id": 26,
+        "name": "звіти",
+        "slug": "zviti",
+        "created_at": "2026-11-18T21:15:05.000000Z",
+        "updated_at": "2026-11-18T21:15:05.000000Z",
+        "pivot": {
+          "blog_post_id": 82,
+          "blog_tag_id": 26
+        }
+      },
+      {
+        "id": 27,
+        "name": "Telegram",
+        "slug": "telegram",
+        "created_at": "2026-11-18T21:15:05.000000Z",
+        "updated_at": "2026-11-18T21:15:05.000000Z",
+        "pivot": {
+          "blog_post_id": 82,
+          "blog_tag_id": 27
+        }
+      },
+      {
+        "id": 28,
+        "name": "мотивація водіїв",
+        "slug": "motivaciia-vodiyiv",
+        "created_at": "2026-11-18T21:15:05.000000Z",
+        "updated_at": "2026-11-18T21:15:05.000000Z",
+        "pivot": {
+          "blog_post_id": 82,
+          "blog_tag_id": 28
+        }
+      }
+    ],
+    "translations": [
+      {
+        "id": 7,
+        "blog_post_id": 82,
+        "locale": "en",
+        "title": "\"Top cash\": a ranking you'll want to forward to the group",
+        "excerpt": "The daily \"Top cash\" driver ranking can now go straight to your fleet's group chat. The date comes first, the ranking counts all cash and all trips, and five nominations of the day follow without any numbers, so nobody feels left out.",
+        "seo_keywords": [],
+        "content": "In the morning a fleet manager opens Telegram, and yesterday's driver ranking is already waiting. We built \"Top cash\" for fleet staff back in September, and fleets quickly found it a second life: they started forwarding the ranking to the drivers' group. The text had to be edited by hand first, though. Now the report arrives ready to be shown to drivers as it is.\n\n![The \"Top cash\" ranking with nominations of the day in Telegram](https://app.g24.com.ua/api/v1/files/0V7ciYLyrad4v91yziLfz56InqfNr2QMrjWydVJRz5KbA70rlZ60EdhyNfF6DPcg)\n\nThe report itself is in Ukrainian: the bot sends it the same way to every fleet.\n\n## What changed\n\nThe first line is now the date the ranking is for. Once forwarded to the group, it can't be mistaken: everyone sees it's yesterday, not today.\n\nEach ranking line shows the place, the name, the cash and the number of trips. The top three get medals. Cash and trips include everything the driver did that day, both Uklon orders and cash-in-hand trips. Uklon cash is counted after the Uklon commission, just like in the \"Driver earnings\" report, so the numbers match the rest of the fleet's reports.\n\n## Nominations of the day\n\nBelow the ranking there are now five nominations: most trips, best price per kilometer, highest average fare, most cash-in-hand trips and most tips. This way the group celebrates more than the cash leader. Someone may not be first by money today but took the most profitable orders or got the most tips from passengers.\n\nThe nominations deliberately have no numbers, only names. We decided this way nobody gets upset: the winner is visible, and how far behind the others are doesn't need to be discussed in the group. Price per kilometer and average fare only count drivers with at least 10 trips, so a single lucky expensive ride can't take the nomination. If several drivers have the same result, all of them are named.\n\n## How to get it\n\nThe ranking arrives every day at 10:00 from your fleet's bot as a private message. To get it:\n\n1. In the dashboard, open Profile → Telegram and connect Telegram using the link or the QR code.\n2. On the \"Mailings\" tab, turn on Telegram next to \"Top cash\".\n3. Press \"Send now\" to see yesterday's ranking right away.\n\nIf your Telegram was already linked to another account, a test one for example, the bot offers to move it to this account with one button. Then just review the ranking and forward it to the drivers' group.",
+        "cover_image": null,
+        "created_at": "2026-11-18T21:15:07.000000Z",
+        "updated_at": "2026-12-03T21:46:47.000000Z"
+      },
+      {
+        "id": 8,
+        "blog_post_id": 82,
+        "locale": "ru",
+        "title": "«Топ кассы»: рейтинг, который хочется переслать в группу",
+        "excerpt": "Ежедневный рейтинг водителей «Топ кассы» теперь можно сразу пересылать в группу парка. Вверху дата, в рейтинге вся касса и все поездки, а внизу пять номинаций дня без цифр, чтобы никого не обидеть.",
+        "seo_keywords": [],
+        "content": "Утром менеджер парка открывает Telegram, а там уже ждёт вчерашний рейтинг водителей. Ещё в сентябре мы сделали «Топ кассы» для персонала, и парки быстро нашли ему вторую жизнь: начали пересылать рейтинг в группу водителей. Только текст для этого приходилось править вручную. Теперь отчёт сразу приходит в том виде, в котором его не стыдно показать водителям.\n\n![Рейтинг «Топ кассы» с номинациями дня в Telegram](https://app.g24.com.ua/api/v1/files/tTvKmSMYckrIiTKD737oSWQCi0U2E7EAK8uwzxOJd5PlhWZJwFh0sb9rLklXJ7DN)\n\nСам отчёт приходит на украинском: бот присылает его одинаково всем паркам.\n\n## Что изменилось\n\nПервая строка теперь дата, за которую считается рейтинг. Пересланный в группу, он не путает: всем видно, что это вчерашний день, а не сегодняшний.\n\nКаждая строка рейтинга выглядит так: место, имя, касса и количество поездок. Первые три места с медалями. В кассу и поездки входит всё, что водитель сделал за сутки, и заказы Uklon, и поездки «на руку». Касса Uklon считается после комиссии, так же как в отчёте «Заработок водителей», поэтому цифры не расходятся с остальными отчётами парка.\n\n## Номинации дня\n\nПод рейтингом теперь пять номинаций: больше всего поездок, лучшая цена километра, самый большой средний чек, больше всего ручных поездок и больше всего чаевых. Так в группе отмечают не только лидера кассы. Кто-то сегодня не первый по деньгам, зато взял самые выгодные заказы или получил больше всего чаевых от пассажиров.\n\nВ номинациях сознательно нет цифр, только имена. Мы решили, что так никому не будет обидно: победителя видно, а насколько от него отстают остальные, обсуждать в группе не обязательно. Цена километра и средний чек считаются только среди водителей, сделавших хотя бы 10 поездок, чтобы номинацию не забирала одна случайная дорогая поездка. Если результат одинаковый у нескольких водителей, в номинации будут все.\n\n## Как получать\n\nРейтинг приходит каждый день в 10:00 от бота вашего парка в личные сообщения. Чтобы его получать:\n\n1. В кабинете откройте Профиль → Telegram и подключите Telegram по ссылке или QR-коду.\n2. На вкладке «Рассылки» рядом с «Топ кассы» включите Telegram.\n3. Нажмите «Отправить сейчас», чтобы сразу увидеть рейтинг за вчера.\n\nЕсли ваш Telegram уже был привязан к другому аккаунту, например тестовому, бот предложит перенести его на этот аккаунт одной кнопкой. Дальше остаётся просмотреть рейтинг и переслать его в группу водителей.",
+        "cover_image": null,
+        "created_at": "2026-11-18T21:15:08.000000Z",
+        "updated_at": "2026-12-03T21:46:50.000000Z"
+      }
+    ]
+  }
+]

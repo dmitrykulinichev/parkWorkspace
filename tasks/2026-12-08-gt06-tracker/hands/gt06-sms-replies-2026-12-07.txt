@@ -1,0 +1,8 @@
+Відповіді трекера GT06 (IMEI 864943048874172) на SMS, 07.12.2026 (від власника, 08.12). Самі команди не записані.
+07.12.26 22:18  SERVER:1,gps.g24.com.ua,5023,0
+07.12.26 22:18  APN:internet,,
+07.12.26 22:18  <12-07 22:18>http://maps.google.com/maps?q=+50.447147,+30.474435
+07.12.26 22:18  IMEI:864943048874172;TIMER:10,600;SENDS:3;HBT:180Sec;Defense:2;
+07.12.26 22:17  Battery:3.90V;GPRS:Online;GSM Signal Level:23;ACC:ON;GPS:Fail positioning;GPS Signal Level:33,0,0,0,0,0;Defense:OFF;
+07.12.26 22:15  GPRS:ON,APN:internet,,,0;Server:1,gps.g24.com.ua,5023;
+07.12.26 22:05  IMEI:864943048874172;TIMER:10,600;SENDS:3;HBT:180Sec;Defense:2;

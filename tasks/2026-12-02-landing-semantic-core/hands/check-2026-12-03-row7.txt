@@ -1,0 +1,3 @@
+schedule-update (головна під «графік водіїв таксі»): прод ок, консоль чиста, SC живий тест чистий.
+PSI моб. 72/100/100/100, LCP 5.5 с (картинка), SI 5.0 с. https://pagespeed.web.dev/analysis/https-g24-com-ua-blog-schedule-update/ukn2cf15b8a9l2m4b7t2ad?form_factor=mobile
+driver-schedule: прод ок (новий заголовок, посилання на планувальник), консоль чиста. Індексація: пропущено (квота).

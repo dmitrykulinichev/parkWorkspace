@@ -1,0 +1,99 @@
+[
+  {
+    "id": 84,
+    "title": "Одна карта для всіх авто: трекери і Uklon разом",
+    "slug": "fleet-map",
+    "excerpt": "Нова сторінка «Карта» показує авто всіх ваших парків одразу. GPS-трекер і Uklon зводяться в один маркер, а якщо їхні точки розходяться, карта про це попередить.",
+    "seo_keywords": null,
+    "content": "Минулого тижня ми розповідали, як підключити GPS-трекери. Але трекер стоїть не в кожній машині, а Uklon і так знає, де водій, поки він на лінії. Тож ми зробили карту, яка бере дані з обох джерел.\n\nВона з'явилась у головному меню, одразу під «Графіком роботи», і називається просто «Карта». Як і графік, вона показує всі парки, де ви працюєте, а зверху можна залишити лише потрібні.\n\n![Карта парку: трекери і водії Uklon на одній карті](https://app.g24.com.ua/api/v1/files/F809pQXFsuQ188JZDXVY2EYQD5ykG54O4RTFImvQrSluzhDThSEKoCzeNWCHeW97)\n\n## Одне авто, один маркер\n\nПерше, що хотілося прибрати, це дублі. Якщо в Camry стоїть трекер і водій на ній працює в Uklon, на карті не буде двох точок поруч. Буде одна, з позначками GPS і U.\n\nМісце береться з трекера: він прикручений до авто і точніший за телефон. Колір показує статус в Uklon: зелений, коли водій вільний, синій, коли везе пасажира. На маркері лише цифри номера, 9001 чи 1002. Так швидше знайти свою машину очима, а повний номер, марка і модель є у вікні.\n\n![Вікно авто: дані трекера і Uklon окремими блоками](https://app.g24.com.ua/api/v1/files/nl1ylI56R0n0oLT5oX9jXemFQNCgoVWjF29v1Yd48xry6PiCzBBh2YikT3Vm6qky)\n\nКлік по маркеру розкладає все по полицях: окремо що каже трекер (швидкість, запалювання, час останньої точки), окремо Uklon (хто за кермом, чи на зв'язку телефон).\n\n## Коли точки не сходяться\n\nІноді трекер показує авто в одному місці, а Uklon водія зовсім в іншому. Це вже сигнал: водій працює в Uklon не з тієї машини, на яку його поставили, або з трекером щось не так. Якщо точки розходяться більше ніж на 300 метрів, на маркері з'являється червоний трикутник, а у вікні пояснення з відстанню.\n\n![Попередження: точки трекера і Uklon розходяться](https://app.g24.com.ua/api/v1/files/SvhJL7ZF5Hxe2zn23DvZhV8Tzi92CF2k4phgKrqql4huDvIJIKhVs3ygFLLkpwOA)\n\n## Хто не на карті\n\nВодії, які зараз не на лінії, нікуди не зникають. Вони в окремому списку під картою, разом з тими, хто на лінії, але Uklon не прислав координат. Лічильник угорі чесно показує, скільки авто на карті з загальної кількості.\n\nКарта оновлюється сама кожні 30 секунд. Шари «Uklon» і «GPS-трекери» вмикаються окремо, тож можна подивитися лише одне джерело. Бачать карту всі працівники парку, а дані Uklon - ті, хто має доступ до інтеграції Uklon.",
+    "cover_image": "https://app.g24.com.ua/api/v1/files/24P7AgFHTNa3TwCTM2gsDUW8N8ZoCkL39CD3BMuYByaPeUGwfWK5jWmnPzBto4Rb",
+    "status": "published",
+    "published_at": "2026-12-01T00:00:00.000000Z",
+    "created_by": 1,
+    "created_at": "2026-11-22T14:02:02.000000Z",
+    "updated_at": "2026-12-03T21:45:59.000000Z",
+    "tags": [
+      {
+        "id": 3,
+        "name": "uklon",
+        "slug": "uklon",
+        "created_at": "2026-08-11T17:01:15.000000Z",
+        "updated_at": "2026-08-11T17:01:15.000000Z",
+        "pivot": {
+          "blog_post_id": 84,
+          "blog_tag_id": 3
+        }
+      },
+      {
+        "id": 29,
+        "name": "трекери",
+        "slug": "trekeri",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 84,
+          "blog_tag_id": 29
+        }
+      },
+      {
+        "id": 30,
+        "name": "GPS",
+        "slug": "gps",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 84,
+          "blog_tag_id": 30
+        }
+      },
+      {
+        "id": 32,
+        "name": "карта",
+        "slug": "karta",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 84,
+          "blog_tag_id": 32
+        }
+      },
+      {
+        "id": 34,
+        "name": "кілька парків",
+        "slug": "kilka-parkiv",
+        "created_at": "2026-11-22T14:02:02.000000Z",
+        "updated_at": "2026-11-22T14:02:02.000000Z",
+        "pivot": {
+          "blog_post_id": 84,
+          "blog_tag_id": 34
+        }
+      }
+    ],
+    "translations": [
+      {
+        "id": 11,
+        "blog_post_id": 84,
+        "locale": "en",
+        "title": "One map for every vehicle: trackers and Uklon together",
+        "excerpt": "The new Map page shows the vehicles of all your parks at once. A GPS tracker and Uklon merge into one marker, and if their points disagree, the map warns you.",
+        "seo_keywords": [],
+        "content": "Last week we showed how to connect GPS trackers. But not every car has a tracker, and Uklon already knows where a driver is while they are on the line. So we built a map that takes data from both sources.\n\nIt sits in the main menu right under \"Schedule\" and is simply called \"Map\". Like the schedule, it shows every park you work in, and at the top you can keep only the ones you need.\n\n![Park map: trackers and Uklon drivers on one map](https://app.g24.com.ua/api/v1/files/aDNvPpvI9h5EN6ZUTHL72kQpikSAKeZW9GVG9UYRGAZW0PcU2cVP8jaTlOnDkROg)\n\n## One vehicle, one marker\n\nThe first thing we wanted to get rid of was duplicates. If a Camry has a tracker and its driver works in Uklon, you will not see two dots side by side. You will see one, marked GPS and U.\n\nThe location comes from the tracker: it is fixed to the car and more accurate than a phone. The colour shows the Uklon status: green when the driver is free, blue when carrying a passenger. The marker shows only the digits of the plate, 9001 or 1002. It is quicker to spot your car that way, and the full plate, make and model are in the popup.\n\n![Vehicle popup: tracker and Uklon data in separate blocks](https://app.g24.com.ua/api/v1/files/bPprRNAbKQNBAltan4FOeVmgenSpXFPPBdF2u8aRFIILAPGLhPQzHiIvOCLnLW3i)\n\nA click on the marker sorts it all out: what the tracker says (speed, ignition, time of the last point) and what Uklon says (who is driving, whether the phone is online).\n\n## When the points disagree\n\nSometimes the tracker shows a car in one place and Uklon shows the driver somewhere else entirely. That is a signal: the driver works in Uklon from a different car than the one assigned, or something is wrong with the tracker. If the points are more than 300 metres apart, a red triangle appears on the marker, and the popup explains it with the distance.\n\n![Warning: tracker and Uklon points disagree](https://app.g24.com.ua/api/v1/files/2DESrgaqGO96U5Ht95WJOXoCac9eoJ340fuHOLQHYgyqKcTlmyDiH9PYP8a7B2Vq)\n\n## Who is not on the map\n\nDrivers who are off the line right now do not vanish. They are listed under the map, together with those who are on the line but Uklon sent no coordinates for. The counter at the top honestly shows how many vehicles are on the map out of the total.\n\nThe map refreshes itself every 30 seconds. The \"Uklon\" and \"GPS trackers\" layers switch on separately, so you can look at one source only. All park staff can see the map, and Uklon data is visible to those with access to the Uklon integration.",
+        "cover_image": "https://app.g24.com.ua/api/v1/files/kz87NIbIgbTPHhMq4zfuMPJsmy457sPlP3M2vL6h2pYcUnfFqALA4wMyC8xtY1mW",
+        "created_at": "2026-11-22T14:02:06.000000Z",
+        "updated_at": "2026-12-03T21:46:07.000000Z"
+      },
+      {
+        "id": 12,
+        "blog_post_id": 84,
+        "locale": "ru",
+        "title": "Одна карта для всех авто: трекеры и Uklon вместе",
+        "excerpt": "Новая страница «Карта» показывает авто всех ваших парков сразу. GPS-трекер и Uklon сводятся в один маркер, а если их точки расходятся, карта об этом предупредит.",
+        "seo_keywords": [],
+        "content": "На прошлой неделе мы рассказывали, как подключить GPS-трекеры. Но трекер стоит не в каждой машине, а Uklon и так знает, где водитель, пока он на линии. Поэтому мы сделали карту, которая берёт данные из обоих источников.\n\nОна появилась в главном меню, сразу под «Графиком работы», и называется просто «Карта». Как и график, она показывает все парки, где вы работаете, а сверху можно оставить только нужные.\n\n![Карта парка: трекеры и водители Uklon на одной карте](https://app.g24.com.ua/api/v1/files/L4zuy4HzB2UUgtRp0dSjpMWXpugudw6rwjRj3EWvg7LPWkehbRregoefr1q1OmlA)\n\n## Одно авто, один маркер\n\nПервое, что хотелось убрать, это дубли. Если в Camry стоит трекер и водитель на ней работает в Uklon, на карте не будет двух точек рядом. Будет одна, с отметками GPS и U.\n\nМесто берётся из трекера: он закреплён в авто и точнее телефона. Цвет показывает статус в Uklon: зелёный, когда водитель свободен, синий, когда везёт пассажира. На маркере только цифры номера, 9001 или 1002. Так быстрее найти свою машину глазами, а полный номер, марка и модель есть в окне.\n\n![Окно авто: данные трекера и Uklon отдельными блоками](https://app.g24.com.ua/api/v1/files/c4htzWem8BaQpLKuu4cBh81W7omxTidDct5XrPcEx7fXYXZ74E1KbAvFmCsDjBT8)\n\nКлик по маркеру раскладывает всё по полочкам: отдельно что говорит трекер (скорость, зажигание, время последней точки), отдельно Uklon (кто за рулём, на связи ли телефон).\n\n## Когда точки не сходятся\n\nИногда трекер показывает авто в одном месте, а Uklon водителя совсем в другом. Это уже сигнал: водитель работает в Uklon не с той машины, на которую его поставили, или с трекером что-то не так. Если точки расходятся больше чем на 300 метров, на маркере появляется красный треугольник, а в окне пояснение с расстоянием.\n\n![Предупреждение: точки трекера и Uklon расходятся](https://app.g24.com.ua/api/v1/files/54b71OKLOUTZMV1FOR9YSB1XDc1Iz5Taclk2qPtTBbfIL3ugCzZ6JFugP8zhlqwX)\n\n## Кто не на карте\n\nВодители, которые сейчас не на линии, никуда не пропадают. Они в отдельном списке под картой, вместе с теми, кто на линии, но Uklon не прислал координат. Счётчик вверху честно показывает, сколько авто на карте из общего количества.\n\nКарта обновляется сама каждые 30 секунд. Слои «Uklon» и «GPS-трекеры» включаются отдельно, так что можно посмотреть только один источник. Карту видят все сотрудники парка, а данные Uklon - те, у кого есть доступ к интеграции Uklon.",
+        "cover_image": "https://app.g24.com.ua/api/v1/files/p6KrZjogtWgEm9r9OTa2BgkavYfX5WYoZC3g8ORXeJa1VtChldyu7NZB1GbGMoGT",
+        "created_at": "2026-11-22T14:02:10.000000Z",
+        "updated_at": "2026-12-03T21:46:16.000000Z"
+      }
+    ]
+  }
+]

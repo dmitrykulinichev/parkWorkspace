@@ -1,0 +1,99 @@
+[
+  {
+    "id": 86,
+    "title": "Електрик сам перевіряє трекер, а ви бачите результат у Telegram",
+    "slug": "tracker-install-check",
+    "excerpt": "Електрик, який ставить GPS-трекер, тепер сам перевіряє свою роботу. Ви надсилаєте йому посилання, і на телефоні він бачить схему підключення, стан трекера, вмикає реле на 20 секунд, тисне кнопку SOS, а наприкінці надсилає фото. Результат одразу приходить у вашу групу в Telegram.",
+    "seo_keywords": null,
+    "content": "Трекер у машині стоїть, електрик поїхав. Через тиждень з'ясовується, що запалювання трекер не бачить, бо жовтий провід сидить на постійному плюсі, а кнопка SOS не працює взагалі. Машину знову ставлять у бокс, електрика знову кличуть.\n\nТак буває, коли перевірка монтажу живе в розмові по телефону: «а зараз увімкни ключ», «а тепер натисни кнопку», «ну що там у вас?». Ми прибрали цю розмову. Електрик тепер перевіряє все сам, прямо біля машини.\n\n![Посилання для монтажника в кабінеті](https://app.g24.com.ua/api/v1/files/w4lXZbu5YWlUXScuTstRc7av9amtU186TKqmn4ImjIMCdFOPQsWCKjuRPQaCYihp)\n\n## Одне посилання на один трекер\n\nУ кабінеті, в розділі **Інтеграція Traccar** на сторінці трекерів, біля кожного трекера тепер є кнопка «Для монтажу». Вона дає посилання, яке ви пересилаєте електрику в месенджер. Посилання діє добу і стосується лише цього трекера. Входити в кабінет електрику не треба, а змінити щось у налаштуваннях трекера він не може.\n\nПро машину на сторінці теж нічого немає, лише IMEI з наклейки. Ми свідомо так зробили: електрику не треба нічого зіставляти, він бачить той трекер, який тримає в руках. До авто ви прив'яжете його потім, у кабінеті.\n\n## Спершу схема\n\nПерша вкладка, «Як підключити», це інструкція саме для FMC920: який провід куди, яка напруга, і окремо дві схеми, для кнопки SOS і для реле блокування. Нагорі червоним те, чого не можна робити в жодному разі. Найбільше нас турбував білий провід: це вихід на реле, і якщо посадити його напряму на плюс, трекер згорить. Тому про нього написано першим рядком.\n\n![Схема підключення реле на сторінці електрика](https://app.g24.com.ua/api/v1/files/ZQHEY80vnxzOut2RdBtW6WN0kVXGstXXo9T3mTpNHcCKbuay2dGSct8aDxFxWolm)\n\n## Потім перевірка\n\nНа вкладці «Перевірка» видно те, що трекер надсилає на сервер, і сторінка оновлюється кожні кілька секунд. Чи є зв'язок, скільки супутників, яка напруга живлення, увімкнене запалювання чи ні. Електрик повертає ключ і за кілька секунд бачить, як «вимкнено» змінюється на «увімкнено». Якщо ні, значить, жовтий провід не там.\n\n![Сторінка електрика: стан трекера наживо і вкладка «Інсталяція»](https://app.g24.com.ua/api/v1/files/uDvDKBVa2z9O2Kl9xyp8ur2tGMpoyjKdrzvNoSydWJRfYV81K3Jli2s79ux4LrRz)\n\nРеле перевіряється кнопкою «Увімкнути на 20 с». Через 20 секунд трекер сам вимкне реле, навіть якщо електрик закрив сторінку, тож машина не лишиться заблокованою. Кнопку SOS електрик просто натискає, і на сторінці з'являється «Тривога отримана». Якщо щось незрозуміло, кнопка «Запустити діагностику» попросить у трекера повний звіт про зв'язок, GPS і входи.\n\n## Наприкінці фото\n\nОстання вкладка, «Інсталяція». Електрик фотографує трекер на місці й підключення, пише коментар, наприклад «реле на стартер», і тисне «Монтаж завершено». Фото можна зробити одразу камерою телефону або взяти з галереї.\n\nУ ту ж хвилину в Telegram-групу парку приходить повідомлення: що перевірено, що ні, коментар електрика і всі фото. Групу обираєте ви: у налаштуваннях груп Telegram увімкніть функцію «Монтаж трекерів» там, де її мають бачити. Через пів року, коли захочете знати, як саме підключали реле на конкретній машині, фото буде в групі.",
+    "cover_image": "https://app.g24.com.ua/api/v1/files/Ek9CCTCgjWDGifL4DdGEDhiDb2V9ePGkdN8zcJQiS3Yj8zCONJcILQBq4ba00xz2",
+    "status": "published",
+    "published_at": "2026-12-04T00:00:00.000000Z",
+    "created_by": 1,
+    "created_at": "2026-12-02T14:51:35.000000Z",
+    "updated_at": "2026-12-03T21:45:35.000000Z",
+    "tags": [
+      {
+        "id": 27,
+        "name": "Telegram",
+        "slug": "telegram",
+        "created_at": "2026-11-18T21:15:05.000000Z",
+        "updated_at": "2026-11-18T21:15:05.000000Z",
+        "pivot": {
+          "blog_post_id": 86,
+          "blog_tag_id": 27
+        }
+      },
+      {
+        "id": 29,
+        "name": "трекери",
+        "slug": "trekeri",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 86,
+          "blog_tag_id": 29
+        }
+      },
+      {
+        "id": 30,
+        "name": "GPS",
+        "slug": "gps",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 86,
+          "blog_tag_id": 30
+        }
+      },
+      {
+        "id": 31,
+        "name": "Traccar",
+        "slug": "traccar",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 86,
+          "blog_tag_id": 31
+        }
+      },
+      {
+        "id": 36,
+        "name": "монтаж",
+        "slug": "montaz",
+        "created_at": "2026-12-02T14:51:35.000000Z",
+        "updated_at": "2026-12-02T14:51:35.000000Z",
+        "pivot": {
+          "blog_post_id": 86,
+          "blog_tag_id": 36
+        }
+      }
+    ],
+    "translations": [
+      {
+        "id": 15,
+        "blog_post_id": 86,
+        "locale": "en",
+        "title": "The electrician checks the tracker, and you see the result in Telegram",
+        "excerpt": "The electrician installing a GPS tracker now checks the work on their own. You send them a link, and on their phone they see the wiring diagram and the tracker's live state, switch the relay on for 20 seconds, press the SOS button and send photos at the end. The result goes straight to your fleet's Telegram group.",
+        "seo_keywords": [],
+        "content": "The tracker is in the car, the electrician has left. A week later it turns out the tracker can't see the ignition, because the yellow wire sits on a permanent plus, and the SOS button doesn't work at all. The car goes back into the bay, and the electrician has to come again.\n\nThat's what happens when checking an installation lives in a phone call: \"now turn the key\", \"now press the button\", \"so what do you see?\". We removed that call. The electrician now checks everything on their own, right next to the car.\n\n![Installer link in the fleet cabinet](https://app.g24.com.ua/api/v1/files/LMhg7xE84qIcev6rcWFk71vExGxhOzHxKiE5Z2OFEKP7UG9HOKT1gS1Of9yyjpJ6)\n\n## One link for one tracker\n\nIn the cabinet, under **Traccar integration** on the trackers page, every tracker now has a \"For installer\" button. It gives you a link to forward to the electrician in a messenger. The link is valid for a day and covers only this tracker. The electrician doesn't need to sign in to the cabinet and can't change any tracker settings.\n\nThere's nothing about the car on the page either, only the IMEI from the sticker. We did that on purpose: the electrician doesn't need to match anything, they see the tracker they're holding. You link it to a car later, in the cabinet.\n\n## The diagram first\n\nThe first tab, \"How to connect\", is an installation guide written for the FMC920: which wire goes where, what voltage, and two separate diagrams, for the SOS button and for the blocking relay. At the top, in red, are the things that must never be done. The white wire worried us most: it's the relay output, and if it goes straight to plus, the tracker burns out. So it's mentioned in the very first line.\n\n![Relay wiring diagram on the electrician's page](https://app.g24.com.ua/api/v1/files/3Nzt5CtqrSsCdBUJPJmUxK7yYA725Ah1i1ikqvpkQJtd9Ggv3ak3Z43lc1Mag9Xc)\n\nThe electrician's page is in Ukrainian for now: it's built for installers working in Ukraine.\n\n## Then the check\n\nThe \"Check\" tab shows what the tracker is sending to the server, and the page refreshes every few seconds: is there a connection, how many satellites, the supply voltage, is the ignition on or off. The electrician turns the key and within a few seconds sees \"off\" change to \"on\". If it doesn't, the yellow wire is in the wrong place.\n\n![The electrician's page: live tracker state and the \"Installation\" tab](https://app.g24.com.ua/api/v1/files/dsI223r22fXQaDUFmiUnLNmfqHMDMnl6XRmfzgOa0JoQtD8meQA0hggtCT2RYpud)\n\nThe relay is checked with the \"Switch on for 20 s\" button. After 20 seconds the tracker switches the relay off by itself, even if the electrician has closed the page, so the car won't stay blocked. The electrician simply presses the SOS button, and \"Alarm received\" appears on the page. If something is unclear, \"Run diagnostics\" asks the tracker for a full report on its connection, GPS and inputs.\n\n## Photos at the end\n\nThe last tab is \"Installation\". The electrician photographs the tracker in place and the connections, adds a comment such as \"relay on the starter\" and taps \"Installation finished\". Photos can be taken with the phone camera right away or picked from the gallery.\n\nAt the same minute a message arrives in the fleet's Telegram group: what was checked, what wasn't, the electrician's comment and all the photos. You choose the group: in the Telegram group settings, turn on the \"Tracker installation\" feature where it should be seen. Half a year later, when you want to know exactly how the relay was wired in a particular car, the photos will be in the group.",
+        "cover_image": "https://app.g24.com.ua/api/v1/files/ZdDlTguUHYBl7ZVYbSsyPu7DBGvK4Geiom31mV80ynxwUKRRWftw9Q3rGUJdXrbZ",
+        "created_at": "2026-12-02T14:51:38.000000Z",
+        "updated_at": "2026-12-03T21:45:42.000000Z"
+      },
+      {
+        "id": 16,
+        "blog_post_id": 86,
+        "locale": "ru",
+        "title": "Электрик сам проверяет трекер, а вы видите результат в Telegram",
+        "excerpt": "Электрик, который ставит GPS-трекер, теперь сам проверяет свою работу. Вы отправляете ему ссылку, и на телефоне он видит схему подключения и состояние трекера, включает реле на 20 секунд, нажимает кнопку SOS, а в конце отправляет фото. Результат сразу приходит в вашу группу в Telegram.",
+        "seo_keywords": [],
+        "content": "Трекер в машине стоит, электрик уехал. Через неделю выясняется, что зажигание трекер не видит, потому что жёлтый провод сидит на постоянном плюсе, а кнопка SOS не работает вообще. Машину снова ставят в бокс, электрика снова зовут.\n\nТак бывает, когда проверка монтажа живёт в разговоре по телефону: «а сейчас включи ключ», «а теперь нажми кнопку», «ну что там у вас?». Мы убрали этот разговор. Электрик теперь проверяет всё сам, прямо возле машины.\n\n![Ссылка для монтажника в кабинете](https://app.g24.com.ua/api/v1/files/ruc9FKowJChHpss4CqIjESbRImDzppJUcIEdmtncKxT2OFJzhFlVtmUbPIfz3XpQ)\n\n## Одна ссылка на один трекер\n\nВ кабинете, в разделе **Интеграция Traccar** на странице трекеров, возле каждого трекера теперь есть кнопка «Для монтажа». Она даёт ссылку, которую вы пересылаете электрику в мессенджер. Ссылка действует сутки и относится только к этому трекеру. Входить в кабинет электрику не нужно, а изменить что-то в настройках трекера он не может.\n\nО машине на странице тоже ничего нет, только IMEI с наклейки. Мы сделали так намеренно: электрику не нужно ничего сопоставлять, он видит тот трекер, который держит в руках. К авто вы привяжете его потом, в кабинете.\n\n## Сначала схема\n\nПервая вкладка, «Как подключить», это инструкция именно для FMC920: какой провод куда, какое напряжение, и отдельно две схемы, для кнопки SOS и для реле блокировки. Вверху красным то, чего нельзя делать ни в коем случае. Больше всего нас беспокоил белый провод: это выход на реле, и если посадить его напрямую на плюс, трекер сгорит. Поэтому о нём написано первой строкой.\n\n![Схема подключения реле на странице электрика](https://app.g24.com.ua/api/v1/files/vWeJ6CLffuip2Pk90ufa46lrgnOtkWAYT2T9hDy1ew409OY2ljerCXmdPjwUGPVV)\n\nСтраница электрика пока на украинском: она сделана для монтажников, которые работают в Украине.\n\n## Потом проверка\n\nНа вкладке «Проверка» видно то, что трекер отправляет на сервер, и страница обновляется каждые несколько секунд. Есть ли связь, сколько спутников, какое напряжение питания, включено зажигание или нет. Электрик поворачивает ключ и через несколько секунд видит, как «выключено» меняется на «включено». Если нет, значит, жёлтый провод не там.\n\n![Страница электрика: состояние трекера вживую и вкладка «Инсталляция»](https://app.g24.com.ua/api/v1/files/8gsg5CRlCRsq4oIj10sule8jjI99OwPUGg3UP0409ppmdXfs4i20nWOp80nJnndB)\n\nРеле проверяется кнопкой «Включить на 20 с». Через 20 секунд трекер сам выключит реле, даже если электрик закрыл страницу, так что машина не останется заблокированной. Кнопку SOS электрик просто нажимает, и на странице появляется «Тревога получена». Если что-то непонятно, кнопка «Запустить диагностику» попросит у трекера полный отчёт о связи, GPS и входах.\n\n## В конце фото\n\nПоследняя вкладка, «Инсталляция». Электрик фотографирует трекер на месте и подключения, пишет комментарий, например «реле на стартер», и нажимает «Монтаж завершён». Фото можно сделать сразу камерой телефона или взять из галереи.\n\nВ ту же минуту в Telegram-группу парка приходит сообщение: что проверено, что нет, комментарий электрика и все фото. Группу выбираете вы: в настройках групп Telegram включите функцию «Монтаж трекеров» там, где её должны видеть. Через полгода, когда захотите узнать, как именно подключали реле на конкретной машине, фото будут в группе.",
+        "cover_image": "https://app.g24.com.ua/api/v1/files/4MqTTX6Y5HMqlDlPRyg6Nxj18MgmzKPH76Lhc0Por8JPkaTTXfisdnZQ2dhu5jT6",
+        "created_at": "2026-12-02T14:51:41.000000Z",
+        "updated_at": "2026-12-03T21:45:49.000000Z"
+      }
+    ]
+  }
+]

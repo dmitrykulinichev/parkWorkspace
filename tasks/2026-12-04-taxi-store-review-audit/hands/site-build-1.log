@@ -1,0 +1,43 @@
+
+> build
+> astro build
+
+19:06:37 [content] Syncing content
+19:06:37 [WARN] [glob-loader] Duplicate id "uk/privacy" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/uk/privacy.md. Later items with the same id will overwrite earlier ones.
+19:06:37 [WARN] [glob-loader] Duplicate id "en/privacy" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/en/privacy.md. Later items with the same id will overwrite earlier ones.
+19:06:37 [WARN] [glob-loader] Duplicate id "en/delete-account" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/en/delete-account.md. Later items with the same id will overwrite earlier ones.
+19:06:37 [WARN] [glob-loader] Duplicate id "uk/delete-account" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/uk/delete-account.md. Later items with the same id will overwrite earlier ones.
+19:06:37 [WARN] [glob-loader] Duplicate id "ru/privacy" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/ru/privacy.md. Later items with the same id will overwrite earlier ones.
+19:06:37 [WARN] [glob-loader] Duplicate id "ru/delete-account" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/ru/delete-account.md. Later items with the same id will overwrite earlier ones.
+19:06:37 [content] Synced content
+19:06:37 [types] Generated 535ms
+19:06:37 [build] output: "static"
+19:06:37 [build] mode: "static"
+19:06:37 [build] directory: /Users/dmytro/Rep/park/taxi-garage-site/dist/
+19:06:37 [build] Collecting build info...
+19:06:37 [build] ✓ Completed in 550ms.
+19:06:37 [build] Building static entrypoints...
+19:06:38 [vite] ✓ built in 513ms
+19:06:38 [build] ✓ Completed in 540ms.
+
+ generating static routes 
+19:06:38 ▶ src/pages/404.astro
+19:06:38   └─ /404.html (+6ms) 
+19:06:38 ▶ src/pages/[...lang]/index.astro
+19:06:38   ├─ /index.html (+5ms) 
+19:06:38   ├─ /en.html (+29ms) 
+19:06:38   └─ /ru.html (+15ms) 
+19:06:38 ▶ src/pages/[...lang]/[page].astro
+19:06:38   ├─ /delete-account.html (+7ms) 
+19:06:38   ├─ /en/privacy.html (+6ms) 
+19:06:38   ├─ /en/delete-account.html (+1ms) 
+19:06:38   ├─ /ru/delete-account.html (+2ms) 
+19:06:38   ├─ /ru/privacy.html (+1ms) 
+19:06:38   ├─ /privacy.html (+2ms) 
+19:06:38   ├─ /en/terms.html (+2ms) 
+19:06:38   ├─ /ru/terms.html (+1ms) 
+19:06:38   └─ /terms.html (+2ms) 
+19:06:38 ✓ Completed in 114ms.
+
+19:06:38 [build] 13 page(s) built in 1.22s
+19:06:38 [build] Complete!

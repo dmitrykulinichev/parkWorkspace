@@ -39,6 +39,7 @@ const body = (p, texts) => ({
   title: texts.title, excerpt: texts.excerpt, content: texts.content,
   status: p.status, published_at: p.published_at, cover_image: p.cover_image,
   tags: (p.tags ?? []).map((t) => t.name ?? t),
+  seo_keywords: p.seo_keywords ?? null, // ключові фрази SEO — як були (і при --restore з копії)
 })
 
 const restoreFile = process.argv[process.argv.indexOf('--restore') + 1]

@@ -1,0 +1,77 @@
+[
+  {
+    "id": 81,
+    "title": "Де ремонтували авто: СТО у заїзді на сервіс",
+    "slug": "maintenance-provider",
+    "excerpt": "У заїзді на сервіс тепер можна вказати, де ремонтували авто. Почали вводити назву СТО чи ФОП, і кабінет пропонує ті, до кого ви вже їздили. Поле є в кабінеті й у застосунку.",
+    "seo_keywords": null,
+    "content": "Якщо відкрити заїзди на сервіс у кількох парках, у коментарях знайдеться одне й те саме: «ФОП Мельник», «у Мельника», «СТО Гараж, Лівий берег». Менеджери пишуть туди, куди відвезли машину, бо окремого місця для цього не було. Згодом прочитати це можна, а от порахувати, скільки за місяць залишили в одного майстра, вже ні. Для цього довелося б гортати кожен заїзд.\n\nТепер у заїзду є поле «Де виконували (СТО / ФОП)».\n\n![Форма заїзду: курсор у полі «Де виконували», кабінет пропонує СТО, до яких парк уже їздив](https://app.g24.com.ua/api/v1/files/aIkKrKTm6ZougDFwKoTtB6xDUKElj7l40snSg4mp5VamoZwjpOFwFp9rLEsjRLgf)\n\n## Пишете перші літери, решту пропонує кабінет\n\nПоставте курсор у порожнє поле, і кабінет покаже СТО, до яких ваш парк їздить найчастіше. Біля кожного видно, скільки було заїздів. Почали вводити «мел», і в списку лишиться ФОП Мельник. Обрали його і зберегли заїзд.\n\nЯкщо майстер новий, просто введіть назву. Внизу списку буде пункт «Додати нове СТО / постачальника», а сама назва збережеться разом із заїздом. Окремо заводити довідник не треба, він наповнюється по ходу роботи.\n\nМи подбали, щоб один майстер не роздвоювався. «ФОП Мельник», «фоп мельник» і «ФОП  Мельник» з двома пробілами для системи одна назва. Поле необов'язкове: якщо авто ремонтували своїми силами, залиште його порожнім.\n\n## Потім цим можна користуватися\n\nНазву СТО видно в списку «Обслуговування авто» одразу під роботами, і в деталях заїзду. У фільтрах з'явився пункт «Де виконували»: обираєте майстра і бачите всі машини, які в нього були, разом із сумами. Звичайний пошук теж знаходить заїзди за назвою СТО.\n\n![Список заїздів: під роботами видно, на якому СТО обслуговували авто](https://app.g24.com.ua/api/v1/files/jdOHOoHnHFLMeTRXROKPi2TlNLhqEqL34PqCiIvzbqumSiAiik1q6YmradtVDx1H)\n\nТе саме поле є в застосунку, у розділі ремонту для персоналу. Механік чи менеджер оформлює заїзд просто біля машини, а підказки там ті самі, що й у кабінеті.\n\n![Застосунок персоналу: нове поле в заїзді на сервіс і ті самі підказки](https://app.g24.com.ua/api/v1/files/ZhmMTbisehSTGaXrm25oikPbKBYyEjwSopoDz7DkPD2L0w5N3Sk08TtXeSNGA6kT)\n\n## І одна зміна в назві\n\nЗаодно ми перейменували вид робіт «Ремонт» на «Ремонт / заміна». Парки пояснили, що частіше міняють те, що зносилось: ремінь, колодки, амортизатори. Нічого не зламалось, а в записі стояло «Ремонт». Старі записи нікуди не ділись, змінилась лише назва.",
+    "cover_image": "https://app.g24.com.ua/api/v1/files/CiFNnUWHPvSOyfRR9FZWXfwnl8q1WNnHWHPqA0QbdCfPzEwkKSp6Y4LstSACbtEr",
+    "status": "published",
+    "published_at": "2026-11-28T00:00:00.000000Z",
+    "created_by": 1,
+    "created_at": "2026-11-17T20:35:20.000000Z",
+    "updated_at": "2026-12-03T21:46:24.000000Z",
+    "tags": [
+      {
+        "id": 23,
+        "name": "обслуговування авто",
+        "slug": "obslugovuvannia-avto",
+        "created_at": "2026-11-17T20:35:20.000000Z",
+        "updated_at": "2026-11-17T20:35:20.000000Z",
+        "pivot": {
+          "blog_post_id": 81,
+          "blog_tag_id": 23
+        }
+      },
+      {
+        "id": 24,
+        "name": "СТО",
+        "slug": "sto",
+        "created_at": "2026-11-17T20:35:20.000000Z",
+        "updated_at": "2026-11-17T20:35:20.000000Z",
+        "pivot": {
+          "blog_post_id": 81,
+          "blog_tag_id": 24
+        }
+      },
+      {
+        "id": 25,
+        "name": "витрати",
+        "slug": "vitrati",
+        "created_at": "2026-11-17T20:35:20.000000Z",
+        "updated_at": "2026-11-17T20:35:20.000000Z",
+        "pivot": {
+          "blog_post_id": 81,
+          "blog_tag_id": 25
+        }
+      }
+    ],
+    "translations": [
+      {
+        "id": 5,
+        "blog_post_id": 81,
+        "locale": "en",
+        "title": "Where the car was repaired: the garage in a service visit",
+        "excerpt": "You can now note where a vehicle was serviced. Start typing the name of a garage or a sole trader, and the dashboard suggests the ones you already use. The field is in the dashboard and in the app.",
+        "seo_keywords": [],
+        "content": "Open the service visits of almost any fleet and the comments say the same kind of thing: \"Melnyk sole trader\", \"at Melnyk's\", \"Garazh, left bank\". Managers write down where the car went because there was nowhere else to put it. You can read it later, but you can't add up how much went to one mechanic last month without opening every visit.\n\nService visits now have a field \"Where it was done (garage / sole trader)\".\n\n![Visit form: the cursor is in the \"Where it was done\" field and the dashboard suggests garages the fleet already used](https://app.g24.com.ua/api/v1/files/3mYPtPlpLqR4vuAEnL3pFq3548dNbetrN56Xq9RL0iTveRIqOcHq1Q5H1Y37Y545)\n\n## Type a few letters, the dashboard does the rest\n\nClick into the empty field and the dashboard lists the garages your fleet uses most, each with the number of visits. Type \"mel\" and only Melnyk is left. Pick it and save the visit.\n\nIf the mechanic is new, just type the name. At the bottom of the list there is \"Add a new garage / supplier\", and the name is saved together with the visit. There is no separate list to set up, it fills itself as you work.\n\nWe made sure one mechanic doesn't turn into two. \"Melnyk\", \"melnyk\" and \"Melnyk\" with a double space are the same name for the system. The field is optional: if you fixed the car yourselves, leave it empty.\n\n## What you get later\n\nThe garage name shows up in the \"Vehicle maintenance\" list right under the works, and in the visit details. The filters have a new \"Where it was done\" option: pick a mechanic and see every car that went there, with the amounts. The regular search finds visits by garage name too.\n\n![Visit list: the garage is shown under the works](https://app.g24.com.ua/api/v1/files/SQrUyMH6Tn150f0LNUISucbby0fpVX3mbhwvkos5FtuyigyLWnxkUdDBHcewASsO)\n\nThe same field is in the app, in the staff repairs section. A mechanic or manager can log the visit right next to the car, with the same suggestions as in the dashboard.\n\n![Staff app: the new field in a service visit with the same suggestions](https://app.g24.com.ua/api/v1/files/V9b3OQEV7mvbBK5OJdsQDhfzJDsIkL7IcpQ0YMHKTpU6VXpJryYoBSTC6VGVBwI7)\n\n## One more change: a name\n\nWe also renamed the work type \"Repair\" to \"Repair / replacement\". Fleets told us that most of the time they replace something that wore out: a belt, brake pads, shock absorbers. Nothing broke, yet the record said \"Repair\". Old records are all still there, only the name changed.",
+        "cover_image": null,
+        "created_at": "2026-11-17T20:35:20.000000Z",
+        "updated_at": "2026-12-03T21:46:31.000000Z"
+      },
+      {
+        "id": 6,
+        "blog_post_id": 81,
+        "locale": "ru",
+        "title": "Где ремонтировали авто: СТО в заезде на сервис",
+        "excerpt": "В заезде на сервис теперь можно указать, где ремонтировали авто. Начали вводить название СТО или ФОП, и кабинет предлагает тех, к кому вы уже ездили. Поле есть в кабинете и в приложении.",
+        "seo_keywords": [],
+        "content": "Если открыть заезды на сервис в нескольких парках, в комментариях найдётся одно и то же: «ФОП Мельник», «у Мельника», «СТО Гараж, Левый берег». Менеджеры пишут туда, куда отвезли машину, потому что отдельного места для этого не было. Потом это можно прочитать, а вот посчитать, сколько за месяц оставили у одного мастера, уже нет. Для этого пришлось бы листать каждый заезд.\n\nТеперь у заезда есть поле «Где выполняли (СТО / ФОП)».\n\n![Форма заезда: курсор в поле «Где выполняли», кабинет предлагает СТО, к которым парк уже ездил](https://app.g24.com.ua/api/v1/files/ZjmHwmellxQrFAXemQ2RsUS1u8gaNuD9iPMVdGENYvgoSJnpvhVyQhaQZ1rmggUH)\n\n## Пишете первые буквы, остальное предлагает кабинет\n\nПоставьте курсор в пустое поле, и кабинет покажет СТО, к которым ваш парк ездит чаще всего. Возле каждого видно, сколько было заездов. Начали вводить «мел», и в списке останется ФОП Мельник. Выбрали его и сохранили заезд.\n\nЕсли мастер новый, просто введите название. Внизу списка будет пункт «Добавить новое СТО / поставщика», а само название сохранится вместе с заездом. Отдельно заводить справочник не нужно, он наполняется по ходу работы.\n\nМы позаботились, чтобы один мастер не раздваивался. «ФОП Мельник», «фоп мельник» и «ФОП  Мельник» с двумя пробелами для системы одно название. Поле необязательное: если авто ремонтировали своими силами, оставьте его пустым.\n\n## Что это даёт потом\n\nНазвание СТО видно в списке «Обслуживание авто» сразу под работами и в деталях заезда. В фильтрах появился пункт «Где выполняли»: выбираете мастера и видите все машины, которые у него были, вместе с суммами. Обычный поиск тоже находит заезды по названию СТО.\n\n![Список заездов: под работами видно, на каком СТО обслуживали авто](https://app.g24.com.ua/api/v1/files/5gHzFjx6KmpYGpfcemdqbczOiN03VM0pGuhmrNWQeM3bzzadHlYVXseZnBASGUui)\n\nТо же поле есть в приложении, в разделе ремонта для персонала. Механик или менеджер оформляет заезд прямо возле машины, а подсказки там те же, что и в кабинете.\n\n![Приложение персонала: новое поле в заезде на сервис и те же подсказки](https://app.g24.com.ua/api/v1/files/vl6duUy1OwYoqd6mC1Gdx5s82O2cxiZgyyboCwtK4RcPOo6gRc8xG3WzjbW9tfFy)\n\n## И одна смена названия\n\nЗаодно мы переименовали вид работ «Ремонт» в «Ремонт / замена». Парки объяснили, что чаще меняют то, что износилось: ремень, колодки, амортизаторы. Ничего не сломалось, а в записи стояло «Ремонт». Старые записи никуда не делись, поменялось только название.",
+        "cover_image": null,
+        "created_at": "2026-11-17T20:35:20.000000Z",
+        "updated_at": "2026-12-03T21:46:38.000000Z"
+      }
+    ]
+  }
+]

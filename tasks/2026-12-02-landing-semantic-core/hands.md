@@ -48,3 +48,16 @@
 - 03.12 Форма заявки на проді (Mac): усі поля з id/name і підписом (крім службового g-recaptcha-response від Google); консоль чиста.
 - 03.12 (Mac) Консоль /pricing, /ru/pricing, /en/pricing: повідомлень немає; відстеження перевірено тестовим console.warn — ловиться.
 - 03.12 robots.txt на проді з Allow: /api/config; повторний живий тест статті: HTTP 200, усі ресурси завантажено, консоль JS порожня. Коментарі robots.txt переведено в ASCII (кракозябри без charset) — чекає FTP.
+- 03.12 Рядок 6: пропозиція page-blog-driver-payouts-deposits.md; знайдено дубль H1 у змісті driver-deposits. Розширення Chrome відключилось перед правкою.
+- 03.12 П8: BlogImages (розміри, пріоритет першої, lazy, webp-сусід) підключено в BlogController::show; 14 .webp для /assets/img/docs (−60–75%); локально у вкладці ок. Чекає FTP.
+- 03.12 П8 на проді: webp/розміри/пріоритет працюють. PSI schedule-update 72→80 (LCP 5.5→4.4), uklon-integration 76 (CLS 0.061→0, LCP 4.5; FCP 2.8 — межа CSS/кешу).
+- 03.12 П4: layout.blade.php — CSS inline (fallback link), Alpine collapse 3.13.3. Локально у вкладці /, /pricing, блог — вигляд той самий, помилок консолі немає.
+- 03.12 П10 фавікон: згенеровано з assets/img/logo.jpg (sips + ICO з PNG), теги в layout; локально всі 200.
+- 03.12 П4+П10 на проді: CSS inline, іконки 200. PSI головна 100/100/100/100 (FCP 1.0 с), schedule-update 89 (FCP 0.9 с, LCP 3.7 с).
+- 03.12 Механізм фраз у метаданих статей зроблено (міграція, моделі, правила, адмінка, тест, seo-edit.mjs); тести Blog 14/14; фронт зібрано. Чекає FTP + міграції через /debug.
+- 03.12 Міграцію доповнено посівом фраз uk для 8 статей рядків 5–9 (лише де фраз ще немає); локально rollback+migrate ок (5 з 8 статей є в локальній базі), тести Blog 14/14.
+- 03.12 Скрипти блогу під нове поле: publish.mjs (frontmatter keywords для статті й версій мовою), dashes.mjs (зберігає/відновлює seo_keywords), seo-edit.mjs (keywords + translations.<мова>.keywords); README оновлено.
+- 03.12 Колонка «Ключові фрази» в списку статей адмінки (BlogSeoKeywords: uk + мови, головна жирна), index віддає seo_keywords перекладів; фронт перезібрано (app-e8046d89.js). На проді була стара збірка app-3db7cc50.js — public/build не оновився.
+- 03.12 На проді (Mac, видимо): колонка «Ключові фрази» в списку є (Uklon API жирним), у формі статті поле з 4 фразами. Ширина колонки — !whitespace-normal min-w-[12rem] max-w-xs, перезібрано app-39bfe896.js — чекає FTP.
+- 03.12 П2: webp-all.mjs застосовано (29 статей, 102 картинки, 13.7→4.6 МБ, копія blog/backup/webp-2026-12-03.json, лог hands/webp-all-apply.log). Правило картинок у blog/PROCESS.md; publish.mjs стискає картинки сам. PSI driver-fuel 100, park-economics-big-numbers 99.
+- 04.12 Перевірено bot-module (PSI 97, SC: була не в індексі — запит надіслано), telegram-bot-update, finance-schemes. Опис bot-module скорочено до 139; seo-edit блокує опис >160; правила заголовка/опису/посилань — blog/PROCESS.md. Знайдено П13: 18 сторінок «проскановано, не проіндексовано».

@@ -13,6 +13,8 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
+import os from 'node:os'
+import { execFileSync } from 'node:child_process'
 
 const [articleDir, ...flags] = process.argv.slice(2)
 if (!articleDir) {
@@ -49,6 +51,9 @@ async function call(method, url, body) {
   if (!res.ok) throw new Error(`${method} ${url} → ${res.status}: ${json.message ?? ''} ${JSON.stringify(json.errors ?? '')}`)
   return json
 }
+
+/** Ключові фрази SEO з frontmatter `keywords: фраза 1, фраза 2` (перша — головна); немає — порожній список. */
+const keywords = (meta) => (meta.keywords ?? '').split(',').map((k) => k.trim()).filter(Boolean)
 
 // article.md: frontmatter (key: value; tags — через кому) + "# Заголовок" + текст. Чернеткові позначки
 // (<!-- … -->) на сайт не йдуть. Та сама будова — у версіях мовою (<тека>/en/article.md).
@@ -93,14 +98,34 @@ const post = await call('PUT', `/posts/${slug}`, {
   status: meta.status ?? 'draft',
   published_at: meta.published_at || null,
   tags: (meta.tags ?? '').split(',').map((t) => t.trim()).filter(Boolean),
+  seo_keywords: keywords(meta), // ключові фрази SEO (frontmatter keywords: через кому, перша — головна); на сайт не йдуть
 })
 console.log(`${post.created ? 'Створено' : 'Перезаписано'}: ${slug} (${post.data.status}, ${post.data.published_at ?? 'без дати'})`)
 
+
+/**
+ * Картинка перед завантаженням — WebP, ширина не більше 1400 px, якість 80 (швидкість сайту; правило — PROCESS.md,
+ * «Картинки»). Потрібен cwebp; немає — вантажимо як є з попередженням. Вже легкий вузький WebP не чіпаємо.
+ */
+function optimized(file) {
+  try {
+    const width = Number(execFileSync('sips', ['-g', 'pixelWidth', file]).toString().match(/pixelWidth: (\d+)/)?.[1] ?? 0)
+    if (/\.webp$/i.test(file) && width <= 1400) return file
+    const out = path.join(os.tmpdir(), `${path.basename(file).replace(/\.[^.]+$/, '')}-${Date.now()}.webp`)
+    execFileSync('cwebp', ['-quiet', '-q', '80', ...(width > 1400 ? ['-resize', '1400', '0'] : []), file, '-o', out])
+    return fs.statSync(out).size < fs.statSync(file).size ? out : file
+  } catch (e) {
+    console.warn(`  ! ${path.basename(file)}: не стиснуто (${e.message.split('\n')[0]}) — вантажу як є`)
+    return file
+  }
+}
+
 async function upload(kind, file) {
   const form = new FormData()
-  form.append('file', new Blob([fs.readFileSync(path.join(dir, file))]), path.basename(file))
+  const src = kind === 'cover' ? path.join(dir, file) : optimized(path.join(dir, file))
+  form.append('file', new Blob([fs.readFileSync(src)]), path.basename(src))
   const { image_url } = await call('POST', `/posts/${slug}/${kind === 'cover' ? 'cover' : 'images'}`, form)
-  console.log(`  ↑ ${file}`)
+  console.log(`  ↑ ${file}${src !== path.join(dir, file) ? ` (стиснуто: ${Math.round(fs.statSync(path.join(dir, file)).size / 1024)} → ${Math.round(fs.statSync(src).size / 1024)} КБ)` : ''}`)
   return image_url
 }
 
@@ -154,13 +179,14 @@ async function publishTranslation(lang) {
     return
   }
 
-  const save = (text) => call('PUT', `/posts/${slug}/translations/${lang}`, { title, excerpt: meta.excerpt ?? '', content: text })
+  const save = (text) => call('PUT', `/posts/${slug}/translations/${lang}`, { title, excerpt: meta.excerpt ?? '', seo_keywords: keywords(meta), content: text })
   const saved = await save(content) // спершу з локальними шляхами — версія мусить існувати, щоб вантажити до неї
   console.log(`${saved.created ? 'Створено' : 'Перезаписано'}: ${slug} [${lang}]`)
 
   const upload = async (kind, file) => {
     const form = new FormData()
-    form.append('file', new Blob([fs.readFileSync(path.join(from, file))]), path.basename(file))
+    const src = kind === 'cover' ? path.join(from, file) : optimized(path.join(from, file))
+    form.append('file', new Blob([fs.readFileSync(src)]), path.basename(src))
     form.append('locale', lang)
     const { image_url } = await call('POST', `/posts/${slug}/${kind === 'cover' ? 'cover' : 'images'}`, form)
     console.log(`  ↑ ${lang}/${file}`)

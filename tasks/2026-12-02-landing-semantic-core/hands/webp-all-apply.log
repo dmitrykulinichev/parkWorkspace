@@ -1,0 +1,105 @@
+home-dashboard-new: 98 → 47 КБ  Верх нової Головної: що потребує уваги, авто в роботі й карта
+home-dashboard-new: 42 → 25 КБ  Цей тиждень і Топ каси
+home-dashboard-new: 51 → 31 КБ  Потребує уваги: ТО, документи, звернення, задачі
+home-dashboard-new [en]: 96 → 47 КБ  Top of the new home page: what needs attention, vehicles at work and the map
+home-dashboard-new [en]: 42 → 24 КБ  This week and top earners
+home-dashboard-new [en]: 48 → 30 КБ  Needs attention: service, documents, reports, tasks
+home-dashboard-new [ru]: 97 → 46 КБ  Верх новой главной: что требует внимания, авто в работе и карта
+home-dashboard-new [ru]: 43 → 25 КБ  Эта неделя и Топ кассы
+home-dashboard-new [ru]: 52 → 32 КБ  Требует внимания: ТО, документы, обращения, задачи
+earnings-quick-add: 35 → 20 КБ  Кнопка «+» у колонці ручних поїздок
+earnings-quick-add [en]: 35 → 20 КБ  The "+" button in the manual trips column
+earnings-quick-add [ru]: 35 → 20 КБ  Кнопка «+» в колонке ручных поездок
+park-own-website: 59 → 34 КБ  Сайт парку: головний екран, телефон і новини
+park-own-website [en]: 59 → 34 КБ  Fleet website: main screen, phone and news
+park-own-website [ru]: 59 → 34 КБ  Сайт парка: главный экран, телефон и новости
+telegram-groups-reports: 59 → 30 КБ  Групи Telegram: функції групи й розсилки звітів
+telegram-groups-reports [en]: 59 → 30 КБ  Telegram groups: group features and report mailings
+telegram-groups-reports [ru]: 59 → 30 КБ  Группы Telegram: функции группы и рассылки отчётов
+vehicle-sos-button: 33 → 16 КБ  Тривожна кнопка в авто і SOS на телефоні парку
+vehicle-sos-button [en]: 33 → 16 КБ  Panic button in the car and SOS on the park's phone
+vehicle-sos-button [ru]: 33 → 16 КБ  Тревожная кнопка в авто и SOS на телефоне парка
+tracker-install-check: 53 → 29 КБ  Посилання для монтажника в кабінеті
+tracker-install-check: 59 → 31 КБ  Сторінка електрика: стан трекера наживо і вкладка «Інсталяція»
+tracker-install-check [en]: 53 → 28 КБ  Installer link in the fleet cabinet
+tracker-install-check [en]: 59 → 31 КБ  The electrician's page: live tracker state and the "Installation" tab
+tracker-install-check [ru]: 60 → 32 КБ  Ссылка для монтажника в кабинете
+tracker-install-check [ru]: 59 → 31 КБ  Страница электрика: состояние трекера вживую и вкладка «Инсталляция»
+fleet-map: 444 → 99 КБ  Карта парку: трекери і водії Uklon на одній карті
+fleet-map: 442 → 101 КБ  Вікно авто: дані трекера і Uklon окремими блоками
+fleet-map: 453 → 103 КБ  Попередження: точки трекера і Uklon розходяться
+fleet-map [en]: 440 → 98 КБ  Park map: trackers and Uklon drivers on one map
+fleet-map [en]: 439 → 99 КБ  Vehicle popup: tracker and Uklon data in separate blocks
+fleet-map [en]: 449 → 101 КБ  Warning: tracker and Uklon points disagree
+fleet-map [ru]: 446 → 100 КБ  Карта парка: трекеры и водители Uklon на одной карте
+fleet-map [ru]: 445 → 102 КБ  Окно авто: данные трекера и Uklon отдельными блоками
+fleet-map [ru]: 456 → 105 КБ  Предупреждение: точки трекера и Uklon расходятся
+maintenance-provider: 103 → 40 КБ  Форма заїзду: курсор у полі «Де виконували», кабінет пропонує СТО, до яких парк уже їздив
+maintenance-provider: 183 → 68 КБ  Список заїздів: під роботами видно, на якому СТО обслуговували авто
+maintenance-provider [en]: 103 → 40 КБ  Visit form: the cursor is in the "Where it was done" field and the dashboard suggests garages the fleet already used
+maintenance-provider [en]: 183 → 68 КБ  Visit list: the garage is shown under the works
+maintenance-provider [ru]: 103 → 40 КБ  Форма заезда: курсор в поле «Где выполняли», кабинет предлагает СТО, к которым парк уже ездил
+maintenance-provider [ru]: 183 → 68 КБ  Список заездов: под работами видно, на каком СТО обслуживали авто
+top-kasy-nominations: 135 → 89 КБ  Рейтинг «Топ каси» з номінаціями дня в Telegram
+top-kasy-nominations [en]: 135 → 89 КБ  The "Top cash" ranking with nominations of the day in Telegram
+top-kasy-nominations [ru]: 135 → 89 КБ  Рейтинг «Топ кассы» с номинациями дня в Telegram
+driver-app-phone-sign-in: 83 → 27 КБ  Водій, якого вже додав парк: номер, код у Telegram-бот парку і головний екран
+driver-app-phone-sign-in: 79 → 28 КБ  Новий водій: код із SMS, підказка «ви новий водій» і власні дані
+driver-app-phone-sign-in [en]: 79 → 26 КБ  A driver the fleet has already added: phone number, code in the fleet's Telegram bot and the home screen
+driver-app-phone-sign-in [en]: 76 → 26 КБ  A new driver: SMS code, the "you are a new driver" hint and personal details
+driver-app-phone-sign-in [ru]: 82 → 27 КБ  Водитель, которого уже добавил парк: номер, код в Telegram-бот парка и главный экран
+driver-app-phone-sign-in [ru]: 80 → 28 КБ  Новый водитель: код из SMS, подсказка «вы новый водитель» и личные данные
+traccar-gps-trackers: 80 → 23 КБ  Налаштування: сервер Traccar підключено
+traccar-gps-trackers: 110 → 31 КБ  Трекери парку з прив'язаними авто
+traccar-gps-trackers: 102 → 30 КБ  Додати трекер: авто, IMEI і номер SIM
+traccar-gps-trackers: 448 → 101 КБ  Карта трекерів парку у Києві
+traccar-gps-trackers: 108 → 31 КБ  Журнал дій з інтеграцією
+traccar-gps-trackers [en]: 75 → 21 КБ  Settings: the Traccar server is connected
+traccar-gps-trackers [en]: 102 → 29 КБ  Park trackers with linked vehicles
+traccar-gps-trackers [en]: 94 → 27 КБ  Add tracker: vehicle, IMEI and SIM number
+traccar-gps-trackers [en]: 439 → 98 КБ  The park tracker map in Kyiv
+traccar-gps-trackers [en]: 106 → 30 КБ  Log of integration actions
+traccar-gps-trackers [ru]: 81 → 23 КБ  Настройки: сервер Traccar подключён
+traccar-gps-trackers [ru]: 112 → 32 КБ  Трекеры парка с привязанными авто
+traccar-gps-trackers [ru]: 105 → 30 КБ  Добавить трекер: авто, IMEI и номер SIM
+traccar-gps-trackers [ru]: 452 → 101 КБ  Карта трекеров парка в Киеве
+traccar-gps-trackers [ru]: 112 → 32 КБ  Журнал действий с интеграцией
+driver-app-why-park: 155 → 45 КБ  Графік водія, кнопка «+» і звернення з відповідями парку
+driver-app-language-theme: 131 → 62 КБ  Вибір мови в налаштуваннях і головна англійською
+driver-app-language-theme: 138 → 64 КБ  Головна і список звернень у темній темі
+driver-app-handover: 72 → 38 КБ  Здача Camry з пробігом 20 238 км і головна після здачі
+driver-app-handover: 67 → 38 КБ  Картка зміни в кабінеті: пробіг, «Пройдено» і тривалість
+driver-issues: 111 → 38 КБ  Нове звернення і список звернень зі статусами
+driver-issues: 169 → 49 КБ  Головна, меню звернення і редагування
+hand-trips-without-paper: 106 → 37 КБ  Нова поїздка, історія «Руки» і меню поїздки
+hand-trips-without-paper: 71 → 38 КБ  Правка поїздки і видалення з «Скасувати»
+driver-app-plus-button: 163 → 68 КБ  Кнопка «+» з усіма діями і лише з трьома
+driver-app-plus-button: 61 → 35 КБ  Налаштування і вибір дій для кнопки «+»
+driver-app-start-shift: 179 → 56 КБ  Головна до прийому, вибір авто і прийом з пробігом
+driver-app-start-shift: 134 → 60 КБ  Занадто малий пробіг і головна після прийому
+driver-app-shift-overview: 103 → 34 КБ  Головна, кнопка «+» і графік водія
+driver-app-shift-overview: 79 → 43 КБ  Інструкції й контакти парку, панель SOS
+driver-app-shift-overview [en]: 98 → 33 КБ  Home, the "+" button and the driver's schedule
+driver-app-shift-overview [en]: 77 → 42 КБ  Fleet instructions and contacts, the SOS panel
+driver-app-shift-overview [ru]: 102 → 33 КБ  Главная, кнопка «+» и график водителя
+driver-app-shift-overview [ru]: 80 → 44 КБ  Инструкции и контакты парка, панель SOS
+driver-app-vehicle-photos: 142 → 70 КБ  Головна без авто й вибір авто: картки з фото, вкладки «Вільні» та «Зайняті»
+driver-app-vehicle-photos: 235 → 64 КБ  Головна з авто, розділи «Загальне» й «Документи»
+vehicle-usage-report: 143 → 55 КБ  Звіт по Toyota Camry за 14-28 жовтня: денні й нічні зміни
+vehicle-usage-report: 44 → 17 КБ  Кінець звіту: пробіг за день і години кожного водія
+park-economics-big-numbers: 120 → 44 КБ  Економіка парку: прихід, розхід і сальдо, деталі й таблиця по місяцях
+park-economics-big-numbers: 168 → 86 КБ  Розбивка за жовтень: прихід по авто й витрати місяця
+driver-deposits-balances: 117 → 47 КБ  Журнал застав: внесення, повернення й компенсації
+driver-deposits-balances: 63 → 26 КБ  Залишки застав: усього в заставі й по кожному водію
+driver-app-2: 174 → 53 КБ  Новий застосунок водія: головна, запис без зв'язку, історія
+driver-app-2: 69 → 37 КБ  Поїздка без зв'язку: форма й запис «Очікує відправки»
+driver-expense-approval: 90 → 31 КБ  Витрата в застосунку водія: нова витрата, «Очікує погодження», «Погоджено»
+driver-expense-approval: 45 → 20 КБ  Витрата водія в кабінеті: до й після погодження
+vehicle-disposal: 17 → 7 КБ  Нове авто з номером проданого - у списку автомобілів
+uklon-find-and-invite: 77 → 30 КБ  Форма додавання водія з блоком «Водій уже є в Уклоні?»
+driver-fuel: 142 → 41 КБ  Заправка в застосунку водія: меню «+», нова заправка, історія
+driver-documents: 70 → 27 КБ  Секція «Документи» в картці водія
+driver-documents: 106 → 38 КБ  Форма нового документа водія
+
+Картинок: 102, було 13669 КБ → стало 4644 КБ (−66%)
+Змінено статей: 29; копія — backup/webp-2026-12-03.json; лендінг синхронізовано

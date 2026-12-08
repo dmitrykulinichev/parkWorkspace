@@ -1,0 +1,40 @@
+
+> build
+> astro build
+
+19:14:00 [content] Syncing content
+19:14:00 [WARN] [glob-loader] Duplicate id "uk/privacy" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/uk/privacy.md. Later items with the same id will overwrite earlier ones.
+19:14:00 [WARN] [glob-loader] Duplicate id "ru/privacy" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/ru/privacy.md. Later items with the same id will overwrite earlier ones.
+19:14:00 [WARN] [glob-loader] Duplicate id "en/privacy" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/en/privacy.md. Later items with the same id will overwrite earlier ones.
+19:14:00 [content] Synced content
+19:14:00 [types] Generated 1.31s
+19:14:00 [build] output: "static"
+19:14:00 [build] mode: "static"
+19:14:00 [build] directory: /Users/dmytro/Rep/park/taxi-garage-site/dist/
+19:14:00 [build] Collecting build info...
+19:14:00 [build] ✓ Completed in 1.32s.
+19:14:00 [build] Building static entrypoints...
+19:14:01 [vite] ✓ built in 626ms
+19:14:01 [build] ✓ Completed in 673ms.
+
+ generating static routes 
+19:14:01 ▶ src/pages/404.astro
+19:14:01   └─ /404.html (+6ms) 
+19:14:01 ▶ src/pages/[...lang]/index.astro
+19:14:01   ├─ /index.html (+3ms) 
+19:14:01   ├─ /en.html (+2ms) 
+19:14:01   └─ /ru.html (+2ms) 
+19:14:01 ▶ src/pages/[...lang]/[page].astro
+19:14:01   ├─ /delete-account.html (+1ms) 
+19:14:01   ├─ /en/privacy.html (+1ms) 
+19:14:01   ├─ /en/delete-account.html (+1ms) 
+19:14:01   ├─ /ru/delete-account.html (+1ms) 
+19:14:01   ├─ /ru/privacy.html (+1ms) 
+19:14:01   ├─ /privacy.html (+1ms) 
+19:14:01   ├─ /en/terms.html (+1ms) 
+19:14:01   ├─ /ru/terms.html (+1ms) 
+19:14:01   └─ /terms.html (+1ms) 
+19:14:01 ✓ Completed in 37ms.
+
+19:14:01 [build] 13 page(s) built in 2.05s
+19:14:01 [build] Complete!

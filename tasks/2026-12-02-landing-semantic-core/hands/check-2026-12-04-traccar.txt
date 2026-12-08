@@ -1,0 +1,3 @@
+traccar-gps-trackers («GPS-трекер для автопарку»): прод ок (title/H1/H2/опис), консоль чиста, SC живий тест чистий,
+PSI 98/100/100/100 (CLS 0.085). https://pagespeed.web.dev/analysis/https-g24-com-ua-blog-traccar-gps-trackers/p5k7hp9rl97ur5njbcp208?form_factor=mobile
+Запит на індексацію — надіслано 04.12 (нова квота).

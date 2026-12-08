@@ -1,0 +1,15 @@
+[
+ {"slug": "how-billing-works",
+  "title": "Скільки коштує програма для таксопарку: як працює оплата Garage24",
+  "excerpt": "Як формується рахунок за програму для таксопарку: післяоплата без картки, 1000 грн абонплата й 200 грн лише за активні авто, річна передплата зі знижкою.",
+  "keywords": ["скільки коштує програма для таксопарку", "оплата Garage24"]},
+ {"slug": "vehicle-unavailability",
+  "title": "Простій авто в таксопарку: облік недоступних автомобілів",
+  "excerpt": "Облік простою авто в таксопарку: машина на СТО, в ремонті чи затримана, з причиною й датами, щоб планування й економіка рахували правильно.",
+  "replace": [["(/blog/2026-02-23-vehicle-transfer)", "(/blog/vehicle-transfer)"]],
+  "keywords": ["простій авто в таксопарку", "облік недоступних автомобілів"]},
+ {"slug": "driver-copy-between-parks", "replace": [["(/blog/2026-02-23-vehicle-transfer)", "(/blog/vehicle-transfer)"]]},
+ {"slug": "document-management-upgrade", "replace": [["(/blog/2026-03-16-park-statistics)", "(/blog/park-statistics)"]]},
+ {"slug": "park-statistics", "replace": [["(/blog/2026-03-15-vehicle-unavailability)", "(/blog/vehicle-unavailability)"]]},
+ {"slug": "vehicle-transfer", "replace": [["(/blog/2025-10-18-multi-park-management)", "(/blog/multi-park-management)"]]}
+]

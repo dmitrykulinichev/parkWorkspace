@@ -1,0 +1,3 @@
+fleet-map («моніторинг автопарку»): прод ок (title/H1/H2/опис), консоль чиста, SC живий тест чистий, запит на індексацію 04.12.
+PSI 100/100/100/100. https://pagespeed.web.dev/analysis/https-g24-com-ua-blog-fleet-map/u21tj4unfqhh3dd16ib5kr?form_factor=mobile
+Фрази в базі: «моніторинг автопарку», «карта автопарку».

@@ -1,0 +1,88 @@
+[
+  {
+    "id": 88,
+    "title": "Свій сайт парку, який сам бере дані з кабінету",
+    "slug": "park-own-website",
+    "excerpt": "Парк може мати власний сайт для водіїв, який сам бере все з кабінету: тексти, логотип, новини. Анкета з сайту одразу стає кандидатом у кабінеті й повідомленням у групі персоналу. Сайт ми робимо на піддомені, або ваш розробник підключає свій через наш API.",
+    "seo_keywords": null,
+    "content": "Сторінка для водіїв у кабінеті була в кожного парку і раніше, за адресою на кшталт app.g24.com.ua/p/назва. Вона працювала, але це наша адреса, не ваша. Для реклами, візиток і групи у Facebook парку потрібен свій сайт зі своєю адресою. Тепер він може бути, і вести його окремо не доведеться.\n\n![Сайт парку: головний екран, телефон і новини](https://app.g24.com.ua/api/v1/files/OrVs9yExdy69q3UWGbMxvwdWUJyuYwsQqFBpuwKKLVPBT2WRE0nnofFPCP9qvhrP)\n\n## Сайт живе своїм життям, а дані беруться з кабінету\n\nТексти, логотип, фон, переваги, вимоги до водіїв, питання й відповіді ви редагуєте там, де й раніше: **Парк → Лендінг**. Новини й акції теж там. Сайт бере все це з кабінету, тож вести два окремі місця не треба: додали новину про бонус за друга, і з наступним оновленням сайту вона там.\n\nСам сайт стоїть окремо від кабінету, на своєму сервері. Якщо кабінет на хвилину стане недоступним, відвідувачі цього не помітять: сторінки вже готові й віддаються одразу.\n\n## Анкета водія одразу в роботу\n\nВодій заповнює прізвище, ім'я й телефон. За секунду він уже кандидат у розділі «Водії» вашого кабінету, а в Telegram-групу персоналу приходить повідомлення з телефоном. Якщо людина прийшла з реклами, видно й рекламну кампанію, тож зрозуміло, яка реклама справді приводить водіїв.\n\n![Анкета водія на сайті парку](https://app.g24.com.ua/api/v1/files/qguuGo2HBF7Vz81Zpd1vmwuqYOrY7bpjcStBR3l18CISIE10JbjH55BhRHld9Wz9)\n\nНомер можна вводити як завгодно, з нулем чи з +380, з пробілами чи дужками. Якщо зв'язок обірвався і водій натиснув кнопку ще раз, друга заявка не з'явиться. Повторна заявка від того самого номера теж не створить дубль: людина отримає відповідь, що заявку вже прийнято.\n\n## Два варіанти\n\nМожемо зробити сайт ми: на піддомені на кшталт dididrive.taxi.pl.ua, у вигляді, звичному з кабінету, з вашими кольорами й логотипом. Так уже працює сайт парку DiDiDrive.\n\nЯкщо у вас є свій сайт і розробник, ми видаємо ключ доступу, і він підключає ваш сайт до кабінету: дані парку, новини й анкета водія. Ключ стосується лише вашого парку, і його можна відкликати будь-якої миті.",
+    "cover_image": "https://app.g24.com.ua/api/v1/files/pWwEAURxbq926wgKDhnCyvpRpuIccO3xwnJifPlL0mo4k8ssaWDcRAi7Zyn6nnZY",
+    "status": "published",
+    "published_at": "2026-12-10T00:00:00.000000Z",
+    "created_by": 1,
+    "created_at": "2026-12-02T17:56:03.000000Z",
+    "updated_at": "2026-12-03T21:44:52.000000Z",
+    "tags": [
+      {
+        "id": 37,
+        "name": "кандидати",
+        "slug": "kandidati",
+        "created_at": "2026-12-02T17:45:00.000000Z",
+        "updated_at": "2026-12-02T17:45:00.000000Z",
+        "pivot": {
+          "blog_post_id": 88,
+          "blog_tag_id": 37
+        }
+      },
+      {
+        "id": 39,
+        "name": "лендінг",
+        "slug": "lending",
+        "created_at": "2026-12-02T17:56:03.000000Z",
+        "updated_at": "2026-12-02T17:56:03.000000Z",
+        "pivot": {
+          "blog_post_id": 88,
+          "blog_tag_id": 39
+        }
+      },
+      {
+        "id": 40,
+        "name": "сайт парку",
+        "slug": "sait-parku",
+        "created_at": "2026-12-02T17:56:03.000000Z",
+        "updated_at": "2026-12-02T17:56:03.000000Z",
+        "pivot": {
+          "blog_post_id": 88,
+          "blog_tag_id": 40
+        }
+      },
+      {
+        "id": 41,
+        "name": "API",
+        "slug": "api",
+        "created_at": "2026-12-02T17:56:03.000000Z",
+        "updated_at": "2026-12-02T17:56:03.000000Z",
+        "pivot": {
+          "blog_post_id": 88,
+          "blog_tag_id": 41
+        }
+      }
+    ],
+    "translations": [
+      {
+        "id": 19,
+        "blog_post_id": 88,
+        "locale": "en",
+        "title": "Your fleet's own website that takes its data from the cabinet",
+        "excerpt": "A fleet can have its own website for drivers that takes everything from the cabinet: texts, logo, news. An application from the site instantly becomes a candidate in the cabinet and a message in the staff group. We build the site on a subdomain, or your developer connects your own site through our API.",
+        "seo_keywords": [],
+        "content": "Every fleet already had a page for drivers in the cabinet, at an address like app.g24.com.ua/p/name. It worked, but it's our address, not yours. For ads, business cards and a Facebook group, a fleet needs its own website with its own address. Now it can have one, and there's no need to maintain it separately.\n\n![Fleet website: main screen, phone and news](https://app.g24.com.ua/api/v1/files/mLLWBiQHnnmG3auM5zDdWwnlMx1Hv8G7DtUep7gWZKMY4Qoy1LWsI7x0SrnCDMNk)\n\nThe site in the pictures is in Ukrainian: it speaks the language of the fleet's drivers.\n\n## The site lives its own life, the data comes from the cabinet\n\nYou edit the texts, logo, background, benefits, driver requirements and FAQ where you always did: **Fleet → Landing page**. News and promotions are there too. The site takes all of this from the cabinet, so you don't run two separate places: add a news item about a refer-a-friend bonus, and it's on the site with the next site update.\n\nThe site itself runs separately from the cabinet, on its own server. If the cabinet becomes unavailable for a minute, visitors won't notice: the pages are already built and are served instantly.\n\n## A driver's application goes straight to work\n\nThe driver fills in their surname, first name and phone. A second later they are a candidate in the \"Drivers\" section of your cabinet, and a message with the phone number arrives in the staff Telegram group. If the person came from an ad, you see the ad campaign too, so it's clear which ads actually bring drivers.\n\n![Driver application form on the fleet's website](https://app.g24.com.ua/api/v1/files/Y56R39M42c79TptyZGoqMpfHM70O4zrJHFUsP0LtPNP0FWWuEh479BAY7yOXtxmM)\n\nThe number can be typed any way: with a leading zero or +380, with spaces or brackets. If the connection drops and the driver presses the button again, no second application appears. A repeat application from the same number doesn't create a duplicate either: the person is told the application has already been received.\n\n## Two options\n\nWe can build the site for you: on a subdomain such as dididrive.taxi.pl.ua, in the look you know from the cabinet, with your colours and logo. That's how the DiDiDrive fleet's site already works.\n\nIf you have your own site and a developer, we issue an access key, and they connect your site to the cabinet: fleet data, news and the driver application. The key covers only your fleet and can be revoked at any moment.",
+        "cover_image": "https://app.g24.com.ua/api/v1/files/Wd3KpouhJlxT0qupJDQqMV1l5lZsQGCA9GMbEREcpvsBMhhgvWR1oxUGTi7qYf3j",
+        "created_at": "2026-12-02T17:56:06.000000Z",
+        "updated_at": "2026-12-03T21:44:56.000000Z"
+      },
+      {
+        "id": 20,
+        "blog_post_id": 88,
+        "locale": "ru",
+        "title": "Свой сайт парка, который сам берёт данные из кабинета",
+        "excerpt": "У парка может быть собственный сайт для водителей, который сам берёт всё из кабинета: тексты, логотип, новости. Анкета с сайта сразу становится кандидатом в кабинете и сообщением в группе персонала. Сайт мы делаем на поддомене, или ваш разработчик подключает свой через наш API.",
+        "seo_keywords": [],
+        "content": "Страница для водителей в кабинете была у каждого парка и раньше, по адресу вроде app.g24.com.ua/p/название. Она работала, но это наш адрес, а не ваш. Для рекламы, визиток и группы в Facebook парку нужен свой сайт со своим адресом. Теперь он может быть, и вести его отдельно не придётся.\n\n![Сайт парка: главный экран, телефон и новости](https://app.g24.com.ua/api/v1/files/SVf6wy0w7lJr5zy3c7FvzslovUzPMIizcn52LuhJCvfxdXlwEUXLdp9FFLmDWoZ5)\n\nСайт на картинках на украинском: он говорит на языке водителей парка.\n\n## Сайт живёт своей жизнью, а данные берутся из кабинета\n\nТексты, логотип, фон, преимущества, требования к водителям, вопросы и ответы вы редактируете там же, где и раньше: **Парк → Лендинг**. Новости и акции тоже там. Сайт берёт всё это из кабинета, поэтому вести два отдельных места не нужно: добавили новость о бонусе за друга, и со следующим обновлением сайта она там.\n\nСам сайт работает отдельно от кабинета, на своём сервере. Если кабинет на минуту станет недоступен, посетители этого не заметят: страницы уже готовы и отдаются сразу.\n\n## Анкета водителя сразу в работу\n\nВодитель заполняет фамилию, имя и телефон. Через секунду он уже кандидат в разделе «Водители» вашего кабинета, а в Telegram-группу персонала приходит сообщение с телефоном. Если человек пришёл с рекламы, видна и рекламная кампания, так что понятно, какая реклама действительно приводит водителей.\n\n![Анкета водителя на сайте парка](https://app.g24.com.ua/api/v1/files/VV6gR20tYozBCfr0chk0E1FNwmSQnlwH14jzfGvkNhzZwkKDafuFmcb98vcMGZM8)\n\nНомер можно вводить как угодно, с нулём или с +380, с пробелами или скобками. Если связь оборвалась и водитель нажал кнопку ещё раз, второй заявки не появится. Повторная заявка с того же номера тоже не создаст дубль: человек получит ответ, что заявка уже принята.\n\n## Два варианта\n\nМожем сделать сайт мы: на поддомене вроде dididrive.taxi.pl.ua, в привычном по кабинету виде, с вашими цветами и логотипом. Так уже работает сайт парка DiDiDrive.\n\nЕсли у вас есть свой сайт и разработчик, мы выдаём ключ доступа, и он подключает ваш сайт к кабинету: данные парка, новости и анкета водителя. Ключ относится только к вашему парку, и его можно отозвать в любой момент.",
+        "cover_image": "https://app.g24.com.ua/api/v1/files/HU54jqDUxL980hnkbjOIna0AYP8txAPOD2RWnNX72KIHpe91eCljypedyaVRypJn",
+        "created_at": "2026-12-02T17:56:08.000000Z",
+        "updated_at": "2026-12-03T21:45:01.000000Z"
+      }
+    ]
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "id": 85,
+    "title": "Кнопка SOS в авто: коли телефон не дістати",
+    "slug": "vehicle-sos-button",
+    "excerpt": "Тривожна кнопка в авто тепер працює як SOS водія. Одне натискання, і парк отримує push і повідомлення в Telegram з номером авто, водієм і точкою на карті. Випадкове натискання водій скасовує сам.",
+    "seo_keywords": null,
+    "content": "Кнопка SOS у застосунку водія є давно. Але щоб нею скористатися, треба взяти телефон, розблокувати, знайти кнопку. Коли пасажир на задньому сидінні поводиться так, що краще не робити різких рухів, на це немає ні часу, ні можливості.\n\nТому ми зробили другий шлях. Маленька кнопка під панеллю, яку водій натискає не дивлячись, тепер піднімає такий самий SOS.\n\n![Тривожна кнопка в авто і SOS на телефоні парку](https://app.g24.com.ua/api/v1/files/0hzBHrsWXgyqItDYRDh2vjHo9CuhSWmTxf5C9M2ryP2O3QhMWBstWO3ViBoR6Lcw)\n\n## Як це працює\n\nКнопку під'єднують до GPS-трекера в авто. Ми перевіряли на Teltonika FMC920: кнопка сідає на сірий провід, це хвилина роботи для електрика. Коли її натискають, трекер передає тривогу на сервер, а звідти вона за кілька секунд приходить у кабінет.\n\nДалі все як із SOS від водія, тільки повідомлення інше. Усі люди парку отримують push «SOS з авто», а в Telegram-групи, де ввімкнено SOS, приходить повідомлення з номером машини і точкою на карті. Там же видно, хто зараз на цьому авто: у системі вже є призначення, тож шукати по графіку не треба.\n\nМи навмисно розвели ці два види SOS. Коли кнопку в застосунку натискає водій, це його рішення і його телефон. Коли спрацьовує кнопка в авто, телефон може лежати де завгодно, а водій може бути вже не за кермом. Диспетчер має одразу розуміти, звідки прийшов сигнал.\n\n## Якщо GPS не бачить супутників\n\nТрекер у підземному паркінгу чи між високими будинками часом не має свіжих координат. Ми не показуємо в такому разі стару точку як нову: у сигналі прямо написано, що місце приблизне, і вказано час останньої відомої точки. Краще знати, що машина була тут 12 хвилин тому, ніж їхати не туди.\n\n## Натиснули випадково\n\nБуває. Кнопка під коліном, водій зачепив її, коли сідав. Тому водій, який зараз на цьому авто, бачить у своєму застосунку вікно «SOS у вашому авто» з кнопкою «Все гаразд, скасувати». Підтвердив, і сигнал закрито.\n\nСкасування теж не тихе: усі в парку отримують повідомлення, що SOS скасував водій, з його ім'ям. Якщо щось не так, це одразу видно.\n\nСправжні сигнали закриває персонал у кабінеті, на сторінці «SOS-сигнали» в розділі «Парк». Там же історія: коли спрацювало, з якого авто чи від якого водія, хто закрив.\n\n## Що потрібно парку\n\nGPS-трекер з тривожною кнопкою, підключений до Гаража. Якщо ваші трекери працюють через наш GPS-сервер, налаштовувати нічого не треба: правило для кнопки вже діє на всіх трекерах Teltonika, новий трекер підхоплюється сам протягом 10 хвилин. Свій сервер Traccar теж підходить, якщо трекер на ньому піднімає тривогу SOS.\n\nУ Telegram-групі, куди мають приходити сигнали, має бути ввімкнено SOS. Push персоналу приходить і без цього, у новій версії застосунку.\n\nКнопка коштує копійки, а в ситуації, коли телефон не дістати, вона може бути єдиним способом покликати допомогу.",
+    "cover_image": "https://app.g24.com.ua/api/v1/files/L1Qt8Eg808xrmrWGCBA5WDL7mKEj5O6UlYnymsvUwev8uc62NehXuqoLjGYVX7nN",
+    "status": "published",
+    "published_at": "2026-12-04T00:00:00.000000Z",
+    "created_by": 1,
+    "created_at": "2026-11-23T17:24:43.000000Z",
+    "updated_at": "2026-12-03T21:45:20.000000Z",
+    "tags": [
+      {
+        "id": 5,
+        "name": "безпека",
+        "slug": "bezpeka",
+        "created_at": "2026-08-11T17:01:15.000000Z",
+        "updated_at": "2026-08-11T17:01:15.000000Z",
+        "pivot": {
+          "blog_post_id": 85,
+          "blog_tag_id": 5
+        }
+      },
+      {
+        "id": 27,
+        "name": "Telegram",
+        "slug": "telegram",
+        "created_at": "2026-11-18T21:15:05.000000Z",
+        "updated_at": "2026-11-18T21:15:05.000000Z",
+        "pivot": {
+          "blog_post_id": 85,
+          "blog_tag_id": 27
+        }
+      },
+      {
+        "id": 29,
+        "name": "трекери",
+        "slug": "trekeri",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 85,
+          "blog_tag_id": 29
+        }
+      },
+      {
+        "id": 30,
+        "name": "GPS",
+        "slug": "gps",
+        "created_at": "2026-11-22T09:33:08.000000Z",
+        "updated_at": "2026-11-22T09:33:08.000000Z",
+        "pivot": {
+          "blog_post_id": 85,
+          "blog_tag_id": 30
+        }
+      },
+      {
+        "id": 35,
+        "name": "SOS",
+        "slug": "sos",
+        "created_at": "2026-11-23T17:24:43.000000Z",
+        "updated_at": "2026-11-23T17:24:43.000000Z",
+        "pivot": {
+          "blog_post_id": 85,
+          "blog_tag_id": 35
+        }
+      }
+    ],
+    "translations": [
+      {
+        "id": 13,
+        "blog_post_id": 85,
+        "locale": "en",
+        "title": "SOS button in the car: when you can't reach your phone",
+        "excerpt": "A panic button in the car now works just like the driver's SOS. One press, and the park gets a push and a Telegram message with the plate number, the driver and a point on the map. If it was pressed by accident, the driver cancels it.",
+        "seo_keywords": [],
+        "content": "The SOS button in the driver app has been there for a long time. But to use it, you have to pick up the phone, unlock it and find the button. When a passenger in the back seat behaves in a way that makes sudden moves a bad idea, there is neither time nor a chance to do that.\n\nSo we built a second way. A small button under the dashboard, which the driver presses without looking, now raises the same SOS.\n\n![Panic button in the car and SOS on the park's phone](https://app.g24.com.ua/api/v1/files/ql30VW0tBegUE6BIFRoIYADljNaxtOfYzf2Aehnh2SZnFr50AWJKZHTeyOXJW90N)\n\n## How it works\n\nThe button is wired to the GPS tracker in the car. We tested it on a Teltonika FMC920: the button goes on the grey wire, a minute of work for an electrician. When it is pressed, the tracker sends an alarm to the server, and from there it reaches the cabinet within seconds.\n\nFrom then on it works like an SOS from the driver, only the message is different. Everyone in the park gets an SOS push saying it came from the car, and Telegram groups with SOS turned on get a message with the plate number and a point on the map. It also shows who is on this car right now: the system already knows the assignment, so nobody has to dig through the schedule.\n\nWe kept the two kinds of SOS apart on purpose. When the driver presses the button in the app, it is their decision and their phone. When the button in the car fires, the phone may be anywhere, and the driver may no longer be behind the wheel. The dispatcher needs to see at once where the signal came from.\n\n## When GPS can't see satellites\n\nA tracker in an underground garage or between tall buildings sometimes has no fresh position. In that case we don't pass an old point off as a new one: the signal says plainly that the location is approximate and shows the time of the last known point. Better to know the car was here 12 minutes ago than to drive to the wrong place.\n\n## Pressed by accident\n\nIt happens. The button is near the knee, and the driver caught it while getting in. That's why the driver who is on this car right now sees a \"SOS in your vehicle\" window in their app with an \"All good, cancel\" button. Confirm, and the signal is closed.\n\nCancelling isn't silent either: everyone in the park gets a message that the driver cancelled the SOS, with their name. If something is off, it shows right away.\n\nReal signals are closed by staff in the cabinet, on the \"SOS signals\" page in the \"Fleet\" section. The history is there too: when it fired, from which car or which driver, and who closed it.\n\n## What the park needs\n\nA GPS tracker with a panic button connected to Garage24. If your trackers work through our GPS server, there is nothing to set up: the button rule already applies to all Teltonika trackers, and a new tracker is picked up on its own within 10 minutes. Your own Traccar server works too, as long as the tracker raises an SOS alarm on it.\n\nThe Telegram group that should receive the signals needs SOS turned on. Staff get the push even without that, in the new version of the app.\n\nThe button costs next to nothing, and when you can't reach your phone, it may be the only way to call for help.",
+        "cover_image": "https://app.g24.com.ua/api/v1/files/RkkL7UyxOzLypg5RQ8nATBAeagatLnCJXnHVqARNZNzcRdBo3mBjfkFLJyBl1Sro",
+        "created_at": "2026-11-23T17:24:44.000000Z",
+        "updated_at": "2026-12-03T21:45:24.000000Z"
+      },
+      {
+        "id": 14,
+        "blog_post_id": 85,
+        "locale": "ru",
+        "title": "Кнопка SOS в авто: когда телефон не достать",
+        "excerpt": "Тревожная кнопка в авто теперь работает как SOS водителя. Одно нажатие, и парк получает push и сообщение в Telegram с номером авто, водителем и точкой на карте. Случайное нажатие водитель отменяет сам.",
+        "seo_keywords": [],
+        "content": "Кнопка SOS в приложении водителя есть давно. Но чтобы ею воспользоваться, нужно взять телефон, разблокировать, найти кнопку. Когда пассажир на заднем сиденье ведёт себя так, что лучше не делать резких движений, на это нет ни времени, ни возможности.\n\nПоэтому мы сделали второй путь. Маленькая кнопка под панелью, которую водитель нажимает не глядя, теперь поднимает такой же SOS.\n\n![Тревожная кнопка в авто и SOS на телефоне парка](https://app.g24.com.ua/api/v1/files/iFDymEVLwOgHvbR2QnPcmqQxF7zcQuQz5SyBFZ8e9SbwsfJSCxhDoPCoCIOGELkh)\n\n## Как это работает\n\nКнопку подключают к GPS-трекеру в авто. Мы проверяли на Teltonika FMC920: кнопка садится на серый провод, это минута работы для электрика. Когда её нажимают, трекер передаёт тревогу на сервер, а оттуда она за несколько секунд приходит в кабинет.\n\nДальше всё как с SOS от водителя, только сообщение другое. Все люди парка получают push о SOS из авто, а в Telegram-группы, где включён SOS, приходит сообщение с номером машины и точкой на карте. Там же видно, кто сейчас на этом авто: в системе уже есть назначение, так что искать по графику не нужно.\n\nМы намеренно развели эти два вида SOS. Когда кнопку в приложении нажимает водитель, это его решение и его телефон. Когда срабатывает кнопка в авто, телефон может лежать где угодно, а водитель может быть уже не за рулём. Диспетчер должен сразу понимать, откуда пришёл сигнал.\n\n## Если GPS не видит спутников\n\nТрекер в подземном паркинге или между высокими домами иногда не имеет свежих координат. Мы не показываем в таком случае старую точку как новую: в сигнале прямо написано, что место приблизительное, и указано время последней известной точки. Лучше знать, что машина была здесь 12 минут назад, чем ехать не туда.\n\n## Нажали случайно\n\nБывает. Кнопка под коленом, водитель задел её, когда садился. Поэтому водитель, который сейчас на этом авто, видит в своём приложении окно «SOS в вашем авто» с кнопкой «Всё в порядке, отменить». Подтвердил, и сигнал закрыт.\n\nОтмена тоже не тихая: все в парке получают сообщение, что SOS отменил водитель, с его именем. Если что-то не так, это сразу видно.\n\nНастоящие сигналы закрывает персонал в кабинете, на странице «SOS-сигналы» в разделе «Парк». Там же история: когда сработало, с какого авто или от какого водителя, кто закрыл.\n\n## Что нужно парку\n\nGPS-трекер с тревожной кнопкой, подключённый к Гаражу. Если ваши трекеры работают через наш GPS-сервер, настраивать ничего не нужно: правило для кнопки уже действует на всех трекерах Teltonika, новый трекер подхватывается сам в течение 10 минут. Свой сервер Traccar тоже подходит, если трекер на нём поднимает тревогу SOS.\n\nВ Telegram-группе, куда должны приходить сигналы, должен быть включён SOS. Push персоналу приходит и без этого, в новой версии приложения.\n\nКнопка стоит копейки, а в ситуации, когда телефон не достать, она может быть единственным способом позвать помощь.",
+        "cover_image": "https://app.g24.com.ua/api/v1/files/XPnuDfNjwEXP0IiXn9FQdVLxlux8X0e5w10WsN1sqwyctmakxcbnH2WViffvfgJh",
+        "created_at": "2026-11-23T17:24:46.000000Z",
+        "updated_at": "2026-12-03T21:45:27.000000Z"
+      }
+    ]
+  }
+]

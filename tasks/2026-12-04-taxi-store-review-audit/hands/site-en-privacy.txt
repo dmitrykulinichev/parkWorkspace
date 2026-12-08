@@ -1,0 +1,100 @@
+Taxi Garage Privacy Policy — Taxi Garage
+Taxi Garage
+Riders
+Drivers
+Coverage
+FAQ
+Support
+◐
+System
+☀︎
+Light
+☾
+Dark
+🌐
+EN
+▾
+Українська
+English
+✓
+Русский
+Taxi Garage Privacy Policy
+Last updated: 29.11.2026
+This Policy covers the
+Taxi Garage
+app for passengers (Android and iOS, the “App”), where you find a free taxi
+driver nearby — self-employed or from a fleet. The App is provided by the Taxi Garage service (“we”). Terms of use —
+Taxi Garage Terms of Use
+.
+1. Data we collect
+Phone number
+— to sign in: the SMS code is sent to it and we find your account by it.
+Name
+(optional) — so the driver knows how to address you.
+Location
+— only with your permission and only while the App is open: to find your pickup address and show you on
+the map. We do not collect it in the background.
+Trips
+: pickup and destination addresses, route, fare, time and status of the trip, driver and car, your comment
+for the driver, your trip rating.
+“My places”
+(“Home”, “Work” and recent) — if you saved them.
+Technical data
+: language, device model, system and App versions, a token for trip push notifications.
+Your feedback from the App
+(“Write to the developers”): the text, the screen it was sent from, the App version
+and device state (network, battery, etc.).
+Crash reports
+: the error description, device state and the internal account number (without phone or name).
+We do not collect bank card data and do not accept payments: you pay the driver for the trip on the spot — in cash, by
+card or via a terminal, whatever the driver accepts.
+2. Why
+Signing in to your account and protecting it.
+Your order: showing the fare, finding a driver, passing them your pickup address, name and phone, showing you the
+driver, the car and its movement on the map.
+Trip notifications: the driver accepted the order, arrived, the trip is completed.
+Trip history in the App, handling your requests, fixing errors.
+We do not sell your data and do not use it for advertising.
+3. Who else sees the data
+The driver
+who accepted the order — only what the trip needs: name, phone, addresses, comment.
+The fleet
+the driver drives for (if not self-employed) — data of the trip they completed (transport records).
+Google Firebase
+(Google LLC) — the SMS code at sign-in, push notifications, crash reports.
+Google Maps Platform
+(Google LLC) — the map, address search, routes.
+4. Storage and protection
+Data is stored on our servers and travels between the App and the server only over an encrypted connection (HTTPS).
+Only people who need it to run the service have access. Account data is kept as long as the account exists.
+5. Deleting your account
+In the App:
+Profile → Delete account
+. Your phone number, name and “My places” are erased immediately, and all
+sign-ins (and push notifications) on your devices stop. Records of completed trips remain without your personal data —
+for the carrier’s accounting. Without the App —
+Delete your Taxi Garage account
+.
+6. Your rights
+Write to us and we will tell you what data about you is stored, correct it or delete it.
+7. Contacts
+info@taxi.pl.ua
+· Telegram:
+@taxiGarageBot
+Taxi Garage
+Taxi in Poltava: we find a free driver near you
+Riders
+How it works
+Questions and answers
+App Store
+Google Play
+Drivers and fleets
+Carrying passengers in Poltava?
+info@taxi.pl.ua
+Telegram
+Documents
+Privacy policy
+Terms of use
+Delete account
+© 2026 Taxi Garage · Made in Ukraine 🇺🇦
+LINKS: /apple-touch-icon.png /en /en#coverage /en#drivers /en#faq /en#riders /en#support /en/delete-account /en/privacy /en/terms /favicon-32.png /favicon.ico /favicon.svg /privacy /ru/privacy https://apps.apple.com/ua/app/id6823612741 https://play.google.com/store/apps/details?id=ua.com.g24.taxi https://t.me/taxiGarageBot https://taxi.pl.ua/en/privacy https://taxi.pl.ua/privacy https://taxi.pl.ua/ru/privacy mailto:info@taxi.pl.ua mailto:info@taxi.pl.ua?subject=Taxi%20Garage

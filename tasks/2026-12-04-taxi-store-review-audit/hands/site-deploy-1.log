@@ -1,0 +1,39 @@
+
+> build
+> astro build
+
+21:35:36 [content] Syncing content
+21:35:36 [content] Synced content
+21:35:36 [types] Generated 1.28s
+21:35:36 [build] output: "static"
+21:35:36 [build] mode: "static"
+21:35:36 [build] directory: /Users/dmytro/Rep/park/taxi-garage-site/dist/
+21:35:36 [build] Collecting build info...
+21:35:36 [build] ✓ Completed in 1.29s.
+21:35:36 [build] Building static entrypoints...
+21:35:38 [vite] ✓ built in 1.20s
+21:35:38 [build] ✓ Completed in 1.24s.
+
+ generating static routes 
+21:35:38 ▶ src/pages/404.astro
+21:35:38   └─ /404.html (+6ms) 
+21:35:38 ▶ src/pages/[...lang]/index.astro
+21:35:38   ├─ /index.html (+4ms) 
+21:35:38   ├─ /en.html (+5ms) 
+21:35:38   └─ /ru.html (+4ms) 
+21:35:38 ▶ src/pages/[...lang]/[page].astro
+21:35:38   ├─ /delete-account.html (+3ms) 
+21:35:38   ├─ /en/privacy.html (+3ms) 
+21:35:38   ├─ /en/delete-account.html (+4ms) 
+21:35:38   ├─ /ru/delete-account.html (+4ms) 
+21:35:38   ├─ /ru/privacy.html (+4ms) 
+21:35:38   ├─ /privacy.html (+4ms) 
+21:35:38   ├─ /en/terms.html (+3ms) 
+21:35:38   ├─ /ru/terms.html (+4ms) 
+21:35:38   └─ /terms.html (+4ms) 
+21:35:38 ✓ Completed in 71ms.
+
+21:35:38 [build] 13 page(s) built in 2.63s
+21:35:38 [build] Complete!
+current → 20261204-193538
+https://taxi.pl.ua → 200

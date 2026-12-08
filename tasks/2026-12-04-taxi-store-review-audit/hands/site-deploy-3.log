@@ -1,0 +1,45 @@
+
+> build
+> astro build
+
+11:11:33 [content] Syncing content
+11:11:33 [WARN] [glob-loader] Duplicate id "ru/delete-account" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/ru/delete-account.md. Later items with the same id will overwrite earlier ones.
+11:11:33 [WARN] [glob-loader] Duplicate id "uk/delete-account" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/uk/delete-account.md. Later items with the same id will overwrite earlier ones.
+11:11:33 [WARN] [glob-loader] Duplicate id "ru/privacy" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/ru/privacy.md. Later items with the same id will overwrite earlier ones.
+11:11:33 [WARN] [glob-loader] Duplicate id "uk/privacy" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/uk/privacy.md. Later items with the same id will overwrite earlier ones.
+11:11:33 [WARN] [glob-loader] Duplicate id "en/delete-account" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/en/delete-account.md. Later items with the same id will overwrite earlier ones.
+11:11:33 [WARN] [glob-loader] Duplicate id "en/privacy" found in /Users/dmytro/Rep/park/taxi-garage-site/src/content/pages/en/privacy.md. Later items with the same id will overwrite earlier ones.
+11:11:33 [content] Synced content
+11:11:33 [types] Generated 380ms
+11:11:33 [build] output: "static"
+11:11:33 [build] mode: "static"
+11:11:33 [build] directory: /Users/dmytro/Rep/park/taxi-garage-site/dist/
+11:11:33 [build] Collecting build info...
+11:11:33 [build] ✓ Completed in 387ms.
+11:11:33 [build] Building static entrypoints...
+11:11:33 [vite] ✓ built in 419ms
+11:11:33 [build] ✓ Completed in 439ms.
+
+ generating static routes 
+11:11:33 ▶ src/pages/404.astro
+11:11:33   └─ /404.html (+4ms) 
+11:11:33 ▶ src/pages/[...lang]/index.astro
+11:11:33   ├─ /index.html (+2ms) 
+11:11:33   ├─ /en.html (+1ms) 
+11:11:33   └─ /ru.html (+1ms) 
+11:11:33 ▶ src/pages/[...lang]/[page].astro
+11:11:33   ├─ /delete-account.html (+1ms) 
+11:11:33   ├─ /en/privacy.html (+1ms) 
+11:11:33   ├─ /en/delete-account.html (+1ms) 
+11:11:33   ├─ /ru/delete-account.html (+1ms) 
+11:11:33   ├─ /ru/privacy.html (+1ms) 
+11:11:33   ├─ /privacy.html (+1ms) 
+11:11:33   ├─ /en/terms.html (+1ms) 
+11:11:33   ├─ /ru/terms.html (+1ms) 
+11:11:33   └─ /terms.html (+1ms) 
+11:11:33 ✓ Completed in 23ms.
+
+11:11:33 [build] 13 page(s) built in 856ms
+11:11:33 [build] Complete!
+current → 20261205-091133
+https://taxi.pl.ua → 200
