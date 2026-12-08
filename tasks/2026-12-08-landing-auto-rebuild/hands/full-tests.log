@@ -1,0 +1,6 @@
+
+/var/www/html/app/Services/ManualTripService.php:223
+/var/www/html/tests/Unit/ManualTripServiceTest.php:182
+
+ERRORS!
+Tests: 707, Assertions: 5292, Errors: 1.

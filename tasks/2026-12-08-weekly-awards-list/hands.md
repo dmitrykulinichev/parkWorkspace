@@ -1,0 +1,2 @@
+- 2026-12-08 artisan test --filter=WeeklyAwardsTest → 2 OK; без виправлення новий тест FAIL; набір WeeklyAwards|Driver|TopEarnings|Subscription → 275 OK.
+- 2026-12-08 браузер: прод /drivers (Київ) — іконки є; 3 кадри → hands/kyiv-drivers-list-awards.jpg, kyiv-driver-card-awards.jpg, kyiv-telegram-weekly-top.jpg

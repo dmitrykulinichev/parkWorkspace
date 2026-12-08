@@ -1,0 +1,2 @@
+- 2026-12-09 artisan test Landing* → 32 OK; phpunit повний (1G) → 707, 1 error ManualTripServiceTest (дата) → hands/full-tests.log; console.sh --run 26 → відмовлено auto mode
+- 2026-12-09 наскрізний тест (браузер кабінету: POST/toggle/DELETE новини id 11 у парку 15) + journalctl park-landing-build → built/unchanged як очікувано

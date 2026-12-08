@@ -1,0 +1,2 @@
+- 2026-12-08 npm run build → 13 сторінок OK; preview :4322 — блоку немає
+- 2026-12-08 npm run build OK; preview — hero, «Автопаркам», «Зворотний зв’язок» перевірено; deploy — відмовлено auto mode

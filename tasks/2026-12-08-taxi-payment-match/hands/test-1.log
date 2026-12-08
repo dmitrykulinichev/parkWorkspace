@@ -1,0 +1,275 @@
+
+ RUN  v5.1.0 /Users/dmytro/Rep/park/taxiRealtime/core/apps/api
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+Datasource "db": PostgreSQL database "taxi_test", schema "public" at "localhost:5432"
+
+22 migrations found in prisma/migrations
+
+Applying migration `20261208205527_payment_match`
+
+The following migration(s) have been applied:
+
+migrations/
+  └─ 20261208205527_payment_match/
+    └─ migration.sql
+
+All migrations have been successfully applied.
+ ❯ test/driver-flow.test.ts (29 tests | 7 failed) 5411ms
+   × уся поїздка й правила переходів 164ms
+   × оплата — після завершення, лише своє; змінити можна 168ms
+   × історія водія: фільтр, підсумок, словники 167ms
+   × обидві сторони оцінюють один раз і бачать рейтинг одна одної 169ms
+   × правила оцінки 194ms
+   × push клієнту на кожен крок, його мовою; один слот на замовлення 306ms
+   × повна поїздка тестувальника з ботом: «застосунок» бота робить ті самі кроки, що людина 177ms
+[31m[Nest] 8140  - [39m12/08/2026, 10:58:29 PM [31m  ERROR[39m [38;5;3m[taxi] [39m[31mgoogle autocomplete failed: 500 boom[39m
+[31m[Nest] 8140  - [39m12/08/2026, 10:58:29 PM [31m  ERROR[39m [38;5;3m[taxi] [39m[31mgoogle geocode failed: REQUEST_DENIED [39m
+[1m[Nest] 8140  - [0m12/08/2026, 10:58:29 PM [1m  FATAL[0m [38;5;3m[taxi] [39m[1mTAXI_GOOGLE_MAPS_KEY is not configured[0m
+ ❯ test/client-auth.test.ts (17 tests | 1 failed) 1472ms
+   ❯ вхід (6)
+     × перший вхід створює клієнта; у базі лише хеш токена 246ms
+[31m[Nest] 8444  - [39m12/08/2026, 10:58:49 PM [31m  ERROR[39m [38;5;3m[taxi] [39m[31mgoogle route failed: 500 boom[39m
+ ❯ test/online-rules.test.ts (3 tests | 1 failed) 1260ms
+   × хто везе клієнта — довозить; з лінії — після поїздки 437ms
+ ❯ test/client-orders.test.ts (7 tests | 1 failed) 1031ms
+   × створення — 201 і замовлення у формі контракту 315ms
+ ❯ test/realtime.test.ts (5 tests | 1 failed) 5866ms
+   × кроки замовлення доходять обом сторонам наживо, у форматі HTTP 5118ms
+[33m[Nest] 8825  - [39m12/08/2026, 10:59:16 PM [33m   WARN[39m [38;5;3m[taxi] [39m[33mclient push failed: 404 dead=true {"error":{"status":"NOT_FOUND","details":[{"errorCode":"UNREGISTERED"}]}}[39m
+[33m[Nest] 8825  - [39m12/08/2026, 10:59:16 PM [33m   WARN[39m [38;5;3m[taxi] [39m[33mclient push failed: 429 dead=false quota[39m
+[31m[Nest] 8825  - [39m12/08/2026, 10:59:16 PM [31m  ERROR[39m [38;5;3m[taxi] [39m[31mclient push unreachable: файл TAXI_FCM_CREDENTIALS_FILE не знайдено[39m
+[31m[Nest] 8826  - [39m12/08/2026, 10:59:16 PM [31m  ERROR[39m [38;5;3m[taxi] [39m[31mpush failed: Error: boom
+    at send (/Users/dmytro/Rep/park/taxiRealtime/core/apps/api/test/push-outbox.test.ts:17:13)
+    at PushOutbox.run (/Users/dmytro/Rep/park/taxiRealtime/core/apps/api/src/infra/push/push-outbox.ts:42:15)
+    at flush (/Users/dmytro/Rep/park/taxiRealtime/core/apps/api/src/infra/push/push-outbox.ts:26:40)
+    at Response.<anonymous> (/Users/dmytro/Rep/park/taxiRealtime/core/apps/api/src/infra/push/push-outbox.interceptor.ts:15:43)
+    at Response.wrapper (node:events:639:12)
+    at Response.emit (node:events:526:24)
+    at Response.end (/Users/dmytro/Rep/park/taxiRealtime/core/node_modules/light-my-request/lib/response.js:129:8)
+    at writePayload (/Users/dmytro/Rep/park/taxiRealtime/core/node_modules/fastify/lib/reply.js:723:11)
+    at onSendEnd (/Users/dmytro/Rep/park/taxiRealtime/core/node_modules/fastify/lib/reply.js:711:3)
+    at wrapOnSendEnd (/Users/dmytro/Rep/park/taxiRealtime/core/node_modules/fastify/lib/reply.js:583:5)[39m
+[33m[Nest] 8847  - [39m12/08/2026, 10:59:17 PM [33m   WARN[39m [38;5;3m[taxi] [39m[33mfirebase token of another project: iss=https://securetoken.google.com/test-project aud=other[39m
+[33m[Nest] 8847  - [39m12/08/2026, 10:59:17 PM [33m   WARN[39m [38;5;3m[taxi] [39m[33mfirebase token of another project: iss=https://securetoken.google.com/other aud=test-project[39m
+[33m[Nest] 8847  - [39m12/08/2026, 10:59:17 PM [33m   WARN[39m [38;5;3m[taxi] [39m[33mfirebase token rejected: "exp" claim timestamp check failed[39m
+[33m[Nest] 8847  - [39m12/08/2026, 10:59:17 PM [33m   WARN[39m [38;5;3m[taxi] [39m[33mfirebase token rejected: Invalid Compact JWS[39m
+[33m[Nest] 8847  - [39m12/08/2026, 10:59:17 PM [33m   WARN[39m [38;5;3m[taxi] [39m[33mfirebase token rejected: iat in the future[39m
+[1m[Nest] 8847  - [0m12/08/2026, 10:59:17 PM [1m  FATAL[0m [38;5;3m[taxi] [39m[1mTAXI_FIREBASE_PROJECT_ID is not configured[0m
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 11 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/client-auth.test.ts > вхід > перший вхід створює клієнта; у базі лише хеш токена
+AssertionError: expected { id: 1, phone: '+380501234567', …(2) } to deeply equal { id: 1, phone: '+380501234567', …(1) }
+
+- Expected
++ Received
+
+  {
+    "id": 1,
+    "name": null,
++   "payment_methods": [
++     "cash",
++     "card",
++     "terminal",
++   ],
+    "phone": "+380501234567",
+  }
+
+ ❯ test/client-auth.test.ts:53:25
+     51|     const body = await login();
+     52|     expect(body.is_new).toBe(true);
+     53|     expect(body.client).toEqual({ id: body.client.id, phone: PHONE, na…
+       |                         ^
+     54|     expect(body.token).toHaveLength(64);
+     55|     expect(await prisma.taxiClient.count()).toBe(1);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/11]⎯
+
+ FAIL  test/client-orders.test.ts > створення — 201 і замовлення у формі контракту
+AssertionError: expected [ 'id', 'status', 'from', 'to', …(21) ] to deeply equal [ 'id', 'status', 'from', 'to', …(18) ]
+
+- Expected
++ Received
+
+@@ -19,6 +19,9 @@
+    "driver",
+    "rated",
+    "vehicle",
+    "location_ticket",
+    "demo",
++   "accepted_payments",
++   "drivers_offered",
++   "confirm_expires_at",
+  ]
+
+ ❯ test/client-orders.test.ts:51:29
+     49|   expect(res.statusCode).toBe(201);
+     50|   const body = res.json().order;
+     51|   expect(Object.keys(body)).toEqual([
+       |                             ^
+     52|     'id',
+     53|     'status',
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/11]⎯
+
+ FAIL  test/driver-flow.test.ts > уся поїздка й правила переходів
+TypeError: Cannot read properties of undefined (reading 'status')
+ ❯ test/driver-flow.test.ts:151:67
+    149|   let res = await driver(1, 'POST', `${base}/complete`);
+    150|   expect([res.statusCode, res.json().code, res.json().status]).toEqual…
+    151|   expect((await driver(1, 'POST', `${base}/arrived`)).json().order.sta…
+       |                                                                   ^
+    152|   expect((await driver(1, 'POST', `${base}/arrived`)).statusCode).toBe…
+    153|   expect((await driver(2, 'POST', `${base}/start`)).statusCode).toBe(4…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/11]⎯
+
+ FAIL  test/driver-flow.test.ts > оплата — після завершення, лише своє; змінити можна
+TypeError: Cannot read properties of undefined (reading 'payment_method')
+ ❯ test/driver-flow.test.ts:221:68
+    219|   await driver(1, 'POST', `${base}/arrived`);
+    220|   await driver(1, 'POST', `${base}/start`);
+    221|   expect((await driver(1, 'POST', `${base}/complete`)).json().order.pa…
+       |                                                                    ^
+    222|
+    223|   expect((await driver(1, 'POST', `${base}/payment`, { method: 'bitcoi…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/11]⎯
+
+ FAIL  test/driver-flow.test.ts > історія водія: фільтр, підсумок, словники
+TypeError: Cannot read properties of undefined (reading 'id')
+ ❯ test/driver-flow.test.ts:312:27
+    310|
+    311|   const history = (await driver(1, 'GET', '/orders?result=completed'))…
+    312|   expect([history.data[0].id, history.meta.total]).toEqual([orderId, 1…
+       |                           ^
+    313|   expect(history.data[0]).toMatchObject({
+    314|     client: { name: null },
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/11]⎯
+
+ FAIL  test/driver-flow.test.ts > обидві сторони оцінюють один раз і бачать рейтинг одна одної
+AssertionError: expected 409 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 409
+
+ ❯ completedOrder test/driver-flow.test.ts:359:85
+    357|   await driver(userId, 'POST', `/offers/${await offerOf(userId)}/accep…
+    358|   for (const step of ['arrived', 'start', 'complete']) {
+    359|     expect((await driver(userId, 'POST', `/orders/${orderId}/${step}`)…
+       |                                                                                     ^
+    360|   }
+    361|   return orderId;
+ ❯ test/driver-flow.test.ts:365:19
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/11]⎯
+
+ FAIL  test/driver-flow.test.ts > правила оцінки
+AssertionError: expected 409 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 409
+
+ ❯ completedOrder test/driver-flow.test.ts:359:85
+    357|   await driver(userId, 'POST', `/offers/${await offerOf(userId)}/accep…
+    358|   for (const step of ['arrived', 'start', 'complete']) {
+    359|     expect((await driver(userId, 'POST', `/orders/${orderId}/${step}`)…
+       |                                                                                     ^
+    360|   }
+    361|   return orderId;
+ ❯ test/driver-flow.test.ts:401:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/11]⎯
+
+ FAIL  test/driver-flow.test.ts > push клієнту на кожен крок, його мовою; один слот на замовлення
+AssertionError: expected [ 'accepted' ] to deeply equal [ 'accepted', 'arrived', …(2) ]
+
+- Expected
++ Received
+
+  [
+    "accepted",
+-   "arrived",
+-   "in_progress",
+-   "completed",
+  ]
+
+ ❯ test/driver-flow.test.ts:442:33
+    440|   await settle();
+    441|
+    442|   expect(clientPush.statuses()).toEqual(['accepted', 'arrived', 'in_pr…
+       |                                 ^
+    443|   const [first] = clientPush.sent;
+    444|   expect(first!.token).toBe('device-1');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/11]⎯
+
+ FAIL  test/driver-flow.test.ts > повна поїздка тестувальника з ботом: «застосунок» бота робить ті самі кроки, що людина
+AssertionError: expected 'accepted' to be 'arrived' // Object.is equality
+
+Expected: "arrived"
+Received: "accepted"
+
+ ❯ test/driver-flow.test.ts:597:73
+    595|
+    596|   await bots.tick(at(BOT_DELAYS.accept + BOT_DELAYS.arrive + 2));
+    597|   expect((await asClient('GET', '/orders/active')).json().order.status…
+       |                                                                         ^
+    598|   await bots.tick(at(BOT_DELAYS.accept + BOT_DELAYS.arrive + BOT_DELAY…
+    599|   expect((await asClient('GET', '/orders/active')).json().order.status…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/11]⎯
+
+ FAIL  test/online-rules.test.ts > хто везе клієнта — довозить; з лінії — після поїздки
+AssertionError: expected { online: true, …(5) } to match object { online: false, …(1) }
+(27 matching properties omitted from actual)
+
+- Expected
++ Received
+
+  {
+-   "offline_reason": "park_paused",
+-   "online": false,
++   "offline_reason": null,
++   "online": true,
+  }
+
+ ❯ test/online-rules.test.ts:104:26
+    102|
+    103|   for (const step of ['arrived', 'start', 'complete']) await driver(1,…
+    104|   expect(await state(1)).toMatchObject({ online: false, offline_reason…
+       |                          ^
+    105| });
+    106|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/11]⎯
+
+ FAIL  test/realtime.test.ts > кроки замовлення доходять обом сторонам наживо, у форматі HTTP
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ test/realtime.test.ts:94:1
+     92| });
+     93|
+     94| test('кроки замовлення доходять обом сторонам наживо, у форматі HTTP',…
+       | ^
+     95|   await driver(1, 'PUT', '/presence', { online: true });
+     96|   const me = await connect({ type: 'auth', role: 'client', token: clie…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/11]⎯
+
+
+ Test Files  5 failed | 36 passed (41)
+      Tests  11 failed | 210 passed (221)
+   Start at  22:58:19
+   Duration  58.76s (tests 73%, import 26%, transform 1%)
+
