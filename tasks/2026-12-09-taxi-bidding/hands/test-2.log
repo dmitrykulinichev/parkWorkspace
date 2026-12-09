@@ -1,0 +1,60 @@
+
+ RUN  v5.1.0 /Users/dmytro/Rep/park/taxiRealtime/core/apps/api
+
+Loaded Prisma config from prisma.config.ts.
+
+Prisma schema loaded from prisma/schema.prisma.
+Datasource "db": PostgreSQL database "taxi_test", schema "public" at "localhost:5432"
+
+23 migrations found in prisma/migrations
+
+
+No pending migrations to apply.
+ ❯ test/driver-flow.test.ts (31 tests | 2 failed) 6500ms
+   × push клієнту на кожен крок, його мовою; один слот на замовлення 284ms
+   × повна поїздка тестувальника з ботом: «застосунок» бота робить ті самі кроки, що людина 153ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/driver-flow.test.ts > push клієнту на кожен крок, його мовою; один слот на замовлення
+AssertionError: expected [ 'searching', 'accepted', …(3) ] to deeply equal [ 'accepted', 'arrived', …(2) ]
+
+- Expected
++ Received
+
+  [
++   "searching",
+    "accepted",
+    "arrived",
+    "in_progress",
+    "completed",
+  ]
+
+ ❯ test/driver-flow.test.ts:456:33
+    454|   await settle();
+    455|
+    456|   expect(clientPush.statuses()).toEqual(['accepted', 'arrived', 'in_pr…
+       |                                 ^
+    457|   const [first] = clientPush.sent;
+    458|   expect(first!.token).toBe('device-1');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  test/driver-flow.test.ts > повна поїздка тестувальника з ботом: «застосунок» бота робить ті самі кроки, що людина
+TypeError: Cannot read properties of null (reading 'name')
+ ❯ test/driver-flow.test.ts:610:36
+    608|   await bots.tick(at(BOT_DELAYS.accept + 1));
+    609|   let seen = (await asClient('GET', '/orders/active')).json().order;
+    610|   expect([seen.status, seen.driver.name, seen.vehicle.license_plate]).…
+       |                                    ^
+    611|   await confirm(orderId);
+    612|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 29 passed (31)
+   Start at  09:44:19
+   Duration  8.24s (tests 89%, import 8%, transform 3%)
+

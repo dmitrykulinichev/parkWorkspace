@@ -1,0 +1,14 @@
+# Руки
+- 09.12 vitest ядра після переходу на торг → 23 падіння (очікувані: прийняття = пропозиція) → hands/test-1.log
+- 09.12 vitest після правки тестів + 5 нових тестів ринку → 228/228 → hands/test-4.log
+- 09.12 npm run check (core) → exit 0 → hands/check-1.log
+- 09.12 SaaS: php artisan test tests/Integrations/TaxiGarage → 19/19; esbuild синтаксис сторінки й i18n → ок; локальна міграція
+- 09.12 taxiMobile: test + assembleDebug → exit 0 → hands/taxiMobile-build-1.log
+- 09.12 kmp: test + assembleDebug → exit 0 (sh gradlew) → hands/kmp-build-1.log
+- 09.12 vitest після міграції existing_parks_fixed → 228/228 → hands/test-5.log
+- 09.12 прод: ядро (/choose 401, /confirm 404) і SaaS (/connection/pricing 401) — задеплоєно користувачем
+- 09.12 taxiMobile 0.6.0 (26) і kmp 2.0.42 (240) Android → internal → PRODUCTION, ок → hands/*-publish-android-*.log
+- 09.12 iOS обох → TestFlight (у фоні) → hands/*-release-ios-*.log
+- 09.12 core check після тарифу подачі й рекомендованої ціни → exit 0, 230 тестів → hands/check-3.log
+- 09.12 kmp з рекомендованою ціною: test + assembleDebug → exit 0 → hands/kmp-build-2.log
+- 09.12 SaaS тариф: artisan test TaxiGarage → 19/19; esbuild ок; локальна міграція tariff — Ran
