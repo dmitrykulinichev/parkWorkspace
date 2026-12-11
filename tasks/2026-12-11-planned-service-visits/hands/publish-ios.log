@@ -1,0 +1,28 @@
+Що нового (2.0.45, 246):
+Нова версія застосунку.
+Парк запланував вам СТО? На Головній видно «СТО сьогодні о 10:00» і де саме, а в «+» → «СТО» — що робити й коментар від парку
+Можна відповісти парку коментарем ще до заїзду, наприклад «буду о 10:20»
+«Я на СТО» тепер не показує «0 хв»: одразу після заїзду — «щойно»
+
+Створено версію 2.0.45 (697c2245-c8e9-493d-84cf-fc06821dbcd1)
+"Що нового" оновлено (uk).
+Нотатку для рев'ю оновлено.
+Збірку 246 прикріплено до версії 2.0.45 (випуск — одразу після схвалення).
+file:///Users/dmytro/Rep/park/kmp/scripts/lib/appstore-connect/client.mjs:42
+    throw new Error(`App Store Connect API ${res.status} ${res.statusText} for ${method} ${url}: ${errBody}`);
+          ^
+
+Error: App Store Connect API 500 Internal Server Error for POST https://api.appstoreconnect.apple.com/v1/reviewSubmissionItems: {
+	"errors": [{
+		"status": "500",
+		"code": "UNEXPECTED_ERROR",
+		"title": "An unexpected error occurred.",
+		"detail": "An unexpected error occurred on the server side. If this issue continues, contact us at https://developer.apple.com/contact/."
+	}]
+}
+    at request (file:///Users/dmytro/Rep/park/kmp/scripts/lib/appstore-connect/client.mjs:42:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async submitForReview (file:///Users/dmytro/Rep/park/kmp/scripts/publish-ios.mjs:171:5)
+    at async file:///Users/dmytro/Rep/park/kmp/scripts/publish-ios.mjs:65:1
+
+Node.js v24.21.0

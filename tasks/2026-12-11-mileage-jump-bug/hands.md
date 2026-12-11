@@ -1,0 +1,1 @@
+- 2026-12-11 phpunit повний → hands/full-tests.log

@@ -8701,3 +8701,4 @@ PhaseScriptExecution Compile\ Kotlin\ Framework /Users/dmytro/Library/Developer/
     export arch\=undefined_arch
     export variant\=normal
     /bin/sh -c /Users/dmytro/Library/Developer/Xcode/DerivedData/iosApp-dtqkiulpxwbwpbgjksvtstqcbayt/Build/Intermediates.noindex/ArchiveIntermediates/iosApp/IntermediateBuildFilesPath/iosApp.build/Release-iphoneos/iosApp.build/Script-A60000000000000000000003.sh
+** BUILD INTERRUPTED **

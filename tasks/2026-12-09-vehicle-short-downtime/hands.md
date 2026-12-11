@@ -1,0 +1,12 @@
+- 2026-12-09 повний phpunit (memory_limit=2G) → OK 717 tests → hands/full-tests.log
+- 2026-12-09 vite build → OK (лише попередження розміру чанків)
+- 2026-12-09 браузер: tabs_context без групи, нове вікно не відкриваю (правило) → перевірка вебки за користувачем
+- 2026-12-09 браузер (вкладка у вікні користувача, виведена osascript): /vehicle-unavailabilities — тип, водій·джерело, «автозакрито», час київський (старий запис 18:03 UTC → 20:03); /vehicles — Active + «at service station since 22:36». Дефект: бейдж типу переносився → whitespace-nowrap.
+- 2026-12-09 kmp assembleDebug → OK → hands/kmp-build.log
+- 2026-12-09 kmp :shared:testDebugUnitTest → OK → hands/kmp-tests.log
+- 2026-12-09 емулятор (emulator.sh) + adb: заїзд відкрито/закрито на проді → hands/app-3.png, app-4.png, app-5-crop.png
+- 2026-12-09 емулятор: FAB «+» → «СТО» → заїзд/виїзд на проді, шторка з часом і тривалістю, поле коментаря → hands/fab-*.png
+- 2026-12-09 flows/driver-service-visit.py uk → 4 кадри (src/uk/app), compose → assets/img/screens/uk; колаж → blog/drafts/driver-service-visit/app.webp
+- 2026-12-10 перезйомка Ткаченком: flows/driver-service-visit.py uk --wait 1 → 4 кадри, compose, колаж blog/drafts/driver-service-visit/app.webp. Статус-бар 12:12 замість 00:12 (демо-годинник у 12-год. форматі)
+- 2026-12-10 блог: publish.mjs uk+en, ru --locale, потім --replace --sync status published 09.12 → 200 у трьох мовах
+- 2026-12-11 phpunit повний після розбору → OK 747 → hands/full-tests-parser.log

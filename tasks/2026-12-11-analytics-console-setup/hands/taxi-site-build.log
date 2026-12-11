@@ -1,0 +1,41 @@
+
+> build
+> astro build
+
+20:41:04 [content] Syncing content
+20:41:04 [content] Synced content
+20:41:04 [types] Generated 268ms
+20:41:04 [build] output: "static"
+20:41:04 [build] mode: "static"
+20:41:04 [build] directory: /Users/dmytro/Rep/park/taxi-garage-site/dist/
+20:41:04 [build] Collecting build info...
+20:41:04 [build] ✓ Completed in 276ms.
+20:41:04 [build] Building static entrypoints...
+20:41:04 [vite] ✓ built in 405ms
+20:41:04 [build] ✓ Completed in 423ms.
+
+ generating static routes 
+20:41:04 ▶ src/pages/404.astro
+20:41:04   └─ /404.html (+4ms) 
+20:41:04 ▶ src/pages/[...lang]/[page].astro
+20:41:04   ├─ /delete-account.html (+1ms) 
+20:41:04   ├─ /en/privacy.html (+1ms) 
+20:41:04   ├─ /en/delete-account.html (+1ms) 
+20:41:04   ├─ /ru/delete-account.html (+1ms) 
+20:41:04   ├─ /ru/privacy.html (+1ms) 
+20:41:04   ├─ /privacy.html (+1ms) 
+20:41:04   ├─ /en/terms.html (+1ms) 
+20:41:04   ├─ /ru/terms.html (+1ms) 
+20:41:04   └─ /terms.html (+1ms) 
+20:41:04 ▶ src/pages/[...lang]/index.astro
+20:41:04   ├─ /index.html (+1ms) 
+20:41:04   ├─ /en.html (+1ms) 
+20:41:04   └─ /ru.html (+1ms) 
+20:41:04 λ src/pages/robots.txt.ts
+20:41:04   └─ /robots.txt (+1ms) 
+20:41:04 λ src/pages/sitemap.xml.ts
+20:41:04   └─ /sitemap.xml (+0ms) 
+20:41:04 ✓ Completed in 26ms.
+
+20:41:04 [build] 13 page(s) built in 735ms
+20:41:04 [build] Complete!

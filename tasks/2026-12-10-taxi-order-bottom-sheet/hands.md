@@ -1,0 +1,1 @@
+- 2026-12-10 assembleDebug OK, testDebugUnitTest → hands/tests.log; емулятор: замовлення боту BI0201PL, згорнуто/розгорнуто, скасовано

@@ -12,3 +12,8 @@
 - 09.12 core check після тарифу подачі й рекомендованої ціни → exit 0, 230 тестів → hands/check-3.log
 - 09.12 kmp з рекомендованою ціною: test + assembleDebug → exit 0 → hands/kmp-build-2.log
 - 09.12 SaaS тариф: artisan test TaxiGarage → 19/19; esbuild ок; локальна міграція tariff — Ran
+- 09.12 прод: ядро (/recommendation 401) і SaaS (/connection/tariff 401) — задеплоєно; parkservice /health ще 200
+- 09.12 taxiMobile 0.6.0 (26) iOS → TestFlight ок; kmp 2.0.42 iOS — зупинено (замінено 2.0.43)
+- 09.12 kmp 2.0.43 (242) Android → PRODUCTION ок; iOS → TestFlight + submit (у фоні) → hands/kmp-*-242.log
+- 09.12 taxiMobile: 0.5.9 знято з рев'ю (дозвіл користувача, тепер — завжди), 0.6.0 (26) → рев'ю Apple → hands/taxiMobile-publish-ios-26.log
+- 09.12 kmp 2.0.43 (242) iOS → TestFlight ок; publish-ios → 409 (2.0.41 у черзі); 2.0.41 знято, 2.0.43 → рев'ю Apple ок → hands/kmp-publish-ios-242.log
