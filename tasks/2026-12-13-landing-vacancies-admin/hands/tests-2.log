@@ -1,0 +1,50 @@
+
+   FAIL  Tests\Feature\ParkVacancyTest
+  ⨯ create update toggle slug and order                                  3.04s  
+  ✓ image upload and delete with vacancy                                 0.14s  
+  ✓ other park vacancy not reachable                                     0.18s  
+
+   PASS  Tests\LandingApi\LandingApiTest
+  ✓ token required and scopes to its park                                0.12s  
+  ✓ news list and item with neighbours                                   0.06s  
+  ✓ application creates candidate in token park                          0.12s  
+  ✓ retry with same idempotency key returns same answer                  0.17s  
+  ✓ person already in park is calm answer not error                      0.10s  
+  ✓ revoked token and disabled landing                                   0.05s  
+  ✓ json without accept header and scheduled news hidden                 0.05s  
+  ✓ news has updated at and client ip from proxy header                  0.07s  
+  ✓ russian texts saved in cabinet and returned by api                   0.09s  
+  ✓ version changes with landing content                                 0.06s  
+  ✓ rebuild signal sent after landing changes                            0.07s  
+  ✓ vacancies active in order and change version                         0.05s  
+
+   PASS  Tests\LandingApi\RouteCacheLimitersTest
+  ✓ limiters registered by provider                                      0.04s  
+
+   PASS  Tests\LandingApi\SystemLandingTokensTest
+  ✓ issue list revoke                                                    0.09s  
+  ✓ regular park staff forbidden                                         0.06s  
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Feature\ParkVacancyTest > create update toggle slug and ord…   
+  Failed asserting that two strings are identical.
+  -'vodiy-taksi-v-poltavi'
+  +'vodii-taksi-v-poltavi'
+  
+
+  at tests/Feature/ParkVacancyTest.php:47
+     43▕     public function test_create_update_toggle_slug_and_order(): void
+     44▕     {
+     45▕         $a = $this->postJson($this->url(), ['title' => 'Водій таксі в Полтаві', 'content' => 'Текст'], $this->headers)
+     46▕             ->assertCreated()->assertJsonPath('is_active', true)->assertJsonPath('sort_order', 1)->json();
+  ➜  47▕         $this->assertSame('vodiy-taksi-v-poltavi', $a['slug']);
+     48▕         $this->assertNotNull($a['published_at']);
+     49▕ 
+     50▕         // Та сама назва — інша адреса; явна зайнята адреса — помилка
+     51▕         $b = $this->postJson($this->url(), ['title' => 'Водій таксі в Полтаві', 'content' => 'Ще'], $this->headers)->assertCreated()->json();
+
+  1   tests/Feature/ParkVacancyTest.php:47
+
+
+  Tests:    1 failed, 17 passed (121 assertions)
+  Duration: 4.64s
+

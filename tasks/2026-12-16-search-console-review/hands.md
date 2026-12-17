@@ -1,0 +1,1 @@
+- Search Console (браузер, група Claude): performance + index для 5 ресурсів → findings.md

@@ -1,0 +1,544 @@
+
+   PASS  Tests\LandingApi\LandingApiTest
+  ✓ token required and scopes to its park                                2.92s  
+  ✓ news list and item with neighbours                                   0.15s  
+  ✓ application creates candidate in token park                          0.24s  
+  ✓ retry with same idempotency key returns same answer                  0.08s  
+  ✓ person already in park is calm answer not error                      0.09s  
+  ✓ revoked token and disabled landing                                   0.06s  
+  ✓ json without accept header and scheduled news hidden                 0.05s  
+  ✓ news has updated at and client ip from proxy header                  0.06s  
+  ✓ russian texts saved in cabinet and returned by api                   0.15s  
+  ✓ version changes with landing content                                 0.07s  
+  ✓ rebuild signal sent after landing changes                            0.07s  
+  ✓ vacancies active in order and change version                         0.06s  
+  ✓ contacts only from contacts tab                                      0.07s  
+  ✓ news russian translation in list item and neighbours                 0.05s  
+
+   PASS  Tests\LandingApi\LandingSwitchesTest
+  ✓ internal off keeps api and leaves sitemap                            0.07s  
+  ✓ api off keeps internal                                               0.07s  
+  ✓ landings off disables everything and defaults are on                 0.07s  
+  ✓ cabinet issues lists and revokes only own keys                       0.10s  
+
+   PASS  Tests\LandingApi\RouteCacheLimitersTest
+  ✓ limiters registered by provider                                      0.05s  
+
+   PASS  Tests\LandingApi\SystemLandingTokensTest
+  ✓ issue list revoke                                                    0.09s  
+  ✓ regular park staff forbidden                                         0.07s  
+
+   PASS  Tests\Feature\Access\CabinetOwnershipTest
+  ✓ notification to any park only from system park                       0.27s  
+  ✓ park images only of own park                                         0.13s  
+  ✓ vehicle model images only from system park                           0.12s  
+  ✓ telegram connection only for own account                             0.21s  
+
+   PASS  Tests\Feature\Access\CabinetRoutesDeclareSectionTest
+  ✓ every cabinet route declares who can use it                          0.06s  
+
+   PASS  Tests\Feature\Access\SectionAccessTest
+  ✓ without section permission is forbidden                              0.06s  
+  ✓ with section permission passes                                       0.08s  
+  ✓ deny permission wins over role                                       0.06s  
+  ✓ shared route accepts any listed section                              0.06s  
+  ✓ observed section passes and reports once                             0.06s  
+
+   PASS  Tests\Feature\AppFeedbackTest
+  ✓ anonymous feedback is accepted once                                  0.06s  
+  ✓ signed in driver feedback has person park and driver                 0.08s  
+  ✓ park header without role is ignored                                  0.06s  
+  ✓ tab for testers or everyone from superpark                           0.13s  
+  ✓ regular park cannot read or toggle                                   0.12s  
+
+   PASS  Tests\Feature\AppVersionCheckTest
+  ✓ android sees latest recorded release with notes                      0.07s  
+  ✓ ios sees only what is in app store and apple is asked lazily         0.06s  
+  ✓ ios without app store answer shows no update and retries soon        0.05s  
+
+   PASS  Tests\Feature\BirthdayServiceTest
+  ✓ soon birthdays only when there are any                               0.06s  
+  ✓ nearest when nobody in seven days                                    0.05s  
+
+   PASS  Tests\Feature\BlogPostTranslationsTest
+  ✓ translation is upserted by locale without duplicates                 0.07s  
+  ✓ only en and ru and required fields                                   0.05s  
+  ✓ cover belongs to its language                                        0.07s  
+  ✓ landing feed contains translations                                   0.04s  
+  ✓ seo keywords per language are stored but not sent to landing         0.06s  
+  ✓ deleting translation or post removes their files                     0.10s  
+
+   PASS  Tests\Feature\BlogPublishApiTest
+  ✓ requires key                                                         0.06s  
+  ✓ put creates then updates by slug                                     0.07s  
+  ✓ validates fields                                                     0.05s  
+  ✓ cover and images                                                     0.06s  
+  ✓ sync calls landing                                                   0.04s  
+
+   PASS  Tests\Feature\ClearCacheRouteAccessTest
+  ✓ guest is rejected                                                    0.05s  
+  ✓ staff of regular park is rejected                                    0.07s  
+
+   PASS  Tests\Feature\DashboardTopEarningsTest
+  ✓ returns yesterday snapshot with ranking and nominations              0.18s  
+  ✓ browses days by date with neighbours                                 0.14s  
+  ✓ falls back to day before until yesterday report is sent              0.13s  
+  ✓ null without recent snapshot                                         0.15s  
+
+   PASS  Tests\Feature\DisposedVehicleMaintenanceTest
+  ✓ disposed vehicles are found only by four digits                      0.12s  
+  ✓ sold vehicle accepts backdated service without touching mileage      0.16s  
+  ✓ date after disposal is rejected                                      0.13s  
+  ✓ editing keeps date not later than disposal                           0.17s  
+  ✓ transferred vehicle expense stays in our park                        0.15s  
+  ✓ vehicle of another park is rejected                                  0.12s  
+
+   PASS  Tests\Feature\DisposedVehiclesTest
+  ✓ lists disposed and transferred vehicles of current park              0.14s  
+
+   PASS  Tests\Feature\DriverAdminCreationTest
+  ✓ admin can create driver via react app                                0.14s  
+  ✓ admin creating driver with existing phone links to same identity     0.19s  
+  ✓ admin cannot create duplicate driver in same park                    0.14s  
+  ✓ admin can update driver without conflict                             0.14s  
+  ✓ admin cannot update driver phone to one used by different identity   0.11s  
+  ✓ admin cannot update driver email to one used by different identity   0.12s  
+
+   PASS  Tests\Feature\DriverApp\DriverAppApiTest
+  ✓ login returns token and memberships                                  0.05s  
+  ✓ logout returns 200                                                   0.04s  
+  ✓ me returns success and data                                          0.05s  
+  ✓ me current vehicle has static details                                0.06s  
+  ✓ me requires auth                                                     0.04s  
+  ✓ me requires park role                                                0.04s  
+  ✓ get vehicles returns collection                                      0.04s  
+  ✓ accept vehicle returns vehicle in data                               0.09s  
+  ✓ handover vehicle returns success                                     0.11s  
+  ✓ update mileage returns mileage in data                               0.06s  
+  ✓ get mileage history returns array                                    0.05s  
+  ✓ update mileage record returns success                                0.05s  
+  ✓ delete mileage record returns success                                0.05s  
+  ✓ get vehicle documents returns array                                  0.05s  
+  ✓ get vehicle assignments returns collection                           0.05s  
+  ✓ get vehicle by token returns vehicle data                            0.05s  
+  ✓ get vehicle issues returns collection                                0.05s  
+  ✓ create vehicle issue returns 201 with data                           0.06s  
+  ✓ upcoming schedule returns array                                      0.05s  
+  ✓ get manual trips returns paginated collection                        0.06s  
+  ✓ create manual trip returns 201 with trip                             0.07s  
+  ✓ update manual trip returns trip                                      0.06s  
+  ✓ delete manual trip returns success                                   0.06s  
+  ✓ get expenses returns collection                                      0.04s  
+  ✓ create expense returns 201 with data                                 0.07s  
+  ✓ update expense returns data                                          0.08s  
+  ✓ delete expense returns success                                       0.07s  
+  ✓ register push token returns success                                  0.05s  
+  ✓ register push token keeps app version                                0.07s  
+  ✓ unregister push token returns success                                0.07s  
+  ✓ trigger sos returns alert                                            0.12s  
+  ✓ get my active sos returns alert key                                  0.09s  
+  ✓ resolve sos returns alert                                            0.08s  
+  ✓ get news returns paginated collection                                0.06s  
+  ✓ get park info returns contacts and sections                          0.09s  
+  ✓ driver sees and cancels vehicle sos of current vehicle               0.08s  
+  ✓ driver cannot cancel vehicle sos of other vehicle                    0.06s  
+
+   PASS  Tests\Feature\DriverApp\DriverConditionReportApiTest
+  ✓ list returns success and paginated meta                              0.07s  
+  ✓ list requires auth                                                   0.04s  
+  ✓ list returns only own reports                                        0.07s  
+  ✓ create with photo returns 201 with contract                          0.10s  
+  ✓ create without files returns 422                                     0.06s  
+  ✓ create for vehicle from another park is blocked                      0.08s  
+  ✓ delete own submitted report returns success                          0.08s  
+  ✓ delete reviewed report returns 403                                   0.05s  
+  ✓ delete someone elses report returns 403                              0.06s  
+
+   PASS  Tests\Feature\DriverApp\DriverConditionReportSyncTest
+  ✓ report via queue then photos one by one with telegram album          0.15s  
+  ✓ photo for someone elses report and foreign vehicle are rejected      0.09s  
+
+   PASS  Tests\Feature\DriverApp\DriverConditionReportVideoTest
+  ✓ video arrives in chunks with resume and goes to telegram             0.16s  
+  ✓ photos and video in one report go as one album                       0.14s  
+  ✓ video chunk rules                                                    0.15s  
+  ✓ driver edits comment and deletes report with telegram posts          0.14s  
+  ✓ driver cannot change reviewed or old report                          0.09s  
+  ✓ deleting report mid upload discards partial video                    0.08s  
+
+   PASS  Tests\Feature\DriverApp\DriverExpenseFuelSyncApiTest
+  ✓ expenses first sync returns own expenses only                        0.06s  
+  ✓ approved expense is not editable                                     0.05s  
+  ✓ expense deleted through driver api is reported                       0.07s  
+  ✓ fuel first sync returns own refuelings with edit window              0.11s  
+  ✓ refueling deleted through driver api is reported                     0.12s  
+  ✓ expense edit window matches service rule                             0.08s  
+  ✓ refueling mileage must be plausible                                  0.10s  
+  ✓ refueling volume over tank is rejected with readable message         0.08s  
+
+   PASS  Tests\Feature\DriverApp\DriverIssueSyncApiTest
+  ✓ requires vehicle id                                                  0.08s  
+  ✓ rejects vehicle that is not current                                  0.10s  
+  ✓ first sync returns own and staff issues of current vehicle only      0.12s  
+  ✓ soft deleted issue is reported as deleted                            0.07s  
+  ✓ restored issue leaves journal and comes back as change               0.08s  
+  ✓ delete and restore through driver api update journal                 0.08s  
+  ✓ editable until is null once staff takes the issue                    0.07s  
+
+   PASS  Tests\Feature\DriverApp\DriverStaffMaintenanceApiTest
+  ✓ options returns schedules and work types                             0.07s  
+  ✓ list returns success and data                                        0.05s  
+  ✓ list filters by vehicle and date range                               0.11s  
+  ✓ list requires auth                                                   0.08s  
+  ✓ create group with two records sums total cost                        0.08s  
+  ✓ options include part work type                                       0.07s  
+  ✓ create part record creates part entry separate from repair           0.09s  
+  ✓ part record requires name                                            0.06s  
+  ✓ quick set search separates parts from repairs                        0.09s  
+  ✓ update group replaces records                                        0.11s  
+  ✓ delete group removes it                                              0.10s  
+  ✓ mutations blocked in demo mode                                       0.07s  
+  ✓ create uses real user even when person is also a driver              0.08s  
+  ✓ provider is saved suggested and kept by old app versions             0.10s  
+
+   PASS  Tests\Feature\DriverApp\DriverSyncApiTest
+  ✓ first sync is full and returns recent trips only                     0.06s  
+  ✓ sync is delivered in chunks without loss or duplicates               0.08s  
+  ✓ next sync returns only changes after cursor                          0.06s  
+  ✓ trip older than initial depth is synced when changed later           0.05s  
+  ✓ deleted trip is reported once cursor passes it                       0.07s  
+  ✓ delete through driver api is recorded                                0.06s  
+  ✓ other drivers trips and deletions are not returned                   0.07s  
+  ✓ cursor older than deletion log forces full sync                      0.06s  
+  ✓ broken cursor forces full sync                                       0.05s  
+  ✓ unknown entity returns 404                                           0.06s  
+  ✓ requires auth                                                        0.05s  
+
+   PASS  Tests\Feature\DriverApp\DriverSyncPushApiTest
+  ✓ accepted action returns record in sync shape                         0.06s  
+  ✓ repeated key returns same record without duplicate                   0.08s  
+  ✓ actions are independent and keep order                               0.07s  
+  ✓ action for another vehicle is rejected                               0.06s  
+  ✓ manual trip needs confirmation then accepted when confirmed          0.08s  
+  ✓ mileage record is found in vehicle scope                             0.06s  
+  ✓ unknown entity fails so app retries later                            0.06s  
+  ✓ delete action removes own record and repeat is accepted              0.09s  
+  ✓ delete of already deleted record is accepted                         0.06s  
+  ✓ delete window counts from moment driver pressed delete               0.08s  
+  ✓ delete time from future is capped to now                             0.06s  
+  ✓ vehicle entity delete needs current vehicle                          0.13s  
+  ✓ update action changes record and returns it                          0.07s  
+  ✓ update of record changed in cabinet is rejected with current versio… 0.06s  
+  ✓ update window counts from moment driver saved                        0.08s  
+  ✓ update of deleted record is rejected                                 0.06s  
+
+   PASS  Tests\Feature\DriverApp\DriverSyncSignalTest
+  ✓ server side changes give one silent push with entities               0.06s  
+  ✓ vehicle entity goes to current driver of vehicle                     0.05s  
+  ✓ own change from driver app does not signal own device                0.05s  
+
+   PASS  Tests\Feature\DriverApp\DriverTelegramConnectionLinkTest
+  ✓ park without own bot has no link and no button                       0.06s  
+  ✓ link leads to bot of active park                                     0.07s  
+  ✓ disabled integration means no bot                                    0.05s  
+
+   PASS  Tests\Feature\DriverApp\DriverVehicleAssignmentFlowTest
+  ✓ handover records mileage and closes shift with distance              0.11s  
+  ✓ forced accept closes previous drivers shift with mileage             0.12s  
+  ✓ handover rejects implausible mileage jump                            0.07s  
+  ✓ accept requires handing over current vehicle first                   0.07s  
+
+   PASS  Tests\Feature\DriverConnectionsTest
+  ✓ release script records release once and version check uses it        0.05s  
+  ✓ app headers are stored on login token                                0.06s  
+  ✓ report groups telegram and app states                                0.09s  
+
+   PASS  Tests\Feature\DriverForReportingTest
+  ✓ creates inactive driver linked to uklon history                      0.14s  
+
+   PASS  Tests\Feature\DriverLandingRegistrationTest
+  ✓ driver can self register via park landing page                       0.08s  
+  ✓ landing registration is optional fields friendly                     0.07s  
+  ✓ same driver registering via landing in second park links to existin… 0.08s  
+  ✓ landing registration for inactive park returns 404                   0.05s  
+
+   PASS  Tests\Feature\DriverLineStatusTest
+  ✓ drivers list shows who is on line                                    0.09s  
+  ✓ failing source does not break the list                               0.05s  
+
+   PASS  Tests\Feature\DriverMobileLoginTest
+  ✓ login with phone and password succeeds                               0.14s  
+  ✓ login with email and password succeeds                               0.10s  
+  ✓ login with wrong password is rejected                                0.06s  
+  ✓ login for unknown login is rejected                                  0.28s  
+  ✓ login fails when user has no roles in any park                       0.07s  
+  ✓ logout revokes the current token                                     0.08s  
+  ✓ forgot password sends reset notification for known email             0.08s  
+  ✓ forgot password returns generic message for unknown login            0.06s  
+
+   PASS  Tests\Feature\DriverPhoneLoginTest
+  ✓ driver added by park signs in without password                       0.07s  
+  ✓ new phone goes to registration without session                       0.06s  
+  ✓ person without parks signs in and app asks for park code             0.06s  
+  ✓ unconfirmed phone is rejected                                        0.04s  
+  ✓ code goes to park telegram bot and signs in                          0.06s  
+  ✓ without telegram code goes to email masked                           0.07s  
+  ✓ unknown phone or no channel falls back to sms                        0.06s  
+  ✓ code burns after five wrong attempts                                 0.13s  
+  ✓ earlier unexpired code still works after resend                      0.10s  
+  ✓ code expires after 15 minutes                                        0.06s  
+  ✓ code message uses app language from request                          0.07s  
+  ✓ email mask keeps first letter and domain                             0.07s  
+
+   PASS  Tests\Feature\DriverSelfRegistrationTest
+  ✓ driver can self register via blade park page                         0.07s  
+  ✓ same driver registering in second park links to existing identity    0.09s  
+  ✓ registering again in same park is rejected                           0.07s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response                        0.07s  
+
+   PASS  Tests\Feature\FuelRefuelingTelegramTest
+  ✓ bot refueling is created with vehicle mileage                        0.05s  
+  ✓ bot refueling without cost is created                                0.04s  
+  ✓ bot refueling with fuel not of vehicle is rejected                   0.04s  
+
+   PASS  Tests\Feature\IssueReportsAiReviewTest
+  ✓ review sends minimal data and keeps only valid answer                0.08s  
+  ✓ empty period does not call ai and errors are human                   0.07s  
+  ✓ parks list and regular park forbidden                                0.07s  
+  ✓ long lists are trimmed to fit the prompt limit                       0.17s  
+
+   PASS  Tests\Feature\IssueReportsExportTest
+  ✓ export follows search of the page                                    0.15s  
+
+   PASS  Tests\Feature\LandingNoindexTest
+  ✓ hidden park has noindex and is not in sitemap                        0.06s  
+
+   PASS  Tests\Feature\MaintenanceProviderTest
+  ✓ new name is added and same name reused                               0.06s  
+  ✓ provider is optional                                                 0.10s  
+  ✓ update without field keeps provider and empty clears it              0.08s  
+  ✓ search suggests most used first within park                          0.07s  
+  ✓ visit keeps vehicle transferred to another park                      0.06s  
+
+   PASS  Tests\Feature\MileageJumpLimitTest
+  ✓ long gap allows proportionally bigger jump                           0.05s  
+  ✓ recent record keeps 5000 limit                                       0.04s  
+  ✓ extra digit is still rejected after long gap                         0.04s  
+  ✓ first mileage of vehicle with zero is accepted                       0.04s  
+  ✓ lower than current is still rejected                                 0.04s  
+
+   PASS  Tests\Feature\ParkEconomicsBrandingTest
+  ✓ branding bonus counts in month of accrual by kyiv time               0.09s  
+
+   PASS  Tests\Feature\ParkEconomicsDriverSettlementsTest
+  ✓ driver earnings come from reference per month                        0.08s  
+
+   PASS  Tests\Feature\ParkEconomicsKyivMonthTest
+  ✓ monthly table groups by kyiv month like month details                0.07s  
+
+   PASS  Tests\Feature\ParkEconomicsUklonReportTest
+  ✓ uklon income comes from uklon report with archive fallback           0.05s  
+
+   PASS  Tests\Feature\ParkUsersListTest
+  ✓ lists staff and drivers with staff role only                         0.19s  
+
+   PASS  Tests\Feature\ParkVacancyTest
+  ✓ create update toggle slug and order                                  0.08s  
+  ✓ image upload and delete with vacancy                                 0.06s  
+  ✓ other park vacancy not reachable                                     0.06s  
+  ✓ russian translation saved and empty one dropped                      0.05s  
+  ✓ news russian translation saved in cabinet                            0.06s  
+
+   PASS  Tests\Feature\RemoveDuplicateSeededGpsTest
+  ✓ keeps payment of park where vehicle was                              0.05s  
+
+   PASS  Tests\Feature\RoutesPointToExistingActionsTest
+  ✓ every controller route points to an existing method                  0.03s  
+
+   PASS  Tests\Feature\SendDailyScheduleTest
+  ✓ command reads slots without cabinet user                             0.04s  
+  ✓ sends only in parks with daily schedule enabled                      0.67s  
+
+   PASS  Tests\Feature\SeoNoindexTest
+  ✓ adds normalized path and syncs landing                               0.09s  
+  ✓ key pages cannot be closed                                           0.08s  
+  ✓ removes path                                                         0.05s  
+  ✓ blog post checkbox closes all languages                              0.08s  
+  ✓ landing gets only paths                                              0.05s  
+
+   PASS  Tests\Feature\ServiceVisitPlanTest
+  ✓ driver sees plan comments and fact attaches to it                    0.20s  
+  ✓ today widget shows plan and unplanned fact                           0.16s  
+  ✓ cancelled plan is not shown to driver and cannot be changed          0.16s  
+  ✓ staff links maintenance record to visit by click                     0.16s  
+  ✓ driver cannot comment plan of other vehicle                          0.14s  
+  ✓ driver is notified about new changed and cancelled plan              0.15s  
+  ✓ no bot message when park did not enable it and no notice without dr… 0.18s  
+  ✓ reminder an hour before once and not for plan made within the hour   0.14s  
+
+   PASS  Tests\Feature\ServiceVisitTest
+  ✓ driver without vehicle cannot start                                  0.06s  
+  ✓ app start and finish keeps driver on vehicle                         0.10s  
+  ✓ app start with comment saves it as reason and posts it               0.07s  
+  ✓ vehicle already unavailable cannot start                             0.06s  
+  ✓ app actions and auto close are posted to groups with feature         0.08s  
+  ✓ trip dated before visit does not close it                            0.07s  
+  ✓ handover closes visit                                                0.07s  
+  ✓ bot commands open and close with reply and no duplicate post         0.10s  
+  ✓ bot understands word order variants                                  0.08s  
+  ✓ bot takes time and comment from message                              0.09s  
+  ✓ bot number and word is service visit not issue report                0.08s  
+  ✓ bot command ignored in group without feature                         0.08s  
+  ✓ web service visit does not take vehicle off line                     0.07s  
+
+   PASS  Tests\Feature\Sos\VehicleSosTest
+  ✓ tracker sos raises vehicle sos with driver on vehicle                0.06s  
+  ✓ point without gps fix is last known not exact                        0.08s  
+  ✓ repeated presses while active are one signal                         0.07s  
+  ✓ other alarms are not sos                                             0.12s  
+  ✓ staff lists and resolves vehicle sos then new press is new signal    0.11s  
+  ✓ driver sos is not closed from cabinet and access needs permission    0.07s  
+
+   PASS  Tests\Feature\StaffCabinetAccessTest
+  ✓ driver gets 403 on cabinet api                                       0.06s  
+  ✓ staff passes                                                         0.05s  
+  ✓ user without any park role gets 403                                  0.05s  
+  ✓ driver cannot log into cabinet                                       0.05s  
+  ✓ driver park is not offered or switchable in cabinet                  0.07s  
+
+   PASS  Tests\Feature\SubscriptionGroupsTest
+  ✓ reports go only to groups with feature                               1.09s  
+  ✓ file report sent as document to group                                0.58s  
+
+   PASS  Tests\Feature\SystemAppReleasesTest
+  ✓ lists releases with active devices per build                         0.07s  
+
+   PASS  Tests\Feature\SystemAppUpdatePushTest
+  ✓ counts devices of all parks and sends to chosen platform             0.08s  
+  ✓ regular park has no access                                           0.04s  
+
+   PASS  Tests\Feature\SystemBlogPostImageTest
+  ✓ uploads several images with public urls                              0.07s  
+  ✓ rejects non image                                                    0.05s  
+  ✓ deleting post removes its images                                     0.06s  
+
+   PASS  Tests\Feature\SystemParkImpersonateTest
+  ✓ enters two parks with one support user                               0.07s  
+  ✓ session keeps support password hash                                  0.06s  
+
+   PASS  Tests\Feature\SystemUsersRoleFilterTest
+  ✓ filters by role staff and without role                               0.09s  
+  ✓ park filter uses role park                                           0.08s  
+
+   PASS  Tests\Feature\TechChannel\TechChannelTest
+  ✓ system and park messages go by service bot and are distinguishable   0.04s  
+  ✓ tech channel works without any park integration                      0.03s  
+  ✓ not configured sends nothing                                         0.04s  
+  ✓ park without own bot does not borrow service bot                     0.03s  
+
+   PASS  Tests\Feature\TelegramDriverMessageTest
+  ✓ driver can report mileage via telegram                               0.06s  
+  ✓ driver can hand over vehicle via telegram                            0.08s  
+  ✓ driver can report issue via telegram                                 0.07s  
+  ✓ driver telegram id is scoped to park membership                      0.06s  
+
+   PASS  Tests\Feature\TelegramDriverMistakesTest
+  ✓ schedule command sends schedule to direct                            0.07s  
+  ✓ failed record gets thumbs down and reason reply                      0.10s  
+  ✓ action word glued to number with mileage on new line is handover     0.14s  
+  ✓ action word before dashed number and zero padded mileage is handove… 0.10s  
+  ✓ extra word between number and misspelled action is handover          0.11s  
+  ✓ misspelled action word is handover and unknown word stays issue      0.13s  
+  ✓ zdal is synonym of handover without format hint                      0.10s  
+  ✓ sdala with spaced mileage is handover                                0.10s  
+  ✓ feminine action words are recognized without hint                    0.12s  
+  ✓ number action and mileage glued together is assignment               0.09s  
+  ✓ parts separated by dots is assignment                                0.09s  
+  ✓ action word glued to number with dot before mileage is handover      0.15s  
+  ✓ disabled adapter falls back to standard rules                        0.08s  
+  ✓ amount with currency without keyword is manual trip                  0.08s  
+  ✓ number and amount on new line without keyword is manual trip         0.07s  
+  ✓ issue needs words not only digits                                    0.08s  
+  ✓ keyword glued to amount is manual trip                               0.09s  
+  ✓ correct message gets no hint                                         0.08s  
+  ✓ edited message gets no repeated hint                                 0.10s  
+
+   PASS  Tests\Feature\TelegramGroupMessageTest
+  ✓ sends plain text to park group and logs it                           0.14s  
+  ✓ history lists park messages newest first                             0.13s  
+  ✓ failed send is not in history but logged as failure                  0.15s  
+  ✓ deletes message from group and keeps it marked in history            0.19s  
+  ✓ cannot delete after 48 hours or other park message                   0.16s  
+  ✓ inactive group is allowed                                            0.16s  
+  ✓ rejects chat that is not a park group                                0.22s  
+  ✓ rejects empty or too long text                                       0.14s  
+  ✓ integration off or telegram refusal is a clear error                 0.16s  
+
+   PASS  Tests\Feature\TelegramGroupUnknownDriverTest
+  ✓ unknown driver gets reply in group once a day                        0.07s  
+  ✓ park staff gets no reply                                             0.06s  
+  ✓ bots and anonymous admins get no reply                               0.05s  
+  ✓ telegram service messages get no reply                               0.11s  
+
+   PASS  Tests\Feature\TelegramStaffConnectTest
+  ✓ staff with role in park connects                                     0.16s  
+  ✓ staff of another park is not connected                               0.14s  
+  ✓ conflict offers move and button moves telegram                       0.10s  
+
+   PASS  Tests\Feature\TesterFlagTest
+  ✓ system admin toggles tester                                          0.12s  
+  ✓ tester cannot be set by mass assignment                              0.04s  
+  ✓ regular park cannot toggle tester                                    0.16s  
+
+   PASS  Tests\Feature\TopEarningsMultiParkTest
+  ✓ same person in two parks is one row with sums                        0.07s  
+  ✓ weekly report is same algorithm for previous monday to sunday        0.07s  
+  ✓ parks are only chosen and accessible                                 0.05s  
+
+   PASS  Tests\Feature\TopEarningsNominationsTest
+  ✓ ranking and nominations without numbers                              0.06s  
+  ✓ price per km uses uklon only                                         0.05s  
+
+   PASS  Tests\Feature\VehicleAssignmentReportTest
+  ✓ sessions are split by kyiv days with empty days and totals           0.07s  
+  ✓ each day shows its last mileage reading or nothing                   0.07s  
+  ✓ day of clock change lasts 25 hours                                   0.07s  
+  ✓ disposed vehicle is listed and reported                              0.08s  
+  ✓ period is limited                                                    0.07s  
+  ✓ vehicle of another park is not found                                 0.06s  
+
+   PASS  Tests\Feature\VehicleCardMileageTest
+  ✓ saving card with same mileage does not touch mileage                 0.05s  
+  ✓ changed mileage goes to history                                      0.05s  
+  ✓ typo jump is rejected but card is saved                              0.06s  
+  ✓ stale lower mileage does not roll back                               0.06s  
+
+   PASS  Tests\Feature\VehicleDisposalTest
+  ✓ sold vehicle frees plate and vin for new vehicle                     0.21s  
+  ✓ second live vehicle with same plate is rejected by database          0.13s  
+  ✓ disposal keeps history                                               0.15s  
+  ✓ disposal date is a kyiv business date not in the future              0.21s  
+  ✓ backdated disposal removes only future schedule slots                0.18s  
+  ✓ new records cannot reference disposed vehicle                        0.19s  
+  ✓ cannot dispose vehicle with active driver assignment                 0.18s  
+  ✓ update does not conflict with disposed vehicle plate                 0.21s  
+  ✓ duplicate merger ignores disposed vehicles                           0.15s  
+  ✓ uklon link does not pull orders of disposed vehicle                  0.19s  
+  ✓ park economics lists expenses of disposed vehicle                    0.18s  
+
+   PASS  Tests\Feature\VehicleEconomicsFleetSummaryTest
+  ✓ fleet summary follows drivers and vehicles                           0.10s  
+
+   PASS  Tests\Feature\VehicleTransferHistoryTest
+  ✓ sync resolves vehicle transferred out later                          0.05s  
+  ✓ backfill and economics keep each park its own trips                  0.08s  
+
+   PASS  Tests\Feature\WeeklyAwardsTest
+  ✓ last week for list and summary for card                              0.06s  
+  ✓ drivers list returns last week awards                                0.07s  
+
+  Tests:    384 passed (1904 assertions)
+  Duration: 38.36s
+

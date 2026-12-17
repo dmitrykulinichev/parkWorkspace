@@ -1,0 +1,1 @@
+- WebSearch ×8 (ринок, комісії, Полтава, парки, Fleetbox, Google Maps ціни, GPS) → джерела в analysis.md; tinker: uklon_orders park 1/13 червень–липень 2026 (локальна копія до 22.07).

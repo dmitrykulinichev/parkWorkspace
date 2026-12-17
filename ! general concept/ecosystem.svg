@@ -1,0 +1,114 @@
+<svg class="eco-svg" viewBox="0 0 1680 790" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема екосистеми">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="s-head"/></marker><marker id="ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="s-moneyhead"/></marker></defs>
+<rect x="180" y="321" width="334" height="118" rx="10" class="s-grp s-saas"/>
+<text x="347" y="340" class="s-title" text-anchor="middle">SaaS Garage24 · джерело доходу</text>
+<rect x="192" y="349" width="150" height="34" rx="4" class="s-box"/>
+<text x="267" y="370" class="s-text" text-anchor="middle">app.g24.com.ua</text>
+<rect x="352" y="349" width="150" height="34" rx="4" class="s-box"/>
+<text x="427" y="370" class="s-text" text-anchor="middle">Telegram-боти парків</text>
+<rect x="272" y="393" width="150" height="34" rx="4" class="s-box"/>
+<text x="347" y="414" class="s-text" text-anchor="middle">AI-модуль</text>
+<rect x="854" y="343" width="184" height="74" rx="10" class="s-grp s-hub"/>
+<text x="946" y="362" class="s-title" text-anchor="middle">Ядро таксі · агрегатор</text>
+<rect x="866" y="371" width="160" height="34" rx="4" class="s-box s-hubbox"/>
+<text x="946" y="392" class="s-text s-hubtext" text-anchor="middle">txcore.g24.com.ua</text>
+<rect x="1138" y="321" width="334" height="118" rx="10" class="s-grp s-grp"/>
+<text x="1305" y="340" class="s-title" text-anchor="middle">Застосунки таксі</text>
+<rect x="1150" y="349" width="150" height="34" rx="4" class="s-box"/>
+<text x="1225" y="370" class="s-text" text-anchor="middle">Застосунок Taxi Garage</text>
+<rect x="1310" y="349" width="150" height="34" rx="4" class="s-box"/>
+<text x="1385" y="370" class="s-text" text-anchor="middle">taxi.pl.ua</text>
+<rect x="1230" y="393" width="150" height="34" rx="4" class="s-box s-plan"/>
+<text x="1305" y="414" class="s-text s-plantext" text-anchor="middle">Інші бренди</text>
+<rect x="582" y="141" width="174" height="118" rx="10" class="s-grp s-grp"/>
+<text x="669" y="160" class="s-title" text-anchor="middle">Агрегатори</text>
+<rect x="594" y="169" width="150" height="34" rx="4" class="s-box"/>
+<text x="669" y="190" class="s-text" text-anchor="middle">Uklon</text>
+<rect x="594" y="213" width="150" height="34" rx="4" class="s-box s-plan"/>
+<text x="669" y="234" class="s-text s-plantext" text-anchor="middle">Bolt</text>
+<rect x="1208" y="163" width="194" height="74" rx="10" class="s-grp s-grp"/>
+<text x="1305" y="182" class="s-title" text-anchor="middle">Інший застосунок таксі</text>
+<rect x="1220" y="191" width="170" height="34" rx="4" class="s-box s-plan"/>
+<text x="1305" y="212" class="s-text s-plantext" text-anchor="middle">приклад: бренд партнера</text>
+<rect x="844" y="163" width="204" height="74" rx="10" class="s-grp s-hub"/>
+<text x="946" y="182" class="s-title" text-anchor="middle">Керування ядром таксі</text>
+<rect x="856" y="191" width="180" height="34" rx="4" class="s-box s-hubbox"/>
+<text x="946" y="212" class="s-text s-hubtext" text-anchor="middle">txcore.g24.com.ua/admin</text>
+<rect x="829" y="18" width="234" height="118" rx="10" class="s-grp s-hub"/>
+<text x="946" y="37" class="s-title" text-anchor="middle">Служба підтримки чатів</text>
+<rect x="841" y="46" width="210" height="34" rx="4" class="s-box s-hubbox"/>
+<text x="946" y="68" class="s-text s-hubtext" text-anchor="middle">support-desk · Railway</text>
+<rect x="841" y="90" width="210" height="34" rx="4" class="s-box s-hubbox"/>
+<text x="946" y="112" class="s-text s-hubtext" text-anchor="middle">групи операторів у Telegram</text>
+<rect x="260" y="40" width="174" height="74" rx="10" class="s-grp s-grp"/>
+<text x="347" y="59" class="s-title" text-anchor="middle">Сайт · блог · SEO</text>
+<rect x="272" y="68" width="150" height="34" rx="4" class="s-box"/>
+<text x="347" y="90" class="s-text" text-anchor="middle">g24.com.ua</text>
+<rect x="28" y="141" width="184" height="118" rx="10" class="s-grp s-grp"/>
+<text x="120" y="160" class="s-title" text-anchor="middle">Сайти парків</text>
+<rect x="40" y="169" width="160" height="34" rx="4" class="s-box"/>
+<text x="120" y="190" class="s-text" text-anchor="middle">dididrive.taxi.pl.ua</text>
+<rect x="40" y="213" width="160" height="34" rx="4" class="s-box"/>
+<text x="120" y="234" class="s-text" text-anchor="middle">kyiv.taxi.pl.ua</text>
+<rect x="353" y="551" width="194" height="118" rx="10" class="s-grp s-hub"/>
+<text x="450" y="570" class="s-title" text-anchor="middle">Модуль GPS</text>
+<rect x="365" y="579" width="170" height="34" rx="4" class="s-box s-hubbox"/>
+<text x="450" y="600" class="s-text s-hubtext" text-anchor="middle">gps.g24.com.ua</text>
+<rect x="365" y="623" width="170" height="34" rx="4" class="s-box s-plan"/>
+<text x="450" y="644" class="s-text s-plantext" text-anchor="middle">Монтаж · партнер</text>
+<rect x="20" y="360" width="100" height="40" rx="20" class="s-box"/>
+<text x="70" y="385" class="s-node" text-anchor="middle">Водій</text>
+<rect x="584" y="355" width="170" height="50" rx="6" class="s-box s-main"/>
+<text x="669" y="385" class="s-node" text-anchor="middle">Застосунок Garage24</text>
+<rect x="1532" y="360" width="120" height="40" rx="20" class="s-box"/>
+<text x="1592" y="385" class="s-node" text-anchor="middle">Клієнт</text>
+<rect x="247" y="170" width="200" height="56" rx="28" class="s-box s-strong"/>
+<text x="347" y="194" class="s-node" text-anchor="middle">Автопарки</text>
+<text x="347" y="213" class="s-sub" text-anchor="middle">DiDiDrive — полігон</text>
+<rect x="851" y="520" width="190" height="40" rx="6" class="s-box"/>
+<text x="946" y="545" class="s-node" text-anchor="middle">Інші системи парків</text>
+<rect x="365" y="730" width="170" height="40" rx="20" class="s-box"/>
+<text x="450" y="755" class="s-node" text-anchor="middle">Трекери в авто</text>
+<rect x="465" y="49" width="190" height="56" rx="6" class="s-box"/>
+<text x="560" y="73" class="s-node" text-anchor="middle">@garage24saasBot</text>
+<text x="560" y="92" class="s-sub" text-anchor="middle">покупці SaaS</text>
+<rect x="1355" y="49" width="170" height="56" rx="6" class="s-box"/>
+<text x="1440" y="73" class="s-node" text-anchor="middle">@taxiGarageBot</text>
+<text x="1440" y="92" class="s-sub" text-anchor="middle">клієнти таксі</text>
+<rect x="140" y="582" width="180" height="56" rx="6" class="s-box"/>
+<text x="230" y="606" class="s-node" text-anchor="middle">Чужий сервер GPS</text>
+<text x="230" y="625" class="s-sub" text-anchor="middle">Traccar парку</text>
+<path d="M120,380 L180,380" class="s-wire"/>
+<path d="M514,380 L584,380" class="s-wire"/>
+<path d="M754,380 L854,380" class="s-wire s-money2" marker-start="url(#ahm)"/>
+<text x="804" y="372" class="s-label s-moneylabel" text-anchor="middle">₴ інтеграція</text>
+<text x="804" y="396" class="s-label" text-anchor="middle">замовлення</text>
+<path d="M1038,380 L1138,380" class="s-wire"/>
+<text x="1088" y="372" class="s-label" text-anchor="middle">замовлення</text>
+<path d="M1472,380 L1532,380" class="s-wire"/>
+<path d="M347,114 L347,170" class="s-wire" marker-end="url(#ah)"/>
+<text x="355" y="146" class="s-label">нові парки</text>
+<path d="M347,226 L347,321" class="s-wire s-money" marker-end="url(#ahm)"/>
+<text x="355" y="278" class="s-label s-moneylabel">₴ оплата · єдиний канал доходу</text>
+<path d="M669,259 L669,290 L494,290 L494,321" class="s-wire" marker-end="url(#ah)"/>
+<text x="502" y="310" class="s-label">поїздки</text>
+<path d="M946,417 L946,520" class="s-wire" marker-end="url(#ah)"/>
+<text x="954" y="472" class="s-label">API</text>
+<path d="M1305,237 L1305,290 L1018,290 L1018,343" class="s-wire"/>
+<text x="1026" y="320" class="s-label">замовлення</text>
+<path d="M946,237 L946,343" class="s-wire"/>
+<path d="M434,77 L465,77" class="s-wire"/>
+<path d="M655,77 L829,77" class="s-wire"/>
+<text x="742" y="69" class="s-label" text-anchor="middle">чати</text>
+<path d="M1063,77 L1355,77" class="s-wire"/>
+<text x="1209" y="69" class="s-label" text-anchor="middle">чати</text>
+<path d="M1440,105 L1440,321" class="s-wire"/>
+<path d="M120,259 L120,290 L200,290 L200,321" class="s-wire s-money2" marker-end="url(#ahm)"/>
+<text x="208" y="310" class="s-label s-moneylabel">₴ інтеграція</text>
+<path d="M230,582 L230,439" class="s-wire" marker-end="url(#ah)"/>
+<text x="238" y="514" class="s-label">дані авто</text>
+<path d="M450,551 L450,439" class="s-wire s-money2" marker-end="url(#ahm)"/>
+<text x="458" y="499" class="s-label s-moneylabel">₴ інтеграція</text>
+<path d="M450,730 L450,669" class="s-wire" marker-end="url(#ah)"/>
+<text x="458" y="704" class="s-label">координати</text>
+</svg>

@@ -1,0 +1,8 @@
+/vodii-taksi-peugeot-301 JobPosting ['@type', 'datePosted', 'description', 'directApply', 'hiringOrganization', 'jobLocation', 'title', 'url']
+    {"@type": "JobPosting", "title": "Водій таксі на Peugeot 301 в Полтаві", "datePosted": "2026-12-13", "hiringOrganization": {"@type": "Organization", "@id": "https://dididrive.taxi.pl.ua/#business", "name": "DiDiDrive", "sameAs": "https://dididrive.taxi.pl.ua/", "logo": "https://dididrive.taxi.pl.ua/brand/logo.webp"}, "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Полтава", "addressRegion": "Полтавська область", "addressCountry": "UA"}}, "directApply": true, "url": "https://dididrive.taxi.pl.ua/vodii-taksi-peugeot-301"}
+/vodii-taksi-peugeot-301 BreadcrumbList ['@type', 'itemListElement']
+/ LocalBusiness ['@id', '@type', 'address', 'areaServed', 'description', 'image', 'logo', 'name', 'telephone', 'url']
+    {"@type": "LocalBusiness", "@id": "https://dididrive.taxi.pl.ua/#business", "name": "DiDiDrive", "url": "https://dididrive.taxi.pl.ua/", "logo": "https://dididrive.taxi.pl.ua/brand/logo.webp", "image": "https://dididrive.taxi.pl.ua/brand/logo.webp", "telephone": "0934502040", "address": {"@type": "PostalAddress", "addressLocality": "Полтава", "addressRegion": "Полтавська область", "addressCountry": "UA"}, "areaServed": {"@type": "City", "name": "Полтава"}}
+/ FAQPage ['@type', 'mainEntity']
+/news/shukaiemo-vodiiv-poltava NewsArticle ['@type', 'author', 'dateModified', 'datePublished', 'description', 'headline', 'inLanguage']
+/news/shukaiemo-vodiiv-poltava BreadcrumbList ['@type', 'itemListElement']

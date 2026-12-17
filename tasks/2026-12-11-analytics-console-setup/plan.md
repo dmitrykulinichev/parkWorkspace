@@ -42,6 +42,18 @@
 
 - Власник: у SaaS (кабінет app.g24.com.ua) банер не потрібен; на dididrive.taxi.pl.ua — потрібен (окремий лендінг).
 - [x] Тестовий парк «Київ» поза пошуком: налаштування лендінгу noindex (бекенд, шаблон, sitemap, UI), тест LandingNoindexTest
-- [ ] Після заливки: увімкнути «Не показувати в пошукових системах» у «Київ» (кабінет, «Лендінг»), перегенерувати sitemap (крон 02:00 або /debug), у Search Console app.g24.com.ua — тимчасове видалення префікса /p/kiyiv-NOV9YI
-- [ ] «Київ»: noindex збережено в UI (11.12, POST 200), але поле відкинуто — на проді старий ParkSettingsController (немає правила 'noindex'). Після заливки — зберегти ще раз
+- [ ] sitemap кабінету — без «Київ» після крону 02:00 13.12 (перевірити); kyiv.taxi.pl.ua — власник запускає «Київ (тестовий): викласти»
+- [x] «Київ»: noindex увімкнено (12.12), /p/kiyiv-NOV9YI і /news віддають noindex; SC app.g24.com.ua — тимчасове видалення префікса /p/kiyiv-NOV9YI подано (12.12)
 - [x] kyiv.taxi.pl.ua / лендінги парків: meta robots noindex за налаштуванням парку (stock і dididrive Base.astro); команди kyiv:build / kyiv:deploy
+
+## SEO/швидкість — PageSpeed (мобільний, 12.12.2026)
+| Сайт | Швидк. | Доступн. | Практики | SEO | Що виправити |
+|---|---|---|---|---|---|
+| g24.com.ua | 99 | 100 | 100 | 100 | дрібне: кеш статики, формат картинок |
+| taxi.pl.ua | 100 | 96 | 100 | 100 | контраст кольорів; HTTP/2 і кеш на сервері g24-gps |
+| dididrive.taxi.pl.ua | 71 (LCP 7.0 с) | 93 | 100 | 100 | головна картинка (розмір/формат/preload), width/height картинок, шрифт (font-display), HTTP/2 і кеш на сервері, контраст |
+- Core Web Vitals у SC: замало даних (мало відвідувачів) — орієнтуємось на PageSpeed.
+- [x] dididrive: картинки в WebP ≤1600px під час збірки (kit/fetch.mjs, sharp), width/height, fetchpriority для головної, lazy для новин; прибирання невикористаних media (герой 750→42 КБ). Перевірити PageSpeed після викладки
+- [x] g24-gps nginx: HTTP/2 (крок 23, 12.12); кеш статики вже був (_astro рік, media тиждень)
+- [ ] taxi.pl.ua: JSON-LD (TaxiService/Organization)
+- [ ] Bing Webmaster Tools — імпорт із Search Console

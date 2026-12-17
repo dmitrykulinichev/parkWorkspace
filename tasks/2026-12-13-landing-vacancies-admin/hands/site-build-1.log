@@ -1,0 +1,63 @@
+
+> dididrive:build
+> node kit/park.mjs dididrive build
+
+Дані: «DiDiDrive», новин 5 (докачано 0), вакансій 0, запитів до API 3
+11:09:47 [content] Syncing content
+11:09:47 [content] Synced content
+11:09:47 [types] Generated 340ms
+11:09:47 [build] output: "static"
+11:09:47 [build] mode: "static"
+11:09:47 [build] directory: /Users/dmytro/Rep/park/taxi-park-landings/sites/dididrive/dist/dididrive/
+11:09:47 [build] Collecting build info...
+11:09:47 [build] ✓ Completed in 358ms.
+11:09:47 [build] Building static entrypoints...
+11:09:48 [vite] ✓ built in 918ms
+11:09:48 [build] ✓ Completed in 953ms.
+
+ building client (vite) 
+11:09:48 [vite] transforming...
+11:09:48 [vite] ✓ 4 modules transformed.
+11:09:48 [vite] rendering chunks...
+11:09:48 [vite] computing gzip size...
+11:09:48 [vite] dist/dididrive/_astro/Home.astro_astro_type_script_index_0_lang.DHc7Bp5s.js       0.16 kB │ gzip: 0.15 kB
+11:09:48 [vite] dist/dididrive/_astro/Base.astro_astro_type_script_index_1_lang.BK032kEh.js       0.28 kB │ gzip: 0.21 kB
+11:09:48 [vite] dist/dididrive/_astro/Base.astro_astro_type_script_index_0_lang.Bw_benr8.js       0.44 kB │ gzip: 0.24 kB
+11:09:48 [vite] dist/dididrive/_astro/ApplyForm.astro_astro_type_script_index_0_lang.nwFBeLzJ.js  2.52 kB │ gzip: 1.12 kB
+11:09:48 [vite] ✓ built in 14ms
+
+ generating static routes 
+11:09:48 ▶ src/pages/404.astro
+11:09:48   └─ /404.html (+5ms) 
+11:09:48 ▶ src/pages/[vacancy].astro
+11:09:48 λ src/pages/ga.js.ts
+11:09:48   └─ /ga.js (+1ms) 
+11:09:48 λ src/pages/googlea22f1939589b1a7d.html.ts
+11:09:48   └─ /googlea22f1939589b1a7d.html (+1ms) 
+11:09:48 ▶ src/pages/index.astro
+11:09:48   └─ /index.html (+3ms) 
+11:09:48 ▶ src/pages/news/[slug].astro
+11:09:48   ├─ /news/shukaiemo-vodiiv-poltava.html (+2ms) 
+11:09:48   ├─ /news/yedynorazova-programa-khto-robyt-6500-grn-tomu-bonus-pry-vyplati-500-grn.html (+1ms) 
+11:09:48   ├─ /news/zustrchay-novyy-merch.html (+1ms) 
+11:09:48   ├─ /news/refralna-programa-pryvedy-druga-pratsyuye.html (+1ms) 
+11:09:48   └─ /news/referalna-prohrama-pryvodt-druha.html (+1ms) 
+11:09:48 ▶ src/pages/news/index.astro
+11:09:48   └─ /news.html (+1ms) 
+11:09:48 ▶ src/pages/privacy.astro
+11:09:48   └─ /privacy.html (+2ms) 
+11:09:48 λ src/pages/robots.txt.ts
+11:09:48   └─ /robots.txt (+0ms) 
+11:09:48 ▶ src/pages/ru/index.astro
+11:09:48   └─ /ru.html (+1ms) 
+11:09:48 ▶ src/pages/ru/privacy.astro
+11:09:48   └─ /ru/privacy.html (+1ms) 
+11:09:48 λ src/pages/sitemap.xml.ts
+11:09:48   └─ /sitemap.xml (+1ms) 
+11:09:48 ▶ src/pages/vakansii.astro
+11:09:48   └─ /vakansii.html (+1ms) 
+11:09:48 ✓ Completed in 34ms.
+
+11:09:48 [build] 12 page(s) built in 1.38s
+11:09:48 [build] Complete!
+Зібрано: /Users/dmytro/Rep/park/taxi-park-landings/sites/dididrive/dist/dididrive

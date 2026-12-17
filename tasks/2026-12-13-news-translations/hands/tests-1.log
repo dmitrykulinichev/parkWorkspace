@@ -1,0 +1,60 @@
+
+   PASS  Tests\Feature\Access\CabinetRoutesDeclareSectionTest
+  ✓ every cabinet route declares who can use it                          0.42s  
+
+   PASS  Tests\Feature\BlogPostTranslationsTest
+  ✓ landing feed contains translations                                   2.25s  
+  ✓ seo keywords per language are stored but not sent to landing         0.06s  
+
+   PASS  Tests\Feature\BlogPublishApiTest
+  ✓ sync calls landing                                                   0.08s  
+
+   PASS  Tests\Feature\DriverApp\DriverAppApiTest
+  ✓ get news returns paginated collection                                0.14s  
+
+   PASS  Tests\Feature\DriverLandingRegistrationTest
+  ✓ driver can self register via park landing page                       0.11s  
+  ✓ landing registration is optional fields friendly                     0.06s  
+  ✓ same driver registering via landing in second park links to existin… 0.07s  
+  ✓ landing registration for inactive park returns 404                   0.04s  
+
+   PASS  Tests\Feature\LandingNoindexTest
+  ✓ hidden park has noindex and is not in sitemap                        0.09s  
+
+   PASS  Tests\Feature\ParkVacancyTest
+  ✓ create update toggle slug and order                                  0.10s  
+  ✓ image upload and delete with vacancy                                 0.09s  
+  ✓ other park vacancy not reachable                                     0.07s  
+  ✓ russian translation saved and empty one dropped                      0.06s  
+  ✓ news russian translation saved in cabinet                            0.05s  
+
+   PASS  Tests\Feature\SeoNoindexTest
+  ✓ adds normalized path and syncs landing                               0.05s  
+  ✓ landing gets only paths                                              0.05s  
+
+   PASS  Tests\LandingApi\LandingApiTest
+  ✓ token required and scopes to its park                                0.07s  
+  ✓ news list and item with neighbours                                   0.09s  
+  ✓ application creates candidate in token park                          0.08s  
+  ✓ retry with same idempotency key returns same answer                  0.08s  
+  ✓ person already in park is calm answer not error                      0.07s  
+  ✓ revoked token and disabled landing                                   0.06s  
+  ✓ json without accept header and scheduled news hidden                 0.05s  
+  ✓ news has updated at and client ip from proxy header                  0.06s  
+  ✓ russian texts saved in cabinet and returned by api                   0.07s  
+  ✓ version changes with landing content                                 0.06s  
+  ✓ rebuild signal sent after landing changes                            0.04s  
+  ✓ vacancies active in order and change version                         0.05s  
+  ✓ contacts only from contacts tab                                      0.05s  
+  ✓ news russian translation in list item and neighbours                 0.04s  
+
+   PASS  Tests\LandingApi\RouteCacheLimitersTest
+  ✓ limiters registered by provider                                      0.04s  
+
+   PASS  Tests\LandingApi\SystemLandingTokensTest
+  ✓ issue list revoke                                                    0.07s  
+  ✓ regular park staff forbidden                                         0.05s  
+
+  Tests:    34 passed (223 assertions)
+  Duration: 5.04s
+

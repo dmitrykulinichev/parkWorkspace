@@ -1,0 +1,68 @@
+
+   PASS  Tests\Feature\Access\CabinetRoutesDeclareSectionTest
+  ✓ every cabinet route declares who can use it                          0.34s  
+
+   PASS  Tests\Feature\DriverLandingRegistrationTest
+  ✓ driver can self register via park landing page                       2.49s  
+  ✓ landing registration is optional fields friendly                     0.05s  
+  ✓ same driver registering via landing in second park links to existin… 0.08s  
+  ✓ landing registration for inactive park returns 404                   0.05s  
+
+   PASS  Tests\Feature\LandingNoindexTest
+  ✓ hidden park has noindex and is not in sitemap                        0.09s  
+
+   PASS  Tests\Feature\ParkVacancyTest
+  ✓ create update toggle slug and order                                  0.15s  
+  ✓ image upload and delete with vacancy                                 0.08s  
+  ✓ other park vacancy not reachable                                     0.11s  
+  ✓ russian translation saved and empty one dropped                      0.08s  
+  ✓ news russian translation saved in cabinet                            0.06s  
+
+   PASS  Tests\LandingApi\LandingApiTest
+  ✓ token required and scopes to its park                                0.06s  
+  ✓ news list and item with neighbours                                   0.05s  
+  ✓ application creates candidate in token park                          0.06s  
+  ✓ retry with same idempotency key returns same answer                  0.06s  
+  ✓ person already in park is calm answer not error                      0.07s  
+  ✓ revoked token and disabled landing                                   0.04s  
+  ✓ json without accept header and scheduled news hidden                 0.05s  
+  ✓ news has updated at and client ip from proxy header                  0.07s  
+  ✓ russian texts saved in cabinet and returned by api                   0.08s  
+  ✓ version changes with landing content                                 0.07s  
+  ✓ rebuild signal sent after landing changes                            0.07s  
+  ✓ vacancies active in order and change version                         0.05s  
+  ✓ contacts only from contacts tab                                      0.05s  
+  ✓ news russian translation in list item and neighbours                 0.05s  
+
+   FAIL  Tests\LandingApi\LandingSwitchesTest
+  ⨯ internal off keeps api and leaves sitemap                            0.07s  
+  ✓ api off keeps internal                                               0.04s  
+  ✓ landings off disables everything and defaults are on                 0.05s  
+  ✓ cabinet issues lists and revokes only own keys                       0.06s  
+
+   PASS  Tests\LandingApi\RouteCacheLimitersTest
+  ✓ limiters registered by provider                                      0.04s  
+
+   PASS  Tests\LandingApi\SystemLandingTokensTest
+  ✓ issue list revoke                                                    0.07s  
+  ✓ regular park staff forbidden                                         0.05s  
+  ────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\LandingApi\LandingSwitchesTest > internal off keeps api and…   
+  Expected response status code [403] but received 422.
+Failed asserting that 422 is identical to 403.
+
+  at tests/LandingApi/LandingSwitchesTest.php:57
+     53▕         $park = $this->park('ext', ['internal_active' => false]);
+     54▕ 
+     55▕         $this->get('/p/ext')->assertNotFound();
+     56▕         $this->get('/p/ext/news')->assertNotFound();
+  ➜  57▕         $this->postJson('/api/v1/public/park/ext/register', [])->assertStatus(403);
+     58▕         $this->api($park)->assertOk()->assertJsonPath('data.name', 'Парк ext');
+     59▕         $this->assertStringNotContainsString('/p/ext', $this->sitemap());
+     60▕     }
+     61▕
+
+
+  Tests:    1 failed, 31 passed (209 assertions)
+  Duration: 5.02s
+

@@ -1,0 +1,1 @@
+- аудит dist (python) → hands/audit.txt; dididrive:build — 15 og-картинок

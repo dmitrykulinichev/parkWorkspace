@@ -1,0 +1,2 @@
+- Тести SaaS (docker php artisan test tests/Feature/TaxiSite) 5/5; build taxi-garage-site ок; рендер кроку 20 у scratchpad/step20 — ок.
+- console.sh --run 20-taxi-site.sh — код 0, /go/* 302

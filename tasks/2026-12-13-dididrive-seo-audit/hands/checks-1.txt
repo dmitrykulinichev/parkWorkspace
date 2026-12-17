@@ -1,0 +1,14 @@
+https://dididrive.taxi.pl.ua/vakansii.html -> 200 
+https://dididrive.taxi.pl.ua/vakansii/ -> 404 
+http://dididrive.taxi.pl.ua/ -> 301 https://dididrive.taxi.pl.ua/
+https://www.dididrive.taxi.pl.ua/ -> 000 
+https://dididrive.taxi.pl.ua/nema-takoi -> 404 
+https://dididrive.taxi.pl.ua/ru/ -> 403 
+https://dididrive.taxi.pl.ua/index.html -> 200 
+<link rel="canonical" href="https://dididrive.taxi.pl.ua/vakansii.html">
+<link rel="alternate" hreflang="uk" href="https://dididrive.taxi.pl.ua/vakansii">
+<link rel="alternate" hreflang="ru" href="https://dididrive.taxi.pl.ua/ru/vakansii">
+<link rel="alternate" hreflang="x-default" href="https://dididrive.taxi.pl.ua/vakansii">
+<meta property="og:url" content="https://dididrive.taxi.pl.ua/vakansii.html">
+<img src="/brand/hero.webp" alt="" width="1023" height="355" fetchpriority="high" decoding="async" class="w-full h-full object-cover">
+<img src="/brand/logo.webp" alt="DiDiDrive" class="h-9 w-auto object-contain flex-shrink-0">
