@@ -56,6 +56,12 @@
 <text x="450" y="600" class="s-text s-hubtext" text-anchor="middle">gps.g24.com.ua</text>
 <rect x="365" y="623" width="170" height="34" rx="4" class="s-box s-plan"/>
 <text x="450" y="644" class="s-text s-plantext" text-anchor="middle">Монтаж · партнер</text>
+<rect x="633" y="551" width="194" height="118" rx="10" class="s-grp s-grp"/>
+<text x="730" y="570" class="s-title" text-anchor="middle">Pincar · де моє авто</text>
+<rect x="645" y="579" width="170" height="34" rx="4" class="s-box"/>
+<text x="730" y="600" class="s-text" text-anchor="middle">Застосунок Pincar</text>
+<rect x="645" y="623" width="170" height="34" rx="4" class="s-box s-plan"/>
+<text x="730" y="644" class="s-text s-plantext" text-anchor="middle">pincar.app</text>
 <rect x="20" y="360" width="100" height="40" rx="20" class="s-box"/>
 <text x="70" y="385" class="s-node" text-anchor="middle">Водій</text>
 <rect x="584" y="355" width="170" height="50" rx="6" class="s-box s-main"/>
@@ -78,6 +84,8 @@
 <rect x="140" y="582" width="180" height="56" rx="6" class="s-box"/>
 <text x="230" y="606" class="s-node" text-anchor="middle">Чужий сервер GPS</text>
 <text x="230" y="625" class="s-sub" text-anchor="middle">Traccar парку</text>
+<rect x="655" y="730" width="150" height="40" rx="20" class="s-box"/>
+<text x="730" y="755" class="s-node" text-anchor="middle">Власник авто</text>
 <path d="M120,380 L180,380" class="s-wire"/>
 <path d="M514,380 L584,380" class="s-wire"/>
 <path d="M754,380 L854,380" class="s-wire s-money2" marker-start="url(#ahm)"/>
@@ -111,4 +119,7 @@
 <text x="458" y="499" class="s-label s-moneylabel">₴ інтеграція</text>
 <path d="M450,730 L450,669" class="s-wire" marker-end="url(#ah)"/>
 <text x="458" y="704" class="s-label">координати</text>
+<path d="M547,610 L633,610" class="s-wire" marker-end="url(#ah)"/>
+<text x="590" y="602" class="s-label" text-anchor="middle">наживо</text>
+<path d="M730,669 L730,730" class="s-wire"/>
 </svg>

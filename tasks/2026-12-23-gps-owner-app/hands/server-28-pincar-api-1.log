@@ -1,0 +1,60 @@
+__done_40893_32333 0
+root@vps-62480:~# { echo; echo "===== $(date '+%H:%M:%S') ▶ 27-pincar-site.sh"; } >> /root/setup.log; set -o pipefail; bash /root/setup-27-pincar-site.sh 2>&1 | tee -a /root/setup.log; __s=$?; set +o
+pipefail; (exit $__s); __rc=$?; echo; echo __done_40904_5017 $__rc
+2026/12/25 00:13:08 [warn] 132251#132251: protocol options redefined for [::]:443 in /etc/nginx/sites-enabled/traccar:25
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+enabled
+HTTP → 301 https://pincar.app/
+HTTPS: 200
+www → 301 https://pincar.app/
+POST: 405
+Прихований файл: 404
+
+__done_40904_5017 0
+root@vps-62480:~# { echo; echo "===== $(date '+%H:%M:%S') ▶ 27-pincar-site.sh"; } >> /root/setup.log; set -o pipefail; bash /root/setup-27-pincar-site.sh 2>&1 | tee -a /root/setup.log; __s=$?; set +o
+pipefail; (exit $__s); __rc=$?; echo; echo __done_7834_27467 $__rc
+2026/12/26 16:08:36 [warn] 221650#221650: protocol options redefined for [::]:443 in /etc/nginx/sites-enabled/traccar:25
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+enabled
+HTTP → 301 https://pincar.app/
+HTTPS: 200
+www → 301 https://pincar.app/
+POST: 405
+Прихований файл: 404
+
+__done_7834_27467 0
+root@vps-62480:~# grep -n 'server_name\|listen\|include\|location\|access_log' /etc/nginx/sites-available/traccar; grep -n 'log_format\|access_log' /etc/nginx/nginx.conf; grep -c 'api/session?token' /
+var/log/nginx/access.log; __rc=$?; echo; echo __done_48653_4981 $__rc
+2:    server_name gps.g24.com.ua;
+5:    location /.well-known/acme-challenge/ { root /var/www/html; }
+7:    include /etc/nginx/g24-api.d/*.conf;
+9:    location / {
+12:        include /etc/nginx/traccar-lock.conf;
+25:    listen [::]:443 ssl ipv6only=on; # managed by Certbot
+26:    listen 443 ssl; # managed by Certbot
+29:    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+39:    listen 80;
+40:    listen [::]:80;
+41:    server_name gps.g24.com.ua;
+40:     access_log /var/log/nginx/access.log;
+0
+
+__done_48653_4981 1
+root@vps-62480:~# { echo; echo "===== $(date '+%H:%M:%S') ▶ 28-pincar-api.sh"; } >> /root/setup.log; set -o pipefail; bash /root/setup-28-pincar-api.sh 2>&1 | tee -a /root/setup.log; __s=$?; set +o pi
+pefail; (exit $__s); __rc=$?; echo; echo __done_49148_1792 $__rc
+Новий ключ застосунку: /etc/g24/secrets/pincar-app-key
+2026/12/27 23:08:48 [warn] 293640#293640: protocol options redefined for [::]:443 in /etc/nginx/sites-enabled/traccar:27
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+без ключа:              404   (чекаємо 404)
+чужий ключ:             404   (чекаємо 404)
+HTTP (не HTTPS):        301   (чекаємо 301 або 404)
+з ключем /server:       404   (чекаємо 200)
+з ключем без токена:    404   (чекаємо 401)
+основний /api/server:   200   (чекаємо 200 — не змінився)
+токен у журналі:        /var/log/nginx/pincar-api.access.log:0 /var/log/nginx/access.log:0   (чекаємо 0 і 0)
+останній рядок журналу: 127.0.0.1 [27/Dec/2026:23:08:49 +0200] "GET /api/session" 400 6151 0.005
+
+----- код завершення: 0

@@ -1,0 +1,4 @@
+- 22.12 GA/GTM g24+dididrive: правило внутр. трафіку + IP 176.36.178.175 → опубліковано v2 (обидва).
+- 22.12 SC dididrive URL inspection: 4 запити на індексацію (див. session).
+- 22.12 taxi-site-deploy → 20261222-204906; 3 мови 200, sitemap 15
+- 22.12 deploy taxi 20261222-210020, dididrive 230056, kyiv 230108; console --run 20, 22 ok; живі 404 — перевірено (код, мова, noindex, /404=404)

@@ -1,0 +1,18 @@
+  4002  4002 D SessionsDependencies: Dependency to CRASHLYTICS added.
+  4002  4002 I FirebaseCrashlytics: Initializing Firebase Crashlytics 19.3.0 for app.pincar
+  4002  4002 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4002  4002 D SessionsDependencies: Subscriber CRASHLYTICS registered.
+  4002  4002 D FirebaseCrashlytics: Could not find resources: 0 0 0
+  4002  4002 D FirebaseCrashlytics: Mapping file ID is: 00000000000000000000000000000000
+  4002  4002 D FirebaseCrashlytics: Checking for cached settings...
+  4002  4002 D FirebaseCrashlytics: No cached settings data found.
+  4002  4073 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4002  4002 D FirebaseCrashlytics: Successfully configured exception handler.
+  4002  4002 D FirebaseCrashlytics: Initializing Crashlytics blocked main for 1491 ms
+  4002  4069 D FirebaseCrashlytics: Opening a new session with ID 6B3194FB002400010FA2BA0189D7DD36
+  4002  4071 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4002  4073 D FirebaseCrashlytics: Requesting settings from https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/1:164584200753:android:501d3b8c220336ebde9310/settings
+  4002  4069 D FirebaseCrashlytics: Could not register handler for breadcrumbs events.
+  4002  4002 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4002  4069 I FirebaseCrashlytics: No version control information found
+  4002  4072 D FirebaseCrashlytics: Loaded settings: {"settings_version":3,"cache_duration":190475,"features":{"collect_logged_exceptions":true,"collect_reports":true,"collect_anrs":true,"collect_metric_kit":fals

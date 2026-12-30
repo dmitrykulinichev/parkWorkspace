@@ -1,0 +1,55 @@
+  4259  4259 D SessionsDependencies: Dependency to CRASHLYTICS added.
+  4259  4259 I FirebaseCrashlytics: Initializing Firebase Crashlytics 19.3.0 for app.pincar
+  4259  4259 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4259  4259 D SessionsDependencies: Subscriber CRASHLYTICS registered.
+  4259  4259 D FirebaseCrashlytics: Could not find resources: 0 0 0
+  4259  4259 D FirebaseCrashlytics: Mapping file ID is: 00000000000000000000000000000000
+  4259  4259 D FirebaseCrashlytics: Checking for cached settings...
+  4259  4259 D FirebaseCrashlytics: Loaded cached settings: {"settings_version":3,"cache_duration":190475,"features":{"collect_logged_exceptions":true,"collect_reports":true,"collect_anrs":true,"collect_metric_ki
+  4259  4341 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4259  4259 D FirebaseCrashlytics: Successfully configured exception handler.
+  4259  4259 D FirebaseCrashlytics: Initializing Crashlytics blocked main for 1264 ms
+  4259  4350 D FirebaseCrashlytics: Opening a new session with ID 6B31953D01D6000110A3DE7A98FA1059
+  4259  4350 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4259  4259 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4259  4347 D FirebaseCrashlytics: Could not register handler for breadcrumbs events.
+  4259  4347 I FirebaseCrashlytics: No version control information found
+  4259  4353 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4259  4347 D FirebaseCrashlytics: No userId set for session 6B3194FB002400010FA2BA0189D7DD36
+  4259  4350 D FirebaseCrashlytics: disk worker: log non-fatal event to persistence
+  4259  4350 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4259  4347 D FirebaseCrashlytics: App Quality Sessions session changed: SessionDetails(sessionId=d1f97c63447d4813875503a674edb1b6)
+  4259  4347 D SessionLifecycleClient: Notified CRASHLYTICS of new session d1f97c63447d4813875503a674edb1b6
+  4259  4341 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4466  4466 D SessionsDependencies: Dependency to CRASHLYTICS added.
+  4466  4466 I FirebaseCrashlytics: Initializing Firebase Crashlytics 19.3.0 for app.pincar
+  4466  4466 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4466  4466 D SessionsDependencies: Subscriber CRASHLYTICS registered.
+  4466  4466 D FirebaseCrashlytics: Could not find resources: 0 0 0
+  4466  4466 D FirebaseCrashlytics: Mapping file ID is: 00000000000000000000000000000000
+  4466  4546 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4466  4466 D FirebaseCrashlytics: Checking for cached settings...
+  4466  4466 D FirebaseCrashlytics: Loaded cached settings: {"settings_version":3,"cache_duration":190475,"features":{"collect_logged_exceptions":true,"collect_reports":true,"collect_anrs":true,"collect_metric_ki
+  4466  4466 D FirebaseCrashlytics: Successfully configured exception handler.
+  4466  4466 D FirebaseCrashlytics: Initializing Crashlytics blocked main for 1653 ms
+  4466  4552 D FirebaseCrashlytics: Opening a new session with ID 6B31956C029C00011172055D20066C2F
+  4466  4552 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4466  4552 D FirebaseCrashlytics: Could not register handler for breadcrumbs events.
+  4466  4552 I FirebaseCrashlytics: No version control information found
+  4466  4552 D FirebaseCrashlytics: No userId set for session 6B31953D01D6000110A3DE7A98FA1059
+  4466  4466 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4466  4552 D FirebaseCrashlytics: No userId set for session 6B31953D01D6000110A3DE7A98FA1059
+  4466  4552 D FirebaseCrashlytics: appQualitySessionId: d1f97c63447d4813875503a674edb1b6
+  4466  4552 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4466  4552 D FirebaseCrashlytics: Automatic data collection is enabled. Allowing upload.
+  4466  4553 D FirebaseCrashlytics: Sending cached crash reports...
+  4466  4553 D FirebaseCrashlytics: Sending report through Google DataTransport: 6B31953D01D6000110A3DE7A98FA1059
+  4466  4552 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4466  4550 D FirebaseCrashlytics: Crashlytics report successfully enqueued to DataTransport: 6B31953D01D6000110A3DE7A98FA1059
+  4466  4550 D FirebaseCrashlytics: Deleted report file: /data/user/0/app.pincar/files/.crashlytics.v3/app.pincar/reports/6B31953D01D6000110A3DE7A98FA1059
+  4466  4550 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+  4466  4553 D FirebaseCrashlytics: App Quality Sessions session changed: SessionDetails(sessionId=2fc14fbf6df6430bad5212f0dc4d7487)
+  4466  4553 D SessionLifecycleClient: Notified CRASHLYTICS of new session 2fc14fbf6df6430bad5212f0dc4d7487
+  4466  4549 I TRuntime.CctTransportBackend: Making request to: https://crashlyticsreports-pa.googleapis.com/v1/firelog/legacy/batchlog
+  4466  4550 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+   507   507 W JobServiceContext: No response from client for onStartJob 29d531b #u0a169/665726142 app.pincar/com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService

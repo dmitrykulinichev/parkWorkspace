@@ -1,0 +1,52 @@
+
+> build
+> astro build
+
+16:15:36 [content] Syncing content
+16:15:36 [content] Synced content
+16:15:36 [types] Generated 244ms
+16:15:36 [build] output: "static"
+16:15:36 [build] mode: "static"
+16:15:36 [build] directory: /Users/dmytro/Rep/park/pincar-site/dist/
+16:15:36 [build] Collecting build info...
+16:15:36 [build] ✓ Completed in 252ms.
+16:15:36 [build] Building static entrypoints...
+16:15:37 [vite] ✓ built in 447ms
+16:15:37 [build] ✓ Completed in 466ms.
+
+ generating static routes 
+16:15:37 ▶ src/pages/[...lang]/404.astro
+16:15:37   ├─ /404.html (+5ms) 
+16:15:37   ├─ /en/404.html (+1ms) 
+16:15:37   └─ /ru/404.html (+1ms) 
+16:15:37 ▶ src/pages/[...lang]/[page].astro
+16:15:37   ├─ /en/terms.html (+1ms) 
+16:15:37   ├─ /en/privacy.html (+1ms) 
+16:15:37   ├─ /ru/privacy.html (+1ms) 
+16:15:37   ├─ /privacy.html (+1ms) 
+16:15:37   ├─ /terms.html (+1ms) 
+16:15:37   └─ /ru/terms.html (+1ms) 
+16:15:37 ▶ src/pages/[...lang]/index.astro
+16:15:37   ├─ /index.html (+1ms) 
+16:15:37   ├─ /en.html (+1ms) 
+16:15:37   └─ /ru.html (+1ms) 
+16:15:37 ▶ src/pages/[...lang]/news/index.astro
+16:15:37   ├─ /news.html (+1ms) 
+16:15:37   ├─ /en/news.html (+1ms) 
+16:15:37   └─ /ru/news.html (+1ms) 
+16:15:37 ▶ src/pages/news/[slug].astro
+16:15:37   ├─ /news/2026-12-27-bezpechnyi-vkhid.html (+1ms) 
+16:15:37   ├─ /news/2026-12-27-kartka-zi-spyskom.html (+0ms) 
+16:15:37   ├─ /news/2026-12-27-nalashtuvannia.html (+0ms) 
+16:15:37   ├─ /news/2026-12-27-novyi-znachok.html (+0ms) 
+16:15:37   └─ /news/2026-12-28-zvity-pro-zboi.html (+0ms) 
+16:15:37 λ src/pages/robots.txt.ts
+16:15:37   └─ /robots.txt (+1ms) 
+16:15:37 λ src/pages/sitemap.xml.ts
+16:15:37   └─ /sitemap.xml (+1ms) 
+16:15:37 ✓ Completed in 32ms.
+
+16:15:37 [build] 20 page(s) built in 759ms
+16:15:37 [build] Complete!
+current → 20261228-141537
+https://pincar.app → 200

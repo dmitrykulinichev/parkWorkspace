@@ -1,0 +1,2 @@
+- 27.12 таксі core: tsc ✓, vitest новий 3 ✓, увесь набір 233 ✓ (hands/core-tests.log), eslint ✓
+- 27.12 SaaS phpunit TaxiGarage 22 ✓; повний набір 730 ✓ (hands/saas-tests.log); vite build ✓; наскрізна перевірка з локальним таксі (tinker ParkOrders::list(15)) ✓

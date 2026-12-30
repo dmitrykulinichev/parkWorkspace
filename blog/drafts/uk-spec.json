@@ -1,0 +1,8 @@
+[
+ {"slug":"driver-app-start-shift","content_file":"driver-app-start-shift/uk-content.md"},
+ {"slug":"driver-app-plus-button","content_file":"driver-app-plus-button/uk-content.md",
+  "excerpt":"Рука, пробіг, звернення, витрата, заправка, фотозвіт і СТО відкриваються з однієї кнопки. А те, чим водій не користується, можна з неї прибрати.",
+  "keywords":["кнопка швидких дій застосунку водія","записи водія за зміну"]},
+ {"slug":"driver-issues","content_file":"driver-issues/uk-content.md"},
+ {"slug":"driver-app-handover","content_file":"driver-app-handover/uk-content.md"}
+]

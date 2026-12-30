@@ -1,0 +1,23 @@
+
+Пакет: /Users/dmytro/Rep/park/pincar/release/0.1.0-1/android/app-release-0.1.0-1.aab
+Track: internal, реліз: 0.1.0 (1)
+Примітки (uk):
+Перша версія: вхід за ключем доступу, ваші авто на карті наживо, вигляд карти на вибір (звичайна, яскрава, світла, темна).
+
+file:///Users/dmytro/Rep/park/pincar/scripts/lib/google-play/google-client.mjs:67
+    throw new Error(`Google Play API ${res.status} ${res.statusText} for ${method} ${url}: ${await res.text()}`);
+          ^
+
+Error: Google Play API 403 Forbidden for POST https://androidpublisher.googleapis.com/androidpublisher/v3/applications/app.pincar/edits: {
+  "error": {
+    "code": 403,
+    "message": "The caller does not have permission",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+    at request (file:///Users/dmytro/Rep/park/pincar/scripts/lib/google-play/google-client.mjs:67:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///Users/dmytro/Rep/park/pincar/scripts/release-android.mjs:65:14
+
+Node.js v24.21.0

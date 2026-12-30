@@ -1,0 +1,43 @@
+
+> build
+> astro build
+
+00:49:17 [content] Syncing content
+00:49:17 [WARN] [glob-loader] Duplicate id "en/privacy" found in /Users/dmytro/Rep/park/pincar-site/src/content/pages/en/privacy.md. Later items with the same id will overwrite earlier ones.
+00:49:17 [WARN] [glob-loader] Duplicate id "ru/privacy" found in /Users/dmytro/Rep/park/pincar-site/src/content/pages/ru/privacy.md. Later items with the same id will overwrite earlier ones.
+00:49:17 [WARN] [glob-loader] Duplicate id "uk/privacy" found in /Users/dmytro/Rep/park/pincar-site/src/content/pages/uk/privacy.md. Later items with the same id will overwrite earlier ones.
+00:49:17 [content] Synced content
+00:49:17 [types] Generated 559ms
+00:49:17 [build] output: "static"
+00:49:17 [build] mode: "static"
+00:49:17 [build] directory: /Users/dmytro/Rep/park/pincar-site/dist/
+00:49:17 [build] Collecting build info...
+00:49:17 [build] ✓ Completed in 571ms.
+00:49:17 [build] Building static entrypoints...
+00:49:18 [vite] ✓ built in 459ms
+00:49:18 [build] ✓ Completed in 483ms.
+
+ generating static routes 
+00:49:18 ▶ src/pages/[...lang]/404.astro
+00:49:18   ├─ /404.html (+5ms) 
+00:49:18   ├─ /en/404.html (+1ms) 
+00:49:18   └─ /ru/404.html (+1ms) 
+00:49:18 ▶ src/pages/[...lang]/[page].astro
+00:49:18   ├─ /en/terms.html (+1ms) 
+00:49:18   ├─ /ru/privacy.html (+1ms) 
+00:49:18   ├─ /en/privacy.html (+1ms) 
+00:49:18   ├─ /privacy.html (+1ms) 
+00:49:18   ├─ /ru/terms.html (+1ms) 
+00:49:18   └─ /terms.html (+2ms) 
+00:49:18 ▶ src/pages/[...lang]/index.astro
+00:49:18   ├─ /index.html (+1ms) 
+00:49:18   ├─ /en.html (+1ms) 
+00:49:18   └─ /ru.html (+2ms) 
+00:49:18 λ src/pages/robots.txt.ts
+00:49:18   └─ /robots.txt (+1ms) 
+00:49:18 λ src/pages/sitemap.xml.ts
+00:49:18   └─ /sitemap.xml (+1ms) 
+00:49:18 ✓ Completed in 31ms.
+
+00:49:18 [build] 12 page(s) built in 1.10s
+00:49:18 [build] Complete!

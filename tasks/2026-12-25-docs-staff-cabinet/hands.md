@@ -1,0 +1,4 @@
+- 25.12 capture.mjs cabinet help-login help-team-add --locale uk → help-login.webp ✓; help-team-add впав (evaluate) — більше не запускаємо (своє вікно Chrome).
+- 25.12 Search Console через розширення (вкладка Claude) → цифри в session.md.
+- 25.12 artisan test --filter=ParkUsersListTest → 2 ✓.
+- 25.12 phpunit (2G) → 720 ✓, hands/full-tests.log

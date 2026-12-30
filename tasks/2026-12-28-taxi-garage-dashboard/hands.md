@@ -1,0 +1,1 @@
+- 28.12 core npm run check → 22:51

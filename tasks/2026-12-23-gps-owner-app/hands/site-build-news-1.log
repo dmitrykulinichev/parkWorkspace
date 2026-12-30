@@ -1,0 +1,20 @@
+
+> build
+> astro build
+
+01:13:07 [content] Syncing content
+01:13:07 [content] Content config changed
+01:13:07 [content] Clearing content store
+[InvalidContentEntryDataError] news → uk/2026-12-27-bezpechnyi-vkhid data does not match collection schema.
+
+  date**: **date: Expected type `"string"`, received `"date"`
+
+  Hint:
+    See https://docs.astro.build/en/guides/content-collections/ for more information on content schemas.
+  Error reference:
+    https://docs.astro.build/en/reference/errors/invalid-content-entry-data-error/
+  Location:
+    /Users/dmytro/Rep/park/pincar-site/src/content/news/uk/2026-12-27-bezpechnyi-vkhid.md:0:0
+  Stack trace:
+    at getEntryDataAndImages (file:///Users/dmytro/Rep/park/pincar-site/node_modules/astro/dist/content/utils.js:168:26)
+    at async syncData (/Users/dmytro/Rep/park/pincar-site/node_modules/astro/dist/content/loaders/glob.js:97:28)

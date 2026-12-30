@@ -1,0 +1,149 @@
+==> Бренд pincar: Pincar (app.pincar)
+==> Збираю підписаний AAB
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+
+This Android Gradle plugin (8.7.3) was tested up to compileSdk = 35.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 36.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 36 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36
+to this project's gradle.properties.
+> Task :androidApp:preBuild UP-TO-DATE
+> Task :androidApp:preReleaseBuild UP-TO-DATE
+> Task :androidApp:generateReleaseResValues
+> Task :androidApp:injectCrashlyticsMappingFileIdRelease
+> Task :androidApp:processReleaseGoogleServices
+> Task :shared:preBuild UP-TO-DATE
+> Task :shared:preReleaseBuild UP-TO-DATE
+> Task :shared:generateReleaseResValues
+> Task :shared:generateReleaseResources
+> Task :shared:packageReleaseResources
+> Task :androidApp:mapReleaseSourceSetPaths
+> Task :androidApp:generateReleaseResources
+> Task :androidApp:createReleaseCompatibleScreenManifests
+> Task :androidApp:extractDeepLinksRelease
+> Task :shared:extractDeepLinksRelease
+> Task :androidApp:packageReleaseResources
+> Task :shared:writeReleaseAarMetadata
+> Task :shared:compileReleaseLibraryResources
+> Task :shared:parseReleaseLocalResources
+> Task :shared:processReleaseManifest
+> Task :androidApp:parseReleaseLocalResources
+> Task :androidApp:mergeReleaseResources
+> Task :androidApp:extractReleaseVersionControlInfo
+> Task :androidApp:processReleaseMainManifest
+> Task :androidApp:processReleaseManifest
+> Task :androidApp:processApplicationManifestReleaseForBundle
+> Task :shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :shared:convertXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :shared:copyNonXmlValueResourcesForAndroidMain NO-SOURCE
+> Task :shared:prepareComposeResourcesTaskForAndroidMain NO-SOURCE
+> Task :shared:generateResourceAccessorsForAndroidMain NO-SOURCE
+> Task :shared:convertXmlValueResourcesForCommonMain UP-TO-DATE
+> Task :androidApp:checkReleaseAarMetadata
+> Task :androidApp:processReleaseManifestForPackage
+> Task :shared:copyNonXmlValueResourcesForCommonMain UP-TO-DATE
+> Task :shared:prepareComposeResourcesTaskForCommonMain UP-TO-DATE
+> Task :shared:generateResourceAccessorsForCommonMain UP-TO-DATE
+> Task :shared:generateActualResourceCollectorsForAndroidMain UP-TO-DATE
+> Task :shared:generateAppConfig UP-TO-DATE
+> Task :shared:generateComposeResClass UP-TO-DATE
+> Task :shared:generateExpectResourceCollectorsForCommonMain UP-TO-DATE
+> Task :shared:convertXmlValueResourcesForAndroidRelease NO-SOURCE
+> Task :shared:copyNonXmlValueResourcesForAndroidRelease NO-SOURCE
+> Task :shared:prepareComposeResourcesTaskForAndroidRelease NO-SOURCE
+> Task :shared:generateResourceAccessorsForAndroidRelease NO-SOURCE
+> Task :shared:javaPreCompileRelease
+> Task :shared:generateReleaseRFile
+> Task :androidApp:checkReleaseDuplicateClasses
+> Task :androidApp:buildKotlinToolingMetadata
+> Task :androidApp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :androidApp:generateReleaseBuildConfig
+> Task :androidApp:javaPreCompileRelease
+> Task :androidApp:desugarReleaseFileDependencies
+> Task :androidApp:mergeReleaseStartupProfile
+> Task :androidApp:processReleaseResources
+
+> Task :shared:compileReleaseKotlinAndroid
+w: file:///Users/dmytro/Rep/park/pincar/shared/src/androidMain/kotlin/app/pincar/shared/platform/AppLocale.android.kt:19:30 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
+
+> Task :shared:compileReleaseJavaWithJavac NO-SOURCE
+> Task :androidApp:mergeReleaseShaders
+> Task :androidApp:compileReleaseShaders NO-SOURCE
+> Task :androidApp:generateReleaseAssets UP-TO-DATE
+> Task :shared:mergeReleaseShaders
+> Task :shared:compileReleaseShaders NO-SOURCE
+> Task :shared:bundleLibCompileToJarRelease
+> Task :shared:copyReleaseComposeResourcesToAndroidAssets
+> Task :shared:bundleLibRuntimeToDirRelease
+> Task :androidApp:bundleReleaseResources
+> Task :shared:generateReleaseAssets UP-TO-DATE
+> Task :shared:releaseAssetsCopyForAGP NO-SOURCE
+> Task :shared:packageReleaseAssets
+> Task :androidApp:mergeReleaseAssets
+> Task :shared:processReleaseJavaRes
+> Task :shared:bundleLibRuntimeToJarRelease
+> Task :androidApp:mergeReleaseJniLibFolders
+> Task :shared:mergeReleaseJniLibFolders
+> Task :shared:mergeReleaseNativeLibs NO-SOURCE
+> Task :shared:copyReleaseJniLibsProjectOnly
+> Task :androidApp:writeReleaseAppMetadata
+> Task :shared:prepareReleaseArtProfile
+> Task :androidApp:mergeReleaseNativeLibs
+> Task :androidApp:mergeReleaseArtProfile
+
+> Task :androidApp:stripReleaseDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libmaplibre.so.
+
+> Task :androidApp:collectReleaseDependencies
+> Task :androidApp:configureReleaseDependencies
+> Task :androidApp:validateSigningRelease
+> Task :androidApp:parseReleaseIntegrityConfig
+> Task :androidApp:mergeExtDexRelease
+> Task :androidApp:extractReleaseNativeSymbolTables
+> Task :androidApp:compileReleaseKotlin
+> Task :androidApp:compileReleaseJavaWithJavac
+> Task :androidApp:dexBuilderRelease
+> Task :androidApp:processReleaseJavaRes
+> Task :androidApp:mergeReleaseGlobalSynthetics
+> Task :androidApp:mergeReleaseJavaResource
+> Task :androidApp:mergeDexRelease
+> Task :androidApp:buildReleasePreBundle
+> Task :androidApp:compileReleaseArtProfile
+> Task :androidApp:packageReleaseBundle
+> Task :androidApp:signReleaseBundle
+> Task :androidApp:produceReleaseBundleIdeListingFile
+> Task :androidApp:createReleaseBundleListingFileRedirect
+> Task :androidApp:bundleRelease
+[Incubating] Problems report is available at: file:///Users/dmytro/Rep/park/pincar/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.11.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 43s
+79 actionable tasks: 71 executed, 8 up-to-date
+
+Пакет: /Users/dmytro/Rep/park/pincar/release/pincar/0.1.0-3/android/app-release-0.1.0-3.aab
+Track: internal, реліз: 0.1.0 (3)
+Примітки (uk):
+Новий значок застосунку.
+Налаштування: мова (українська, англійська, російська), світла чи темна тема, правила й політика конфіденційності, вихід.
+Картку зі списком авто можна сховати свайпом униз і витягти назад; карта точно переїжджає до вибраного авто.
+Надійніше з'єднання з сервером.
+Звіти про збої, щоб ми швидше виправляли помилки.
+
+Edit відкрито: 17314852534131511937
+Бандл залито, versionCode: 3, sha256: ce6692623349a923cada4919ea5581bce18dcd33ea20710685b7e6820cfda0c7
+
+Edit закомічено: 17314852534131511937. Реліз "0.1.0 (3)" опубліковано на track "internal".

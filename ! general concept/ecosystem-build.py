@@ -21,6 +21,7 @@ groups = {
   'sell':   ('Сайт · блог · SEO', 347, 77, 1, 150, [('g24.com.ua', 0)], 'grp'),
   'land':   ('Сайти парків', 120, 200, 1, 160, [('dididrive.taxi.pl.ua', 0), ('kyiv.taxi.pl.ua', 0)], 'grp'),
   'gps':    ('Модуль GPS', 450, 610, 1, 170, [('gps.g24.com.ua', 0), ('Монтаж · партнер', 1)], 'hub'),
+  'pincar': ('Pincar · де моє авто', 730, 610, 1, 170, [('Застосунок Pincar', 0), ('pincar.app', 1)], 'grp'),
 }
 # вузли: id → (підпис, cx, cy, w, h, вид)
 nodes = {
@@ -33,6 +34,7 @@ nodes = {
   'sbot':   ('@garage24saasBot\nпокупці SaaS', 560, 77, 190, 56, 'box'),
   'tbot':   ('@taxiGarageBot\nклієнти таксі', 1440, 77, 170, 56, 'box'),
   'ext':    ('Чужий сервер GPS\nTraccar парку', 230, 610, 180, 56, 'box'),
+  'owner':  ('Власник авто', 730, 750, 150, 40, 'pill'),
 }
 W, H = 1680, 790
 
@@ -60,6 +62,8 @@ edges = [
   ('ext', 'saas', 'дані авто', 1, 'up'),
   ('gps', 'saas', '₴ інтеграція', 'money2', 'up'),
   ('trk', 'gps', 'координати', 1, 'up'),
+  ('gps', 'pincar', 'наживо', 1, 'h'),
+  ('pincar', 'owner', '', 0, 'down'),
 ]
 
 rects = {}

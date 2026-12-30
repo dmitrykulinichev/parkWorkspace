@@ -96,6 +96,7 @@ const post = await call('PUT', `/posts/${slug}`, {
   excerpt: meta.excerpt ?? '',
   content, // спершу з локальними шляхами картинок — стаття мусить існувати, щоб до неї вантажити
   status: meta.status ?? 'draft',
+  category: meta.category || null, // рубрика: updates | guides | news (немає — лишається наявна, у нової — updates)
   published_at: meta.published_at || null,
   tags: (meta.tags ?? '').split(',').map((t) => t.trim()).filter(Boolean),
   seo_keywords: keywords(meta), // ключові фрази SEO (frontmatter keywords: через кому, перша — головна); на сайт не йдуть

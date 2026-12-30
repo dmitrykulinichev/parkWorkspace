@@ -1,0 +1,60 @@
+root@vps-62480:~# tail -6 /var/log/nginx/pincar-api.access.log; curl -s -o /dev/null -w '%{http_code}\n' http://127.0.0.1:8082/api/server; curl -s -o /dev/null -w '%{http_code}\n' -H 'Accept: applicat
+ion/json' http://127.0.0.1:8082/api/server; __rc=$?; echo; echo __done_49261_25358 $__rc
+127.0.0.1 [27/Dec/2026:23:08:49 +0200] "GET /api/session" 400 6151 0.005
+200
+200
+
+__done_49261_25358 0
+root@vps-62480:~# grep -h 'm/api' /var/log/nginx/access.log | tail -5 | cut -c1-160; sed -n 1,30p /etc/nginx/sites-available/traccar; __rc=$?; echo; echo __done_49320_7553 $__rc
+127.0.0.1 - - [27/Dec/2026:23:08:49 +0200] "GET /m/api/server HTTP/2.0" 404 425 "-" "curl/8.5.0"
+127.0.0.1 - - [27/Dec/2026:23:08:49 +0200] "GET /m/api/server HTTP/2.0" 404 425 "-" "curl/8.5.0"
+127.0.0.1 - - [27/Dec/2026:23:08:49 +0200] "GET /m/api/server HTTP/1.1" 301 162 "-" "curl/8.5.0"
+127.0.0.1 - - [27/Dec/2026:23:08:49 +0200] "GET /m/api/server HTTP/2.0" 404 425 "-" "curl/8.5.0"
+127.0.0.1 - - [27/Dec/2026:23:08:49 +0200] "GET /m/api/devices HTTP/2.0" 404 426 "-" "curl/8.5.0"
+server {
+    server_name gps.g24.com.ua;
+
+    # Перевірка Let's Encrypt (крок 05)
+    location /.well-known/acme-challenge/ { root /var/www/html; }
+
+    include /etc/nginx/g24-api.d/*.conf;
+
+    include /etc/nginx/pincar-api.d/*.conf;
+
+    location / {
+        # Закрито ззовні, доки не створено адміністратора Traccar (перший зареєстрований стає адміном).
+        # Відкриває крок 06 (видаляє файл-замок).
+        include /etc/nginx/traccar-lock.conf;
+        proxy_pass http://127.0.0.1:8082;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        # WebSocket (/api/socket)
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_read_timeout 86400;
+    }
+
+    listen [::]:443 ssl ipv6only=on; # managed by Certbot
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/gps.g24.com.ua/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/gps.g24.com.ua/privkey.pem; # managed by Certbot
+
+__done_49320_7553 0
+root@vps-62480:~# { echo; echo "===== $(date '+%H:%M:%S') ▶ 28-pincar-api.sh"; } >> /root/setup.log; set -o pipefail; bash /root/setup-28-pincar-api.sh 2>&1 | tee -a /root/setup.log; __s=$?; set +o pi
+pefail; (exit $__s); __rc=$?; echo; echo __done_49533_17374 $__rc
+2026/12/27 23:09:33 [warn] 294245#294245: protocol options redefined for [::]:443 in /etc/nginx/sites-enabled/traccar:27
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+без ключа:              404   (чекаємо 404)
+чужий ключ:             404   (чекаємо 404)
+HTTP (не HTTPS):        301   (чекаємо 301 або 404)
+з ключем /server:       200   (чекаємо 200)
+з ключем без токена:    401   (чекаємо 401)
+основний /api/server:   200   (чекаємо 200 — не змінився)
+токен у журналі:        /var/log/nginx/pincar-api.access.log:0 /var/log/nginx/access.log:0   (чекаємо 0 і 0)
+останній рядок журналу: 127.0.0.1 [27/Dec/2026:23:09:36 +0200] "GET /api/session" 400 6151 0.003
+
+----- код завершення: 0

@@ -1,0 +1,62 @@
+
+> build
+> astro build
+
+16:30:53 [content] Syncing content
+16:30:53 [content] Content config changed
+16:30:53 [content] Clearing content store
+16:30:53 [content] Synced content
+16:30:53 [types] Generated 439ms
+16:30:53 [build] output: "static"
+16:30:53 [build] mode: "static"
+16:30:53 [build] directory: /Users/dmytro/Rep/park/pincar-site/dist/
+16:30:53 [build] Collecting build info...
+16:30:53 [build] ✓ Completed in 454ms.
+16:30:53 [build] Building static entrypoints...
+16:30:54 [vite] ✓ built in 465ms
+16:30:54 [build] ✓ Completed in 489ms.
+
+ generating static routes 
+16:30:54 ▶ src/pages/[...lang]/404.astro
+16:30:54   ├─ /404.html (+4ms) 
+16:30:54   ├─ /en/404.html (+1ms) 
+16:30:54   └─ /ru/404.html (+1ms) 
+16:30:54 ▶ src/pages/[...lang]/[page].astro
+16:30:54   ├─ /en/privacy.html (+1ms) 
+16:30:54   ├─ /ru/privacy.html (+1ms) 
+16:30:54   ├─ /en/terms.html (+1ms) 
+16:30:54   ├─ /ru/terms.html (+1ms) 
+16:30:54   ├─ /privacy.html (+1ms) 
+16:30:54   └─ /terms.html (+1ms) 
+16:30:54 ▶ src/pages/[...lang]/index.astro
+16:30:54   ├─ /index.html (+2ms) 
+16:30:54   ├─ /en.html (+1ms) 
+16:30:54   └─ /ru.html (+1ms) 
+16:30:54 ▶ src/pages/[...lang]/news/[slug].astro
+16:30:54   ├─ /news/2026-12-27-nalashtuvannia.html (+1ms) 
+16:30:54   ├─ /news/2026-12-27-novyi-znachok.html (+1ms) 
+16:30:54   ├─ /news/2026-12-27-bezpechnyi-vkhid.html (+0ms) 
+16:30:54   ├─ /ru/news/2026-12-27-novyi-znachok.html (+1ms) 
+16:30:54   ├─ /ru/news/2026-12-27-bezpechnyi-vkhid.html (+1ms) 
+16:30:54   ├─ /ru/news/2026-12-27-nalashtuvannia.html (+1ms) 
+16:30:54   ├─ /ru/news/2026-12-27-kartka-zi-spyskom.html (+5ms) 
+16:30:54   ├─ /news/2026-12-27-kartka-zi-spyskom.html (+1ms) 
+16:30:54   ├─ /ru/news/2026-12-28-zvity-pro-zboi.html (+1ms) 
+16:30:54   ├─ /news/2026-12-28-zvity-pro-zboi.html (+0ms) 
+16:30:54   ├─ /en/news/2026-12-27-bezpechnyi-vkhid.html (+1ms) 
+16:30:54   ├─ /en/news/2026-12-27-kartka-zi-spyskom.html (+1ms) 
+16:30:54   ├─ /en/news/2026-12-27-nalashtuvannia.html (+0ms) 
+16:30:54   ├─ /en/news/2026-12-27-novyi-znachok.html (+1ms) 
+16:30:54   └─ /en/news/2026-12-28-zvity-pro-zboi.html (+1ms) 
+16:30:54 ▶ src/pages/[...lang]/news/index.astro
+16:30:54   ├─ /news.html (+1ms) 
+16:30:54   ├─ /en/news.html (+1ms) 
+16:30:54   └─ /ru/news.html (+1ms) 
+16:30:54 λ src/pages/robots.txt.ts
+16:30:54   └─ /robots.txt (+1ms) 
+16:30:54 λ src/pages/sitemap.xml.ts
+16:30:54   └─ /sitemap.xml (+1ms) 
+16:30:54 ✓ Completed in 47ms.
+
+16:30:54 [build] 30 page(s) built in 1.00s
+16:30:54 [build] Complete!

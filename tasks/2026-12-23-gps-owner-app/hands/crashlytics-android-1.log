@@ -1,0 +1,23 @@
+12-28 00:43:14.072  3695  3695 D SessionsDependencies: Dependency to CRASHLYTICS added.
+12-28 00:43:22.070  3695  3695 W app.pincar: Verification of void com.google.firebase.crashlytics.internal.common.CrashlyticsCore.finishInitSynchronously(com.google.firebase.crashlytics.internal.settings.SettingsProvider) took 221.748ms (338.22 bytecodes/s) (3360B approximate peak alloc)
+12-28 00:43:22.152  3695  3695 I FirebaseCrashlytics: Initializing Firebase Crashlytics 19.3.0 for app.pincar
+12-28 00:43:22.813  3695  3695 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by global Firebase setting.
+12-28 00:43:22.879  3695  3695 D SessionsDependencies: Subscriber CRASHLYTICS registered.
+12-28 00:43:22.894  3695  3774 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by global Firebase setting.
+12-28 00:43:22.909  3695  3695 D FirebaseCrashlytics: Could not find resources: 0 0 0
+12-28 00:43:22.909  3695  3695 D FirebaseCrashlytics: Mapping file ID is: 00000000000000000000000000000000
+12-28 00:43:22.977  3695  3695 D FirebaseCrashlytics: Checking for cached settings...
+12-28 00:43:22.977  3695  3695 D FirebaseCrashlytics: No cached settings data found.
+12-28 00:43:23.404  3695  3695 W app.pincar: Verification of java.util.List com.google.firebase.crashlytics.internal.common.SessionReportingCoordinator.getSortedCustomAttributes(java.util.Map) took 299.784ms (260.19 bytecodes/s) (2904B approximate peak alloc)
+12-28 00:43:24.395  3695  3695 D FirebaseCrashlytics: Successfully configured exception handler.
+12-28 00:43:24.395  3695  3695 D FirebaseCrashlytics: Initializing Crashlytics blocked main for 2610 ms
+12-28 00:43:24.427  3695  3768 D FirebaseCrashlytics: Opening a new session with ID 6B31948B000A00010E6F9E2EA7184896
+12-28 00:43:24.567  3695  3768 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by global Firebase setting.
+12-28 00:43:29.346  3695  3695 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+12-28 00:43:29.914  3695  3796 D SharedPreferencesImpl: Time required to fsync /data/user/0/app.pincar/shared_prefs/com.google.firebase.crashlytics.xml: [<1: 0, <2: 0, <4: 0, <8: 0, <16: 0, <32: 0, <64: 0, <128: 0, <256: 0, <512: 1, <1024: 0, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-28 00:43:32.436  3695  3768 W app.pincar: Verification of boolean com.google.firebase.crashlytics.internal.common.AutoValue_InstallIdProvider_InstallIds.equals(java.lang.Object) took 2.982s (24.81 bytecodes/s) (2840B approximate peak alloc)
+12-28 00:43:33.602  3695  3768 W app.pincar: Verification of com.google.firebase.crashlytics.internal.model.StaticSessionData$OsData com.google.firebase.crashlytics.internal.model.StaticSessionData$OsData.create(java.lang.String, java.lang.String, boolean) took 562.491ms (10.67 bytecodes/s) (1456B approximate peak alloc)
+12-28 00:43:34.064  3695  3768 W app.pincar: Verification of java.lang.String com.google.firebase.crashlytics.internal.model.AutoValue_StaticSessionData_OsData.osCodeName() took 461.738ms (6.50 bytecodes/s) (1424B approximate peak alloc)
+12-28 00:43:34.207  3695  3776 D FirebaseCrashlytics: Requesting settings from https://firebase-settings.crashlytics.com/spi/v2/platforms/android/gmp/1:164584200753:android:501d3b8c220336ebde9310/settings
+12-28 00:43:36.670  3695  3768 W app.pincar: Verification of void com.google.firebase.crashlytics.internal.metadata.QueueFileLogStore.doWriteToLog(long, java.lang.String) took 818.172ms (155.22 bytecodes/s) (3736B approximate peak alloc)
+12-28 00:43:43.946  3695  3768 W app.pincar: Verification of boolean com.google.firebase.crashlytics.internal.model.AutoValue_CrashlyticsReport.equals(java.lang.Object) took 318.049ms (698.00 bytecodes/s) (5208B approximate peak alloc)

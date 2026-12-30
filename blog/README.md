@@ -19,7 +19,8 @@ BLOG_ENV=local node blog/publish.mjs <тека>                     # локал
 ## Тека статті
 
 - Назва теки — унікальний ключ статті, він же `slug` (латиниця, цифри, дефіси).
-- `article.md` — frontmatter (`excerpt`, `tags` через кому, `keywords` — ключові фрази SEO через кому (перша — головна,
+- `article.md` — frontmatter (`excerpt`, `category` — рубрика `updates` (оновлення програми, за замовчуванням) | `guides`
+  (поради власнику парку) | `news` (новини ринку), `tags` через кому, `keywords` — ключові фрази SEO через кому (перша — головна,
   на сайт не йдуть; так само у версії мовою `<мова>/article.md`), `status` draft|published,
   `published_at` — минула дата = заднім числом, майбутня = відкладена; `cover` — файл обкладинки),
   далі `# Заголовок` і текст у markdown.
